@@ -1,0 +1,21 @@
+{
+  "observedAt": "2026-12-04T09:10:49.554Z",
+  "results": [
+    {
+      "scanId": 60055,
+      "status": 200
+    },
+    {
+      "scanId": 60056,
+      "status": 200
+    },
+    {
+      "scanId": 60057,
+      "status": 200
+    },
+    {
+      "scanId": 60058,
+      "status": 200
+    }
+  ]
+}

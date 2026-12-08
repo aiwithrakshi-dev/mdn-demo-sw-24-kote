@@ -1,0 +1,10 @@
+{
+  "phase": "negative-recheck",
+  "status": "completed",
+  "at": "2026-12-04T10:47:47.894Z",
+  "details": {
+    "scanId": 60084,
+    "fixedConfirmed": true,
+    "inputsRetained": true
+  }
+}

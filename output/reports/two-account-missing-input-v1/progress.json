@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-04T11:02:15.400Z",
+  "runStatus": "passed",
+  "phase": "finalize",
+  "checks": 6,
+  "apiCalls": 4,
+  "events": [
+    {
+      "phase": "preflight",
+      "status": "started",
+      "at": "2026-12-04T11:01:17.303Z",
+      "details": {
+        "baseUrl": "[URL_REDACTED]",
+        "scanTimeoutMs": 240000,
+        "totalTimeoutMs": 1200000,
+        "apiCallCap": 600,
+        "worker": "parent-provided; runner does not start worker"
+      }
+    },
+    {
+      "phase": "fixture",
+      "status": "started",
+      "at": "2026-12-04T11:01:20.702Z",
+      "details": {}
+    },
+    {
+      "phase": "fixture",
+      "status": "completed",
+      "at": "2026-12-04T11:01:50.392Z",
+      "details": {
+        "workspaceCount": 2,
+        "roleCount": 6,
+        "syntheticRows": true,
+        "verification": "actual-http-hash-installed; worker-proof-only-not-production-origin-proof"
+      }
+    },
+    {
+      "phase": "missing-input-only",
+      "status": "completed",
+      "at": "2026-12-04T11:02:03.428Z",
+      "details": {
+        "firstStatus": 403,
+        "firstCode": "STEP_UP_REQUIRED",
+        "retryStatus": 409,
+        "retryCode": "NEEDS_INPUT",
+        "queueCreated": false,
+        "findingCountUnchanged": true,
+        "actualHttpWorkerProof": false,
+        "globalDemoIssueTouched": false
+      }
+    },
+    {
+      "phase": "cleanup",
+      "status": "started",
+      "at": "2026-12-04T11:02:04.094Z",
+      "details": {
+        "cancelActiveFixtureJobs": true,
+        "globalDemoIssueTouched": false
+      }
+    },
+    {
+      "phase": "cleanup",
+      "status": "completed",
+      "at": "2026-12-04T11:02:13.394Z",
+      "details": {
+        "fixtureDeleted": true,
+        "unrelatedDataUnchanged": true,
+        "globalDemoIssueTouched": false
+      }
+    },
+    {
+      "phase": "finalize",
+      "status": "passed",
+      "at": "2026-12-04T11:02:15.399Z",
+      "details": {
+        "fixtureCleaned": true,
+        "globalIssueRestored": false,
+        "protectedSnapshotRestored": true
+      }
+    }
+  ]
+}

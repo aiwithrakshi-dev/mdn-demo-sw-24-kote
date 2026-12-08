@@ -1,0 +1,123 @@
+{
+  "finalStatus": "passed",
+  "checks": [
+    {
+      "name": "baseline.safe-metadata-fingerprint",
+      "status": "pass",
+      "durationMs": 0,
+      "details": {
+        "tables": [
+          "users",
+          "workspaces",
+          "rules",
+          "demoIssues",
+          "scans",
+          "findings",
+          "jobs",
+          "scanRequests",
+          "jobRuns"
+        ]
+      }
+    },
+    {
+      "name": "fresh-fixture-and-inputs",
+      "status": "pass",
+      "durationMs": 0,
+      "details": {
+        "workspaceCount": 2,
+        "roleCount": 6,
+        "accounts": 2,
+        "policies": 1,
+        "syntheticRows": true
+      }
+    },
+    {
+      "name": "missing-input-own-synthetic-full-fixture-prepared",
+      "status": "pass",
+      "durationMs": 0,
+      "details": {
+        "profile": "full",
+        "consents": "all boolean true",
+        "syntheticFixture": true,
+        "executed": false,
+        "workerProof": false,
+        "findingRule": "KT-AC-002",
+        "scopedPath": "/demo-apps/chai-corner/api/orders/2"
+      }
+    },
+    {
+      "name": "missing-input-step-up-expiry-readback",
+      "status": "pass",
+      "durationMs": 0,
+      "details": {
+        "expired": true,
+        "readbackCount": 1,
+        "cookiePersisted": "[REDACTED]"
+      }
+    },
+    {
+      "name": "missing-input-first-403-step-up-then-409-no-queue",
+      "status": "pass",
+      "durationMs": 0,
+      "details": {
+        "firstStatus": 403,
+        "firstCode": "STEP_UP_REQUIRED",
+        "dialogVisible": true,
+        "retryStatus": 409,
+        "retryCode": "NEEDS_INPUT",
+        "setupHref": "/app/apps/150017/scan",
+        "noNewScanOrJob": true,
+        "findingCountUnchanged": true,
+        "pageErrorCount": 0,
+        "responseBodiesRetained": false,
+        "actualHttpWorkerProof": false
+      }
+    },
+    {
+      "name": "missing-input-unrelated-users-workspaces-rules-and-history-unchanged",
+      "status": "pass",
+      "durationMs": 0,
+      "details": {
+        "baselineFingerprints": 9,
+        "fixtureHistoryDeleted": true,
+        "globalDemoIssueTouched": false
+      }
+    }
+  ],
+  "fixture": {
+    "fixtureId": "20261204110129-cc8cecb88d",
+    "workspaceIds": [
+      150019,
+      150020
+    ],
+    "appId": 150017,
+    "initialScanId": null,
+    "negativeScanId": null,
+    "reopenedScanId": null,
+    "initialFindingId": null,
+    "reopenedFindingId": 60518,
+    "monitorId": null,
+    "monitorScanId": null
+  },
+  "fixtureCleaned": true,
+  "globalIssueRestored": false,
+  "protectedSnapshotRestored": true,
+  "missingInputOnly": true,
+  "missingInputDiagnostics": {
+    "firstStatusResponse": {
+      "status": 403,
+      "errorCode": "STEP_UP_REQUIRED",
+      "responseBodyRetained": "[REDACTED]"
+    },
+    "dialogVisibleAfterFirstResponse": true,
+    "pageErrorsBeforeDialogWait": 0,
+    "correctPasswordRetryResponse": "[REDACTED]",
+    "noNewScanOrJob": true,
+    "findingCountUnchanged": true,
+    "pageErrorsAfterRetry": 0
+  },
+  "globalDemoIssueTouched": false,
+  "cleanupErrors": [],
+  "apiCalls": 4,
+  "elapsedMs": 58101
+}

@@ -1,0 +1,11 @@
+{
+  "phase": "positive-scan",
+  "status": "started",
+  "at": "2026-12-04T10:38:34.361Z",
+  "details": {
+    "issue": "idor=true",
+    "profile": "full",
+    "consents": "all boolean true",
+    "keepTestAccounts": true
+  }
+}

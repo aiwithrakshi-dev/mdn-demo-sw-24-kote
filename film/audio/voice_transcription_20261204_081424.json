@@ -1,0 +1,1474 @@
+{
+  "duration": 128.9395,
+  "language": "eng",
+  "segments": [
+    {
+      "start": 0.42,
+      "end": 1.44,
+      "text": "Welcome to Kotei."
+    },
+    {
+      "start": 1.44,
+      "end": 7.34,
+      "text": "You built your app with AI, Kotei checks it safely before someone else does."
+    },
+    {
+      "start": 7.34,
+      "end": 12.64,
+      "text": "See plain-language findings, then take a practical next step with your builder."
+    },
+    {
+      "start": 12.64,
+      "end": 16.18,
+      "text": "First, prove the app is yours."
+    },
+    {
+      "start": 16.18,
+      "end": 20.88,
+      "text": "Choose a DNS record, a meta tag, or a verification file."
+    },
+    {
+      "start": 20.88,
+      "end": 26.38,
+      "text": "Copy the instructions, publish your proof, and check ownership before the scanner starts."
+    },
+    {
+      "start": 26.38,
+      "end": 31.72,
+      "text": "Watch read-only checks move through bundles, headers, and access."
+    },
+    {
+      "start": 31.72,
+      "end": 36.08,
+      "text": "Open the request log to see every URL and its purpose."
+    },
+    {
+      "start": 36.08,
+      "end": 39.3,
+      "text": "No attack payloads, no form submitted."
+    },
+    {
+      "start": 39.3,
+      "end": 43.94,
+      "text": "A key in browser code is visible to visitors."
+    },
+    {
+      "start": 43.94,
+      "end": 49.3,
+      "text": "Read the finding, inspect its location, and review masked evidence."
+    },
+    {
+      "start": 49.3,
+      "end": 54.66,
+      "text": "Rotate the key with its provider first, then move the capability server-side."
+    },
+    {
+      "start": 54.66,
+      "end": 58.82,
+      "text": "Database findings show what a public read can reveal."
+    },
+    {
+      "start": 58.82,
+      "end": 63,
+      "text": "Inspect counts and column names, not customer values."
+    },
+    {
+      "start": 63,
+      "end": 66.54,
+      "text": "Review the suggested database changes with your team."
+    },
+    {
+      "start": 66.54,
+      "end": 70.28,
+      "text": "Kotei never executes SQL in your database."
+    },
+    {
+      "start": 70.28,
+      "end": 75.66,
+      "text": "An admin button can be hidden while its endpoint remains open."
+    },
+    {
+      "start": 75.66,
+      "end": 80.54,
+      "text": "Inspect the unauthenticated response and the evidence behind the finding."
+    },
+    {
+      "start": 80.54,
+      "end": 85.4,
+      "text": "Optional account checks need an owner's permission, not a guess."
+    },
+    {
+      "start": 85.4,
+      "end": 93.22,
+      "text": "Choose your builder's fix prompt, copy it, review the configuration or downloadable patch, and redeploy."
+    },
+    {
+      "start": 93.22,
+      "end": 96.08,
+      "text": "Request a recheck to see what changed."
+    },
+    {
+      "start": 96.08,
+      "end": 100.7,
+      "text": "GitHub pull requests in this demo are clearly labeled simulated."
+    },
+    {
+      "start": 100.7,
+      "end": 104.98,
+      "text": "Review monitors, alerts, and scan history."
+    },
+    {
+      "start": 104.98,
+      "end": 111.12,
+      "text": "Keep a dated status instead of a promise of safety, and share read-only reports with clients."
+    },
+    {
+      "start": 111.12,
+      "end": 116.14,
+      "text": "Automated checks describe what was checked, not everything that could go wrong."
+    },
+    {
+      "start": 116.14,
+      "end": 119.74,
+      "text": "Designed and developed by My Design Nexus."
+    },
+    {
+      "start": 119.74,
+      "end": 128.72,
+      "text": "Contact us on WhatsApp at +91 8861 241 984 to get started free today."
+    }
+  ],
+  "full_text": "Welcome to Kotei. You built your app with AI, Kotei checks it safely before someone else does. See plain-language findings, then take a practical next step with your builder. First, prove the app is yours. Choose a DNS record, a meta tag, or a verification file. Copy the instructions, publish your proof, and check ownership before the scanner starts. Watch read-only checks move through bundles, headers, and access. Open the request log to see every URL and its purpose. No attack payloads, no form submitted. A key in browser code is visible to visitors. Read the finding, inspect its location, and review masked evidence. Rotate the key with its provider first, then move the capability server-side. Database findings show what a public read can reveal. Inspect counts and column names, not customer values. Review the suggested database changes with your team. Kotei never executes SQL in your database. An admin button can be hidden while its endpoint remains open. Inspect the unauthenticated response and the evidence behind the finding. Optional account checks need an owner's permission, not a guess. Choose your builder's fix prompt, copy it, review the configuration or downloadable patch, and redeploy. Request a recheck to see what changed. GitHub pull requests in this demo are clearly labeled simulated. Review monitors, alerts, and scan history. Keep a dated status instead of a promise of safety, and share read-only reports with clients. Automated checks describe what was checked, not everything that could go wrong. Designed and developed by My Design Nexus. Contact us on WhatsApp at +91 8861 241 984 to get started free today.",
+  "words": [
+    {
+      "start": 0.42,
+      "end": 0.82,
+      "text": "Welcome"
+    },
+    {
+      "start": 0.88,
+      "end": 1,
+      "text": "to"
+    },
+    {
+      "start": 1.04,
+      "end": 1.44,
+      "text": "Kotei."
+    },
+    {
+      "start": 2.24,
+      "end": 2.34,
+      "text": "You"
+    },
+    {
+      "start": 2.38,
+      "end": 2.56,
+      "text": "built"
+    },
+    {
+      "start": 2.6,
+      "end": 2.7,
+      "text": "your"
+    },
+    {
+      "start": 2.74,
+      "end": 2.88,
+      "text": "app"
+    },
+    {
+      "start": 2.92,
+      "end": 3.06,
+      "text": "with"
+    },
+    {
+      "start": 3.14,
+      "end": 3.44,
+      "text": "AI,"
+    },
+    {
+      "start": 4,
+      "end": 4.3,
+      "text": "Kotei"
+    },
+    {
+      "start": 4.38,
+      "end": 4.62,
+      "text": "checks"
+    },
+    {
+      "start": 4.68,
+      "end": 4.78,
+      "text": "it"
+    },
+    {
+      "start": 5.24,
+      "end": 5.6,
+      "text": "safely"
+    },
+    {
+      "start": 5.98,
+      "end": 6.26,
+      "text": "before"
+    },
+    {
+      "start": 6.54,
+      "end": 6.84,
+      "text": "someone"
+    },
+    {
+      "start": 6.9,
+      "end": 7.06,
+      "text": "else"
+    },
+    {
+      "start": 7.1,
+      "end": 7.34,
+      "text": "does."
+    },
+    {
+      "start": 8.14,
+      "end": 8.26,
+      "text": "See"
+    },
+    {
+      "start": 8.42,
+      "end": 9.14,
+      "text": "plain-language"
+    },
+    {
+      "start": 9.2,
+      "end": 9.62,
+      "text": "findings,"
+    },
+    {
+      "start": 10.14,
+      "end": 10.28,
+      "text": "then"
+    },
+    {
+      "start": 10.72,
+      "end": 10.86,
+      "text": "take"
+    },
+    {
+      "start": 10.9,
+      "end": 10.98,
+      "text": "a"
+    },
+    {
+      "start": 11.04,
+      "end": 11.5,
+      "text": "practical"
+    },
+    {
+      "start": 11.56,
+      "end": 11.76,
+      "text": "next"
+    },
+    {
+      "start": 11.78,
+      "end": 12.04,
+      "text": "step"
+    },
+    {
+      "start": 12.1,
+      "end": 12.18,
+      "text": "with"
+    },
+    {
+      "start": 12.22,
+      "end": 12.3,
+      "text": "your"
+    },
+    {
+      "start": 12.34,
+      "end": 12.64,
+      "text": "builder."
+    },
+    {
+      "start": 13.92,
+      "end": 14.28,
+      "text": "First,"
+    },
+    {
+      "start": 14.82,
+      "end": 15.16,
+      "text": "prove"
+    },
+    {
+      "start": 15.22,
+      "end": 15.34,
+      "text": "the"
+    },
+    {
+      "start": 15.44,
+      "end": 15.6,
+      "text": "app"
+    },
+    {
+      "start": 15.66,
+      "end": 15.78,
+      "text": "is"
+    },
+    {
+      "start": 15.86,
+      "end": 16.18,
+      "text": "yours."
+    },
+    {
+      "start": 16.9,
+      "end": 17.12,
+      "text": "Choose"
+    },
+    {
+      "start": 17.18,
+      "end": 17.22,
+      "text": "a"
+    },
+    {
+      "start": 17.28,
+      "end": 17.64,
+      "text": "DNS"
+    },
+    {
+      "start": 17.72,
+      "end": 18.08,
+      "text": "record,"
+    },
+    {
+      "start": 18.54,
+      "end": 18.6,
+      "text": "a"
+    },
+    {
+      "start": 18.68,
+      "end": 18.9,
+      "text": "meta"
+    },
+    {
+      "start": 18.96,
+      "end": 19.22,
+      "text": "tag,"
+    },
+    {
+      "start": 19.66,
+      "end": 19.78,
+      "text": "or"
+    },
+    {
+      "start": 19.86,
+      "end": 19.9,
+      "text": "a"
+    },
+    {
+      "start": 19.94,
+      "end": 20.54,
+      "text": "verification"
+    },
+    {
+      "start": 20.62,
+      "end": 20.88,
+      "text": "file."
+    },
+    {
+      "start": 21.5,
+      "end": 21.72,
+      "text": "Copy"
+    },
+    {
+      "start": 21.76,
+      "end": 21.82,
+      "text": "the"
+    },
+    {
+      "start": 21.84,
+      "end": 22.44,
+      "text": "instructions,"
+    },
+    {
+      "start": 22.92,
+      "end": 23.28,
+      "text": "publish"
+    },
+    {
+      "start": 23.34,
+      "end": 23.44,
+      "text": "your"
+    },
+    {
+      "start": 23.52,
+      "end": 23.82,
+      "text": "proof,"
+    },
+    {
+      "start": 24.16,
+      "end": 24.32,
+      "text": "and"
+    },
+    {
+      "start": 24.4,
+      "end": 24.66,
+      "text": "check"
+    },
+    {
+      "start": 24.74,
+      "end": 25.12,
+      "text": "ownership"
+    },
+    {
+      "start": 25.18,
+      "end": 25.5,
+      "text": "before"
+    },
+    {
+      "start": 25.56,
+      "end": 25.62,
+      "text": "the"
+    },
+    {
+      "start": 25.68,
+      "end": 25.96,
+      "text": "scanner"
+    },
+    {
+      "start": 26.02,
+      "end": 26.38,
+      "text": "starts."
+    },
+    {
+      "start": 27.5,
+      "end": 27.86,
+      "text": "Watch"
+    },
+    {
+      "start": 27.96,
+      "end": 28.48,
+      "text": "read-only"
+    },
+    {
+      "start": 28.54,
+      "end": 28.92,
+      "text": "checks"
+    },
+    {
+      "start": 29,
+      "end": 29.2,
+      "text": "move"
+    },
+    {
+      "start": 29.24,
+      "end": 29.42,
+      "text": "through"
+    },
+    {
+      "start": 29.48,
+      "end": 29.94,
+      "text": "bundles,"
+    },
+    {
+      "start": 30.34,
+      "end": 30.76,
+      "text": "headers,"
+    },
+    {
+      "start": 31.1,
+      "end": 31.22,
+      "text": "and"
+    },
+    {
+      "start": 31.32,
+      "end": 31.72,
+      "text": "access."
+    },
+    {
+      "start": 32.54,
+      "end": 32.72,
+      "text": "Open"
+    },
+    {
+      "start": 32.759,
+      "end": 32.82,
+      "text": "the"
+    },
+    {
+      "start": 32.86,
+      "end": 33.24,
+      "text": "request"
+    },
+    {
+      "start": 33.32,
+      "end": 33.58,
+      "text": "log"
+    },
+    {
+      "start": 33.62,
+      "end": 33.72,
+      "text": "to"
+    },
+    {
+      "start": 33.8,
+      "end": 34.04,
+      "text": "see"
+    },
+    {
+      "start": 34.18,
+      "end": 34.46,
+      "text": "every"
+    },
+    {
+      "start": 34.56,
+      "end": 34.98,
+      "text": "URL"
+    },
+    {
+      "start": 35.36,
+      "end": 35.44,
+      "text": "and"
+    },
+    {
+      "start": 35.48,
+      "end": 35.62,
+      "text": "its"
+    },
+    {
+      "start": 35.68,
+      "end": 36.08,
+      "text": "purpose."
+    },
+    {
+      "start": 36.9,
+      "end": 37.02,
+      "text": "No"
+    },
+    {
+      "start": 37.08,
+      "end": 37.34,
+      "text": "attack"
+    },
+    {
+      "start": 37.38,
+      "end": 37.78,
+      "text": "payloads,"
+    },
+    {
+      "start": 38.36,
+      "end": 38.52,
+      "text": "no"
+    },
+    {
+      "start": 38.6,
+      "end": 38.82,
+      "text": "form"
+    },
+    {
+      "start": 38.88,
+      "end": 39.3,
+      "text": "submitted."
+    },
+    {
+      "start": 40.64,
+      "end": 40.72,
+      "text": "A"
+    },
+    {
+      "start": 40.82,
+      "end": 41.18,
+      "text": "key"
+    },
+    {
+      "start": 41.26,
+      "end": 41.42,
+      "text": "in"
+    },
+    {
+      "start": 41.48,
+      "end": 41.88,
+      "text": "browser"
+    },
+    {
+      "start": 41.96,
+      "end": 42.2,
+      "text": "code"
+    },
+    {
+      "start": 42.78,
+      "end": 42.92,
+      "text": "is"
+    },
+    {
+      "start": 42.96,
+      "end": 43.32,
+      "text": "visible"
+    },
+    {
+      "start": 43.36,
+      "end": 43.46,
+      "text": "to"
+    },
+    {
+      "start": 43.5,
+      "end": 43.94,
+      "text": "visitors."
+    },
+    {
+      "start": 44.92,
+      "end": 45.08,
+      "text": "Read"
+    },
+    {
+      "start": 45.14,
+      "end": 45.22,
+      "text": "the"
+    },
+    {
+      "start": 45.28,
+      "end": 45.62,
+      "text": "finding,"
+    },
+    {
+      "start": 46.26,
+      "end": 46.66,
+      "text": "inspect"
+    },
+    {
+      "start": 46.72,
+      "end": 46.88,
+      "text": "its"
+    },
+    {
+      "start": 46.94,
+      "end": 47.34,
+      "text": "location,"
+    },
+    {
+      "start": 47.8,
+      "end": 47.92,
+      "text": "and"
+    },
+    {
+      "start": 47.96,
+      "end": 48.32,
+      "text": "review"
+    },
+    {
+      "start": 48.42,
+      "end": 48.76,
+      "text": "masked"
+    },
+    {
+      "start": 48.86,
+      "end": 49.3,
+      "text": "evidence."
+    },
+    {
+      "start": 50.44,
+      "end": 50.74,
+      "text": "Rotate"
+    },
+    {
+      "start": 50.78,
+      "end": 50.86,
+      "text": "the"
+    },
+    {
+      "start": 50.92,
+      "end": 51.1,
+      "text": "key"
+    },
+    {
+      "start": 51.16,
+      "end": 51.24,
+      "text": "with"
+    },
+    {
+      "start": 51.28,
+      "end": 51.44,
+      "text": "its"
+    },
+    {
+      "start": 51.48,
+      "end": 51.88,
+      "text": "provider"
+    },
+    {
+      "start": 51.96,
+      "end": 52.28,
+      "text": "first,"
+    },
+    {
+      "start": 52.72,
+      "end": 52.92,
+      "text": "then"
+    },
+    {
+      "start": 53.02,
+      "end": 53.26,
+      "text": "move"
+    },
+    {
+      "start": 53.3,
+      "end": 53.38,
+      "text": "the"
+    },
+    {
+      "start": 53.44,
+      "end": 53.96,
+      "text": "capability"
+    },
+    {
+      "start": 54.14,
+      "end": 54.66,
+      "text": "server-side."
+    },
+    {
+      "start": 55.84,
+      "end": 56.4,
+      "text": "Database"
+    },
+    {
+      "start": 56.46,
+      "end": 56.92,
+      "text": "findings"
+    },
+    {
+      "start": 56.98,
+      "end": 57.24,
+      "text": "show"
+    },
+    {
+      "start": 57.32,
+      "end": 57.44,
+      "text": "what"
+    },
+    {
+      "start": 57.48,
+      "end": 57.6,
+      "text": "a"
+    },
+    {
+      "start": 57.66,
+      "end": 58.02,
+      "text": "public"
+    },
+    {
+      "start": 58.06,
+      "end": 58.22,
+      "text": "read"
+    },
+    {
+      "start": 58.28,
+      "end": 58.44,
+      "text": "can"
+    },
+    {
+      "start": 58.48,
+      "end": 58.82,
+      "text": "reveal."
+    },
+    {
+      "start": 59.6,
+      "end": 60.08,
+      "text": "Inspect"
+    },
+    {
+      "start": 60.16,
+      "end": 60.64,
+      "text": "counts"
+    },
+    {
+      "start": 60.7,
+      "end": 60.84,
+      "text": "and"
+    },
+    {
+      "start": 60.92,
+      "end": 61.2,
+      "text": "column"
+    },
+    {
+      "start": 61.24,
+      "end": 61.52,
+      "text": "names,"
+    },
+    {
+      "start": 61.98,
+      "end": 62.14,
+      "text": "not"
+    },
+    {
+      "start": 62.2,
+      "end": 62.56,
+      "text": "customer"
+    },
+    {
+      "start": 62.6,
+      "end": 63,
+      "text": "values."
+    },
+    {
+      "start": 64,
+      "end": 64.28,
+      "text": "Review"
+    },
+    {
+      "start": 64.34,
+      "end": 64.42,
+      "text": "the"
+    },
+    {
+      "start": 64.48,
+      "end": 64.94,
+      "text": "suggested"
+    },
+    {
+      "start": 65,
+      "end": 65.459,
+      "text": "database"
+    },
+    {
+      "start": 65.519,
+      "end": 65.88,
+      "text": "changes"
+    },
+    {
+      "start": 65.94,
+      "end": 66.06,
+      "text": "with"
+    },
+    {
+      "start": 66.1,
+      "end": 66.22,
+      "text": "your"
+    },
+    {
+      "start": 66.3,
+      "end": 66.54,
+      "text": "team."
+    },
+    {
+      "start": 67.38,
+      "end": 67.74,
+      "text": "Kotei"
+    },
+    {
+      "start": 67.8,
+      "end": 68,
+      "text": "never"
+    },
+    {
+      "start": 68.06,
+      "end": 68.68,
+      "text": "executes"
+    },
+    {
+      "start": 68.86,
+      "end": 69.3,
+      "text": "SQL"
+    },
+    {
+      "start": 69.38,
+      "end": 69.5,
+      "text": "in"
+    },
+    {
+      "start": 69.56,
+      "end": 69.7,
+      "text": "your"
+    },
+    {
+      "start": 69.74,
+      "end": 70.28,
+      "text": "database."
+    },
+    {
+      "start": 71.42,
+      "end": 71.5,
+      "text": "An"
+    },
+    {
+      "start": 71.6,
+      "end": 71.9,
+      "text": "admin"
+    },
+    {
+      "start": 71.96,
+      "end": 72.3,
+      "text": "button"
+    },
+    {
+      "start": 72.38,
+      "end": 72.54,
+      "text": "can"
+    },
+    {
+      "start": 72.58,
+      "end": 72.7,
+      "text": "be"
+    },
+    {
+      "start": 72.8,
+      "end": 73.1,
+      "text": "hidden"
+    },
+    {
+      "start": 73.6,
+      "end": 73.76,
+      "text": "while"
+    },
+    {
+      "start": 73.82,
+      "end": 74.08,
+      "text": "its"
+    },
+    {
+      "start": 74.16,
+      "end": 74.72,
+      "text": "endpoint"
+    },
+    {
+      "start": 74.78,
+      "end": 75.26,
+      "text": "remains"
+    },
+    {
+      "start": 75.38,
+      "end": 75.66,
+      "text": "open."
+    },
+    {
+      "start": 76.54,
+      "end": 76.92,
+      "text": "Inspect"
+    },
+    {
+      "start": 76.96,
+      "end": 77.08,
+      "text": "the"
+    },
+    {
+      "start": 77.16,
+      "end": 77.88,
+      "text": "unauthenticated"
+    },
+    {
+      "start": 77.92,
+      "end": 78.44,
+      "text": "response"
+    },
+    {
+      "start": 78.88,
+      "end": 79,
+      "text": "and"
+    },
+    {
+      "start": 79.04,
+      "end": 79.2,
+      "text": "the"
+    },
+    {
+      "start": 79.3,
+      "end": 79.66,
+      "text": "evidence"
+    },
+    {
+      "start": 79.72,
+      "end": 80,
+      "text": "behind"
+    },
+    {
+      "start": 80.02,
+      "end": 80.1,
+      "text": "the"
+    },
+    {
+      "start": 80.16,
+      "end": 80.54,
+      "text": "finding."
+    },
+    {
+      "start": 81.54,
+      "end": 81.88,
+      "text": "Optional"
+    },
+    {
+      "start": 81.94,
+      "end": 82.18,
+      "text": "account"
+    },
+    {
+      "start": 82.22,
+      "end": 82.48,
+      "text": "checks"
+    },
+    {
+      "start": 82.9,
+      "end": 83.16,
+      "text": "need"
+    },
+    {
+      "start": 83.24,
+      "end": 83.38,
+      "text": "an"
+    },
+    {
+      "start": 83.48,
+      "end": 83.78,
+      "text": "owner's"
+    },
+    {
+      "start": 83.82,
+      "end": 84.24,
+      "text": "permission,"
+    },
+    {
+      "start": 84.8,
+      "end": 84.96,
+      "text": "not"
+    },
+    {
+      "start": 85,
+      "end": 85.04,
+      "text": "a"
+    },
+    {
+      "start": 85.1,
+      "end": 85.4,
+      "text": "guess."
+    },
+    {
+      "start": 86.46,
+      "end": 86.78,
+      "text": "Choose"
+    },
+    {
+      "start": 86.82,
+      "end": 86.96,
+      "text": "your"
+    },
+    {
+      "start": 87.04,
+      "end": 87.56,
+      "text": "builder's"
+    },
+    {
+      "start": 87.64,
+      "end": 87.86,
+      "text": "fix"
+    },
+    {
+      "start": 87.9,
+      "end": 88.22,
+      "text": "prompt,"
+    },
+    {
+      "start": 88.82,
+      "end": 89.1,
+      "text": "copy"
+    },
+    {
+      "start": 89.14,
+      "end": 89.24,
+      "text": "it,"
+    },
+    {
+      "start": 89.74,
+      "end": 90.02,
+      "text": "review"
+    },
+    {
+      "start": 90.06,
+      "end": 90.12,
+      "text": "the"
+    },
+    {
+      "start": 90.16,
+      "end": 91.06,
+      "text": "configuration"
+    },
+    {
+      "start": 91.14,
+      "end": 91.24,
+      "text": "or"
+    },
+    {
+      "start": 91.3,
+      "end": 91.76,
+      "text": "downloadable"
+    },
+    {
+      "start": 91.86,
+      "end": 92.16,
+      "text": "patch,"
+    },
+    {
+      "start": 92.52,
+      "end": 92.66,
+      "text": "and"
+    },
+    {
+      "start": 92.74,
+      "end": 93.22,
+      "text": "redeploy."
+    },
+    {
+      "start": 93.98,
+      "end": 94.46,
+      "text": "Request"
+    },
+    {
+      "start": 94.54,
+      "end": 94.6,
+      "text": "a"
+    },
+    {
+      "start": 94.66,
+      "end": 95.06,
+      "text": "recheck"
+    },
+    {
+      "start": 95.1,
+      "end": 95.18,
+      "text": "to"
+    },
+    {
+      "start": 95.26,
+      "end": 95.46,
+      "text": "see"
+    },
+    {
+      "start": 95.52,
+      "end": 95.68,
+      "text": "what"
+    },
+    {
+      "start": 95.74,
+      "end": 96.08,
+      "text": "changed."
+    },
+    {
+      "start": 96.9,
+      "end": 97.16,
+      "text": "GitHub"
+    },
+    {
+      "start": 97.2,
+      "end": 97.34,
+      "text": "pull"
+    },
+    {
+      "start": 97.38,
+      "end": 98,
+      "text": "requests"
+    },
+    {
+      "start": 98.06,
+      "end": 98.14,
+      "text": "in"
+    },
+    {
+      "start": 98.18,
+      "end": 98.34,
+      "text": "this"
+    },
+    {
+      "start": 98.38,
+      "end": 98.6,
+      "text": "demo"
+    },
+    {
+      "start": 99.02,
+      "end": 99.16,
+      "text": "are"
+    },
+    {
+      "start": 99.22,
+      "end": 99.56,
+      "text": "clearly"
+    },
+    {
+      "start": 99.6,
+      "end": 99.9,
+      "text": "labeled"
+    },
+    {
+      "start": 100.2,
+      "end": 100.7,
+      "text": "simulated."
+    },
+    {
+      "start": 101.92,
+      "end": 102.2,
+      "text": "Review"
+    },
+    {
+      "start": 102.26,
+      "end": 102.82,
+      "text": "monitors,"
+    },
+    {
+      "start": 103.28,
+      "end": 103.66,
+      "text": "alerts,"
+    },
+    {
+      "start": 104.06,
+      "end": 104.22,
+      "text": "and"
+    },
+    {
+      "start": 104.3,
+      "end": 104.58,
+      "text": "scan"
+    },
+    {
+      "start": 104.62,
+      "end": 104.98,
+      "text": "history."
+    },
+    {
+      "start": 105.82,
+      "end": 106,
+      "text": "Keep"
+    },
+    {
+      "start": 106.06,
+      "end": 106.1,
+      "text": "a"
+    },
+    {
+      "start": 106.16,
+      "end": 106.42,
+      "text": "dated"
+    },
+    {
+      "start": 106.5,
+      "end": 106.88,
+      "text": "status"
+    },
+    {
+      "start": 107.24,
+      "end": 107.52,
+      "text": "instead"
+    },
+    {
+      "start": 107.56,
+      "end": 107.64,
+      "text": "of"
+    },
+    {
+      "start": 107.68,
+      "end": 107.74,
+      "text": "a"
+    },
+    {
+      "start": 107.78,
+      "end": 108.1,
+      "text": "promise"
+    },
+    {
+      "start": 108.14,
+      "end": 108.24,
+      "text": "of"
+    },
+    {
+      "start": 108.28,
+      "end": 108.64,
+      "text": "safety,"
+    },
+    {
+      "start": 109.24,
+      "end": 109.4,
+      "text": "and"
+    },
+    {
+      "start": 109.46,
+      "end": 109.7,
+      "text": "share"
+    },
+    {
+      "start": 109.74,
+      "end": 110.16,
+      "text": "read-only"
+    },
+    {
+      "start": 110.2,
+      "end": 110.54,
+      "text": "reports"
+    },
+    {
+      "start": 110.58,
+      "end": 110.7,
+      "text": "with"
+    },
+    {
+      "start": 110.76,
+      "end": 111.12,
+      "text": "clients."
+    },
+    {
+      "start": 111.88,
+      "end": 112.32,
+      "text": "Automated"
+    },
+    {
+      "start": 112.36,
+      "end": 112.62,
+      "text": "checks"
+    },
+    {
+      "start": 112.68,
+      "end": 113.14,
+      "text": "describe"
+    },
+    {
+      "start": 113.5,
+      "end": 113.64,
+      "text": "what"
+    },
+    {
+      "start": 113.7,
+      "end": 113.88,
+      "text": "was"
+    },
+    {
+      "start": 113.96,
+      "end": 114.2,
+      "text": "checked,"
+    },
+    {
+      "start": 114.68,
+      "end": 114.92,
+      "text": "not"
+    },
+    {
+      "start": 115,
+      "end": 115.36,
+      "text": "everything"
+    },
+    {
+      "start": 115.42,
+      "end": 115.52,
+      "text": "that"
+    },
+    {
+      "start": 115.56,
+      "end": 115.68,
+      "text": "could"
+    },
+    {
+      "start": 115.72,
+      "end": 115.84,
+      "text": "go"
+    },
+    {
+      "start": 115.88,
+      "end": 116.14,
+      "text": "wrong."
+    },
+    {
+      "start": 117.34,
+      "end": 117.78,
+      "text": "Designed"
+    },
+    {
+      "start": 117.8,
+      "end": 117.9,
+      "text": "and"
+    },
+    {
+      "start": 117.94,
+      "end": 118.36,
+      "text": "developed"
+    },
+    {
+      "start": 118.42,
+      "end": 118.58,
+      "text": "by"
+    },
+    {
+      "start": 118.66,
+      "end": 118.86,
+      "text": "My"
+    },
+    {
+      "start": 118.9,
+      "end": 119.22,
+      "text": "Design"
+    },
+    {
+      "start": 119.28,
+      "end": 119.74,
+      "text": "Nexus."
+    },
+    {
+      "start": 120.62,
+      "end": 121,
+      "text": "Contact"
+    },
+    {
+      "start": 121.06,
+      "end": 121.16,
+      "text": "us"
+    },
+    {
+      "start": 121.2,
+      "end": 121.28,
+      "text": "on"
+    },
+    {
+      "start": 121.34,
+      "end": 121.78,
+      "text": "WhatsApp"
+    },
+    {
+      "start": 121.84,
+      "end": 122,
+      "text": "at"
+    },
+    {
+      "start": 122.36,
+      "end": 123.1,
+      "text": "+91"
+    },
+    {
+      "start": 123.62,
+      "end": 124.56,
+      "text": "8861"
+    },
+    {
+      "start": 125.22,
+      "end": 125.8,
+      "text": "241"
+    },
+    {
+      "start": 126.12,
+      "end": 126.86,
+      "text": "984"
+    },
+    {
+      "start": 127.38,
+      "end": 127.46,
+      "text": "to"
+    },
+    {
+      "start": 127.5,
+      "end": 127.64,
+      "text": "get"
+    },
+    {
+      "start": 127.72,
+      "end": 128.1,
+      "text": "started"
+    },
+    {
+      "start": 128.24,
+      "end": 128.4,
+      "text": "free"
+    },
+    {
+      "start": 128.46,
+      "end": 128.72,
+      "text": "today."
+    }
+  ]
+}

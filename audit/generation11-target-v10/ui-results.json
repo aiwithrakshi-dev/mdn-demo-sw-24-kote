@@ -1,0 +1,1041 @@
+{
+  "routeResolution": {
+    "status": "resolved",
+    "source": "read-only API",
+    "notExamined": [],
+    "ids": {
+      "appId": "1",
+      "scanId": "60077",
+      "findingId": "60460",
+      "scanFinishedAt": "2026-12-04 10:00:37",
+      "scanEvidence": {
+        "status": "completed",
+        "executed": true,
+        "seededHistory": false,
+        "seedMarker": null
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "a-07-app-scans-60077-populated-390-dark",
+      "routeId": "A-07",
+      "route": "/app/scans/60077",
+      "templateRoute": "/app/scans/__SCAN_ID__",
+      "state": "populated",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "fixtureMetadata": {
+        "routeId": "A-07",
+        "state": "populated",
+        "source": "read-only API response",
+        "resolvedIds": {
+          "appId": "1",
+          "scanId": "60077",
+          "findingId": "60460",
+          "scanFinishedAt": "2026-12-04 10:00:37",
+          "scanEvidence": {
+            "status": "completed",
+            "executed": true,
+            "seededHistory": false,
+            "seedMarker": null
+          }
+        },
+        "syntheticResponse": false,
+        "seededHistory": false,
+        "actualExecuted": true,
+        "actualExecutedScannerProof": false,
+        "scannerProof": "not established by UI capture; this is read-only rendering evidence only",
+        "mutationPolicy": "no database writes, no scanner start, no form submission"
+      },
+      "overflow": false,
+      "scrollWidth": 390,
+      "outside": [],
+      "phoneTouch": [],
+      "desktopTouch": [],
+      "touch": [],
+      "clipping": [],
+      "overlap": [
+        {
+          "a": "CriticalPublic full-access key in browser bundleA full-access service key was found in JavaScript th",
+          "b": "Apps",
+          "area": 2321.71875,
+          "reason": "hit-test-obscured"
+        },
+        {
+          "a": "CriticalPublic full-access key in browser bundleA full-access service key was found in JavaScript th",
+          "b": "Findings",
+          "area": 4024.3125,
+          "reason": "hit-test-obscured"
+        },
+        {
+          "a": "CriticalPublic full-access key in browser bundleA full-access service key was found in JavaScript th",
+          "b": "Fixes",
+          "area": 4024.3125,
+          "reason": "hit-test-obscured"
+        },
+        {
+          "a": "CriticalPublic full-access key in browser bundleA full-access service key was found in JavaScript th",
+          "b": "Monitors",
+          "area": 4024.3125,
+          "reason": "hit-test-obscured"
+        },
+        {
+          "a": "CriticalPublic full-access key in browser bundleA full-access service key was found in JavaScript th",
+          "b": "More workspace views",
+          "area": 2321.71875,
+          "reason": "hit-test-obscured"
+        },
+        {
+          "a": "HighAI provider key in browser bundleAn AI provider key was found in browser code and should be rota",
+          "b": "Apps",
+          "area": 513.28125,
+          "reason": "hit-test-obscured"
+        },
+        {
+          "a": "HighAI provider key in browser bundleAn AI provider key was found in browser code and should be rota",
+          "b": "Findings",
+          "area": 889.6875,
+          "reason": "hit-test-obscured"
+        },
+        {
+          "a": "HighAI provider key in browser bundleAn AI provider key was found in browser code and should be rota",
+          "b": "Fixes",
+          "area": 889.6875,
+          "reason": "hit-test-obscured"
+        },
+        {
+          "a": "HighAI provider key in browser bundleAn AI provider key was found in browser code and should be rota",
+          "b": "Monitors",
+          "area": 889.6875,
+          "reason": "hit-test-obscured"
+        },
+        {
+          "a": "HighAI provider key in browser bundleAn AI provider key was found in browser code and should be rota",
+          "b": "More workspace views",
+          "area": 513.28125,
+          "reason": "hit-test-obscured"
+        }
+      ],
+      "floatingOverlap": [
+        {
+          "floating": "Mobile navigation",
+          "covered": [
+            "CriticalPublic full-access key in browser bundleA full-access service key was found in JavaScript th",
+            "HighAI provider key in browser bundleAn AI provider key was found in browser code and should be rota"
+          ],
+          "box": {
+            "x": 0,
+            "y": 780,
+            "left": 0,
+            "top": 780,
+            "right": 390,
+            "bottom": 844,
+            "width": 390,
+            "height": 64
+          },
+          "reason": "focusable-target-obscured-by-floating-layer"
+        }
+      ],
+      "offscreenIntentional": [],
+      "offscreenFixed": [],
+      "obscuredFocus": [],
+      "inertFocus": [],
+      "alignment": [],
+      "spacing": {
+        "examined": 180,
+        "mismatches": [],
+        "tokenValues": [
+          4,
+          8,
+          12,
+          16,
+          20,
+          24,
+          32,
+          40,
+          56,
+          80
+        ]
+      },
+      "typography": {
+        "examined": 180,
+        "mismatches": [],
+        "allowed": [
+          12,
+          13,
+          15,
+          16,
+          20,
+          28,
+          40,
+          64
+        ]
+      },
+      "colors": {
+        "examined": 4,
+        "mismatches": [
+          {
+            "tag": "A",
+            "selector": "*, ::after, ::before, ::backdrop, ::file-selector-button",
+            "property": "borderTopColor",
+            "value": "rgba(0, 0, 0, 0)",
+            "source": "currentcolor",
+            "rendered": true
+          },
+          {
+            "tag": "A",
+            "selector": "*, ::after, ::before, ::backdrop, ::file-selector-button",
+            "property": "borderRightColor",
+            "value": "rgba(0, 0, 0, 0)",
+            "source": "currentcolor",
+            "rendered": true
+          },
+          {
+            "tag": "A",
+            "selector": "*, ::after, ::before, ::backdrop, ::file-selector-button",
+            "property": "borderBottomColor",
+            "value": "rgba(0, 0, 0, 0)",
+            "source": "currentcolor",
+            "rendered": true
+          },
+          {
+            "tag": "A",
+            "selector": "*, ::after, ::before, ::backdrop, ::file-selector-button",
+            "property": "borderLeftColor",
+            "value": "rgba(0, 0, 0, 0)",
+            "source": "currentcolor",
+            "rendered": true
+          }
+        ],
+        "exceptions": [
+          "0px, auto, normal, inherit, currentColor, transparent, percentages, and native control values are not spacing-token failures.",
+          "Borders, outlines, icon geometry, and deliberate 6/7/9px radii are not spacing-token checks.",
+          "Line-height is checked against the documented type leading values rather than raw unitless declarations.",
+          "Generated utility CSS, native controls, Radix portals, and CodeMirror internals are reported as exceptions when their stylesheet cannot be mapped to the app token sheet."
+        ]
+      },
+      "media": {
+        "examined": 0,
+        "mismatches": []
+      },
+      "focus": {
+        "examined": 35,
+        "focusRuleCount": 16,
+        "missing": [],
+        "method": "programmatic focus plus :focus-visible stylesheet inspection"
+      },
+      "reducedMotion": {
+        "examined": true,
+        "violations": []
+      },
+      "cls": 0.38942435656984686,
+      "longTasks": [
+        {
+          "duration": 94,
+          "startTime": 272.5
+        }
+      ],
+      "redaction": {
+        "checked": true,
+        "violations": []
+      },
+      "headingCount": 1,
+      "credit": true,
+      "fullCredit": true,
+      "contact": true,
+      "heading": "Scan report",
+      "loading": false,
+      "deadPlaceholder": false,
+      "performance": {
+        "cls": 0.38942435656984686,
+        "longTasks": [
+          {
+            "duration": 94,
+            "startTime": 272.5
+          }
+        ],
+        "observers": {
+          "cls": true,
+          "longTask": true
+        },
+        "scope": "Development-source diagnostic; cumulative entries may include audit instrumentation. Not an isolated production interaction baseline."
+      },
+      "axe": [],
+      "errors": [
+        "INTERACTIVE_OVERLAP 10",
+        "STICKY_OR_FLOATING_COVERAGE 1",
+        "NON_TOKEN_COLOR 4",
+        "CLS_OVER_BUDGET 0.3894",
+        "LONG_TASK_OVER_50MS 1"
+      ],
+      "apiErrors": [],
+      "notExamined": [],
+      "manualNeeded": [
+        "screen-reader traversal and announcement quality",
+        "expert visual score review (layout, hierarchy, copy, motion)",
+        "200% zoom, 320px reflow, and text-spacing override",
+        "low-end Android / slow-4G interaction review",
+        "tagged PDF reading order and page-break review"
+      ],
+      "output": "/home/ubuntu/koteapp/audit/generation11-target-v10/a-07-app-scans-60077-populated-390-dark.png",
+      "stitchedOutput": "/home/ubuntu/koteapp/audit/generation11-target-v10/a-07-app-scans-60077-populated-390-dark-stitched.png",
+      "segments": 5
+    },
+    {
+      "id": "a-07-app-scans-60077-populated-390-light",
+      "routeId": "A-07",
+      "route": "/app/scans/60077",
+      "templateRoute": "/app/scans/__SCAN_ID__",
+      "state": "populated",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "fixtureMetadata": {
+        "routeId": "A-07",
+        "state": "populated",
+        "source": "read-only API response",
+        "resolvedIds": {
+          "appId": "1",
+          "scanId": "60077",
+          "findingId": "60460",
+          "scanFinishedAt": "2026-12-04 10:00:37",
+          "scanEvidence": {
+            "status": "completed",
+            "executed": true,
+            "seededHistory": false,
+            "seedMarker": null
+          }
+        },
+        "syntheticResponse": false,
+        "seededHistory": false,
+        "actualExecuted": true,
+        "actualExecutedScannerProof": false,
+        "scannerProof": "not established by UI capture; this is read-only rendering evidence only",
+        "mutationPolicy": "no database writes, no scanner start, no form submission"
+      },
+      "overflow": false,
+      "scrollWidth": 390,
+      "outside": [],
+      "phoneTouch": [],
+      "desktopTouch": [],
+      "touch": [],
+      "clipping": [],
+      "overlap": [
+        {
+          "a": "CriticalPublic full-access key in browser bundleA full-access service key was found in JavaScript th",
+          "b": "Apps",
+          "area": 2321.71875,
+          "reason": "hit-test-obscured"
+        },
+        {
+          "a": "CriticalPublic full-access key in browser bundleA full-access service key was found in JavaScript th",
+          "b": "Findings",
+          "area": 4024.3125,
+          "reason": "hit-test-obscured"
+        },
+        {
+          "a": "CriticalPublic full-access key in browser bundleA full-access service key was found in JavaScript th",
+          "b": "Fixes",
+          "area": 4024.3125,
+          "reason": "hit-test-obscured"
+        },
+        {
+          "a": "CriticalPublic full-access key in browser bundleA full-access service key was found in JavaScript th",
+          "b": "Monitors",
+          "area": 4024.3125,
+          "reason": "hit-test-obscured"
+        },
+        {
+          "a": "CriticalPublic full-access key in browser bundleA full-access service key was found in JavaScript th",
+          "b": "More workspace views",
+          "area": 2321.71875,
+          "reason": "hit-test-obscured"
+        },
+        {
+          "a": "HighAI provider key in browser bundleAn AI provider key was found in browser code and should be rota",
+          "b": "Apps",
+          "area": 513.28125,
+          "reason": "hit-test-obscured"
+        },
+        {
+          "a": "HighAI provider key in browser bundleAn AI provider key was found in browser code and should be rota",
+          "b": "Findings",
+          "area": 889.6875,
+          "reason": "hit-test-obscured"
+        },
+        {
+          "a": "HighAI provider key in browser bundleAn AI provider key was found in browser code and should be rota",
+          "b": "Fixes",
+          "area": 889.6875,
+          "reason": "hit-test-obscured"
+        },
+        {
+          "a": "HighAI provider key in browser bundleAn AI provider key was found in browser code and should be rota",
+          "b": "Monitors",
+          "area": 889.6875,
+          "reason": "hit-test-obscured"
+        },
+        {
+          "a": "HighAI provider key in browser bundleAn AI provider key was found in browser code and should be rota",
+          "b": "More workspace views",
+          "area": 513.28125,
+          "reason": "hit-test-obscured"
+        }
+      ],
+      "floatingOverlap": [
+        {
+          "floating": "Mobile navigation",
+          "covered": [
+            "CriticalPublic full-access key in browser bundleA full-access service key was found in JavaScript th",
+            "HighAI provider key in browser bundleAn AI provider key was found in browser code and should be rota"
+          ],
+          "box": {
+            "x": 0,
+            "y": 780,
+            "left": 0,
+            "top": 780,
+            "right": 390,
+            "bottom": 844,
+            "width": 390,
+            "height": 64
+          },
+          "reason": "focusable-target-obscured-by-floating-layer"
+        }
+      ],
+      "offscreenIntentional": [],
+      "offscreenFixed": [],
+      "obscuredFocus": [],
+      "inertFocus": [],
+      "alignment": [],
+      "spacing": {
+        "examined": 180,
+        "mismatches": [],
+        "tokenValues": [
+          4,
+          8,
+          12,
+          16,
+          20,
+          24,
+          32,
+          40,
+          56,
+          80
+        ]
+      },
+      "typography": {
+        "examined": 180,
+        "mismatches": [],
+        "allowed": [
+          12,
+          13,
+          15,
+          16,
+          20,
+          28,
+          40,
+          64
+        ]
+      },
+      "colors": {
+        "examined": 4,
+        "mismatches": [
+          {
+            "tag": "A",
+            "selector": "*, ::after, ::before, ::backdrop, ::file-selector-button",
+            "property": "borderTopColor",
+            "value": "rgba(0, 0, 0, 0)",
+            "source": "currentcolor",
+            "rendered": true
+          },
+          {
+            "tag": "A",
+            "selector": "*, ::after, ::before, ::backdrop, ::file-selector-button",
+            "property": "borderRightColor",
+            "value": "rgba(0, 0, 0, 0)",
+            "source": "currentcolor",
+            "rendered": true
+          },
+          {
+            "tag": "A",
+            "selector": "*, ::after, ::before, ::backdrop, ::file-selector-button",
+            "property": "borderBottomColor",
+            "value": "rgba(0, 0, 0, 0)",
+            "source": "currentcolor",
+            "rendered": true
+          },
+          {
+            "tag": "A",
+            "selector": "*, ::after, ::before, ::backdrop, ::file-selector-button",
+            "property": "borderLeftColor",
+            "value": "rgba(0, 0, 0, 0)",
+            "source": "currentcolor",
+            "rendered": true
+          }
+        ],
+        "exceptions": [
+          "0px, auto, normal, inherit, currentColor, transparent, percentages, and native control values are not spacing-token failures.",
+          "Borders, outlines, icon geometry, and deliberate 6/7/9px radii are not spacing-token checks.",
+          "Line-height is checked against the documented type leading values rather than raw unitless declarations.",
+          "Generated utility CSS, native controls, Radix portals, and CodeMirror internals are reported as exceptions when their stylesheet cannot be mapped to the app token sheet."
+        ]
+      },
+      "media": {
+        "examined": 0,
+        "mismatches": []
+      },
+      "focus": {
+        "examined": 35,
+        "focusRuleCount": 16,
+        "missing": [],
+        "method": "programmatic focus plus :focus-visible stylesheet inspection"
+      },
+      "reducedMotion": {
+        "examined": true,
+        "violations": []
+      },
+      "cls": 0.38942435656984686,
+      "longTasks": [
+        {
+          "duration": 94,
+          "startTime": 270.09999999962747
+        }
+      ],
+      "redaction": {
+        "checked": true,
+        "violations": []
+      },
+      "headingCount": 1,
+      "credit": true,
+      "fullCredit": true,
+      "contact": true,
+      "heading": "Scan report",
+      "loading": false,
+      "deadPlaceholder": false,
+      "performance": {
+        "cls": 0.38942435656984686,
+        "longTasks": [
+          {
+            "duration": 94,
+            "startTime": 270.09999999962747
+          }
+        ],
+        "observers": {
+          "cls": true,
+          "longTask": true
+        },
+        "scope": "Development-source diagnostic; cumulative entries may include audit instrumentation. Not an isolated production interaction baseline."
+      },
+      "axe": [],
+      "errors": [
+        "INTERACTIVE_OVERLAP 10",
+        "STICKY_OR_FLOATING_COVERAGE 1",
+        "NON_TOKEN_COLOR 4",
+        "CLS_OVER_BUDGET 0.3894",
+        "LONG_TASK_OVER_50MS 1"
+      ],
+      "apiErrors": [],
+      "notExamined": [],
+      "manualNeeded": [
+        "screen-reader traversal and announcement quality",
+        "expert visual score review (layout, hierarchy, copy, motion)",
+        "200% zoom, 320px reflow, and text-spacing override",
+        "low-end Android / slow-4G interaction review",
+        "tagged PDF reading order and page-break review"
+      ],
+      "output": "/home/ubuntu/koteapp/audit/generation11-target-v10/a-07-app-scans-60077-populated-390-light.png",
+      "stitchedOutput": "/home/ubuntu/koteapp/audit/generation11-target-v10/a-07-app-scans-60077-populated-390-light-stitched.png",
+      "segments": 5
+    },
+    {
+      "id": "a-07-app-scans-60077-populated-1440-dark",
+      "routeId": "A-07",
+      "route": "/app/scans/60077",
+      "templateRoute": "/app/scans/__SCAN_ID__",
+      "state": "populated",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "fixtureMetadata": {
+        "routeId": "A-07",
+        "state": "populated",
+        "source": "read-only API response",
+        "resolvedIds": {
+          "appId": "1",
+          "scanId": "60077",
+          "findingId": "60460",
+          "scanFinishedAt": "2026-12-04 10:00:37",
+          "scanEvidence": {
+            "status": "completed",
+            "executed": true,
+            "seededHistory": false,
+            "seedMarker": null
+          }
+        },
+        "syntheticResponse": false,
+        "seededHistory": false,
+        "actualExecuted": true,
+        "actualExecutedScannerProof": false,
+        "scannerProof": "not established by UI capture; this is read-only rendering evidence only",
+        "mutationPolicy": "no database writes, no scanner start, no form submission"
+      },
+      "overflow": false,
+      "scrollWidth": 1440,
+      "outside": [],
+      "phoneTouch": [],
+      "desktopTouch": [],
+      "touch": [],
+      "clipping": [],
+      "overlap": [
+        {
+          "a": "Settings",
+          "b": "CriticalPublic full-access key in browser bundleA full-access service key was found in JavaScript th",
+          "area": 3075.9375,
+          "reason": "hit-test-obscured"
+        },
+        {
+          "a": "About Kote",
+          "b": "MediumMissing Content-Security-PolicyThe response does not define a Content-Security-Policy header.K",
+          "area": 3606.09375,
+          "reason": "hit-test-obscured"
+        },
+        {
+          "a": "https://www.mydesignnexus.in/ (opens in new tab)",
+          "b": "LowKT-HD-003This automated check returned evidence for review.KT-HD-003 · /demo-apps/chai-corner",
+          "area": 2064,
+          "reason": "hit-test-obscured"
+        },
+        {
+          "a": "Chat with mydesignnexus on WhatsApp",
+          "b": "LowKT-HD-003This automated check returned evidence for review.KT-HD-003 · /demo-apps/chai-corner",
+          "area": 2280,
+          "reason": "hit-test-obscured"
+        },
+        {
+          "a": "Chat with mydesignnexus on WhatsApp",
+          "b": "LowKT-HD-003This automated check returned evidence for review.KT-HD-003 · /demo-apps/chai-corner",
+          "area": 1558.8125,
+          "reason": "hit-test-obscured"
+        },
+        {
+          "a": "Chat with mydesignnexus on WhatsApp",
+          "b": "LowKT-HD-004This automated check returned evidence for review.KT-HD-004 · /demo-apps/chai-corner",
+          "area": 2361.1875,
+          "reason": "hit-test-obscured"
+        }
+      ],
+      "floatingOverlap": [
+        {
+          "floating": "Workspace sidebar",
+          "covered": [
+            "CriticalPublic full-access key in browser bundleA full-access service key was found in JavaScript th",
+            "HighAI provider key in browser bundleAn AI provider key was found in browser code and should be rota",
+            "MediumMissing Content-Security-PolicyThe response does not define a Content-Security-Policy header.K",
+            "LowKT-HD-003This automated check returned evidence for review.KT-HD-003 · /demo-apps/chai-corner",
+            "LowKT-HD-004This automated check returned evidence for review.KT-HD-004 · /demo-apps/chai-corner"
+          ],
+          "box": {
+            "x": 0,
+            "y": 0,
+            "left": 0,
+            "top": 0,
+            "right": 240,
+            "bottom": 900,
+            "width": 240,
+            "height": 900
+          },
+          "reason": "focusable-target-obscured-by-floating-layer"
+        }
+      ],
+      "offscreenIntentional": [],
+      "offscreenFixed": [],
+      "obscuredFocus": [],
+      "inertFocus": [],
+      "alignment": [],
+      "spacing": {
+        "examined": 187,
+        "mismatches": [],
+        "tokenValues": [
+          4,
+          8,
+          12,
+          16,
+          20,
+          24,
+          32,
+          40,
+          56,
+          80
+        ]
+      },
+      "typography": {
+        "examined": 187,
+        "mismatches": [],
+        "allowed": [
+          12,
+          13,
+          15,
+          16,
+          20,
+          28,
+          40,
+          64
+        ]
+      },
+      "colors": {
+        "examined": 4,
+        "mismatches": [
+          {
+            "tag": "A",
+            "selector": "*, ::after, ::before, ::backdrop, ::file-selector-button",
+            "property": "borderTopColor",
+            "value": "rgba(0, 0, 0, 0)",
+            "source": "currentcolor",
+            "rendered": true
+          },
+          {
+            "tag": "A",
+            "selector": "*, ::after, ::before, ::backdrop, ::file-selector-button",
+            "property": "borderRightColor",
+            "value": "rgba(0, 0, 0, 0)",
+            "source": "currentcolor",
+            "rendered": true
+          },
+          {
+            "tag": "A",
+            "selector": "*, ::after, ::before, ::backdrop, ::file-selector-button",
+            "property": "borderBottomColor",
+            "value": "rgba(0, 0, 0, 0)",
+            "source": "currentcolor",
+            "rendered": true
+          },
+          {
+            "tag": "A",
+            "selector": "*, ::after, ::before, ::backdrop, ::file-selector-button",
+            "property": "borderLeftColor",
+            "value": "rgba(0, 0, 0, 0)",
+            "source": "currentcolor",
+            "rendered": true
+          }
+        ],
+        "exceptions": [
+          "0px, auto, normal, inherit, currentColor, transparent, percentages, and native control values are not spacing-token failures.",
+          "Borders, outlines, icon geometry, and deliberate 6/7/9px radii are not spacing-token checks.",
+          "Line-height is checked against the documented type leading values rather than raw unitless declarations.",
+          "Generated utility CSS, native controls, Radix portals, and CodeMirror internals are reported as exceptions when their stylesheet cannot be mapped to the app token sheet."
+        ]
+      },
+      "media": {
+        "examined": 0,
+        "mismatches": []
+      },
+      "focus": {
+        "examined": 41,
+        "focusRuleCount": 16,
+        "missing": [],
+        "method": "programmatic focus plus :focus-visible stylesheet inspection"
+      },
+      "reducedMotion": {
+        "examined": true,
+        "violations": []
+      },
+      "cls": 0.000352197265625,
+      "longTasks": [
+        {
+          "duration": 90,
+          "startTime": 209.90000000037253
+        }
+      ],
+      "redaction": {
+        "checked": true,
+        "violations": []
+      },
+      "headingCount": 1,
+      "credit": true,
+      "fullCredit": true,
+      "contact": true,
+      "heading": "Scan report",
+      "loading": false,
+      "deadPlaceholder": false,
+      "performance": {
+        "cls": 0.000352197265625,
+        "longTasks": [
+          {
+            "duration": 90,
+            "startTime": 209.90000000037253
+          }
+        ],
+        "observers": {
+          "cls": true,
+          "longTask": true
+        },
+        "scope": "Development-source diagnostic; cumulative entries may include audit instrumentation. Not an isolated production interaction baseline."
+      },
+      "axe": [],
+      "errors": [
+        "INTERACTIVE_OVERLAP 6",
+        "STICKY_OR_FLOATING_COVERAGE 1",
+        "NON_TOKEN_COLOR 4",
+        "LONG_TASK_OVER_50MS 1"
+      ],
+      "apiErrors": [],
+      "notExamined": [],
+      "manualNeeded": [
+        "screen-reader traversal and announcement quality",
+        "expert visual score review (layout, hierarchy, copy, motion)",
+        "200% zoom, 320px reflow, and text-spacing override",
+        "low-end Android / slow-4G interaction review",
+        "tagged PDF reading order and page-break review"
+      ],
+      "output": "/home/ubuntu/koteapp/audit/generation11-target-v10/a-07-app-scans-60077-populated-1440-dark.png",
+      "stitchedOutput": "/home/ubuntu/koteapp/audit/generation11-target-v10/a-07-app-scans-60077-populated-1440-dark-stitched.png",
+      "segments": 2
+    },
+    {
+      "id": "a-07-app-scans-60077-populated-1440-light",
+      "routeId": "A-07",
+      "route": "/app/scans/60077",
+      "templateRoute": "/app/scans/__SCAN_ID__",
+      "state": "populated",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "fixtureMetadata": {
+        "routeId": "A-07",
+        "state": "populated",
+        "source": "read-only API response",
+        "resolvedIds": {
+          "appId": "1",
+          "scanId": "60077",
+          "findingId": "60460",
+          "scanFinishedAt": "2026-12-04 10:00:37",
+          "scanEvidence": {
+            "status": "completed",
+            "executed": true,
+            "seededHistory": false,
+            "seedMarker": null
+          }
+        },
+        "syntheticResponse": false,
+        "seededHistory": false,
+        "actualExecuted": true,
+        "actualExecutedScannerProof": false,
+        "scannerProof": "not established by UI capture; this is read-only rendering evidence only",
+        "mutationPolicy": "no database writes, no scanner start, no form submission"
+      },
+      "overflow": false,
+      "scrollWidth": 1440,
+      "outside": [],
+      "phoneTouch": [],
+      "desktopTouch": [],
+      "touch": [],
+      "clipping": [],
+      "overlap": [
+        {
+          "a": "Settings",
+          "b": "CriticalPublic full-access key in browser bundleA full-access service key was found in JavaScript th",
+          "area": 3075.9375,
+          "reason": "hit-test-obscured"
+        },
+        {
+          "a": "About Kote",
+          "b": "MediumMissing Content-Security-PolicyThe response does not define a Content-Security-Policy header.K",
+          "area": 3606.09375,
+          "reason": "hit-test-obscured"
+        },
+        {
+          "a": "https://www.mydesignnexus.in/ (opens in new tab)",
+          "b": "LowKT-HD-003This automated check returned evidence for review.KT-HD-003 · /demo-apps/chai-corner",
+          "area": 2064,
+          "reason": "hit-test-obscured"
+        },
+        {
+          "a": "Chat with mydesignnexus on WhatsApp",
+          "b": "LowKT-HD-003This automated check returned evidence for review.KT-HD-003 · /demo-apps/chai-corner",
+          "area": 2280,
+          "reason": "hit-test-obscured"
+        },
+        {
+          "a": "Chat with mydesignnexus on WhatsApp",
+          "b": "LowKT-HD-003This automated check returned evidence for review.KT-HD-003 · /demo-apps/chai-corner",
+          "area": 1558.8125,
+          "reason": "hit-test-obscured"
+        },
+        {
+          "a": "Chat with mydesignnexus on WhatsApp",
+          "b": "LowKT-HD-004This automated check returned evidence for review.KT-HD-004 · /demo-apps/chai-corner",
+          "area": 2361.1875,
+          "reason": "hit-test-obscured"
+        }
+      ],
+      "floatingOverlap": [
+        {
+          "floating": "Workspace sidebar",
+          "covered": [
+            "CriticalPublic full-access key in browser bundleA full-access service key was found in JavaScript th",
+            "HighAI provider key in browser bundleAn AI provider key was found in browser code and should be rota",
+            "MediumMissing Content-Security-PolicyThe response does not define a Content-Security-Policy header.K",
+            "LowKT-HD-003This automated check returned evidence for review.KT-HD-003 · /demo-apps/chai-corner",
+            "LowKT-HD-004This automated check returned evidence for review.KT-HD-004 · /demo-apps/chai-corner"
+          ],
+          "box": {
+            "x": 0,
+            "y": 0,
+            "left": 0,
+            "top": 0,
+            "right": 240,
+            "bottom": 900,
+            "width": 240,
+            "height": 900
+          },
+          "reason": "focusable-target-obscured-by-floating-layer"
+        }
+      ],
+      "offscreenIntentional": [],
+      "offscreenFixed": [],
+      "obscuredFocus": [],
+      "inertFocus": [],
+      "alignment": [],
+      "spacing": {
+        "examined": 187,
+        "mismatches": [],
+        "tokenValues": [
+          4,
+          8,
+          12,
+          16,
+          20,
+          24,
+          32,
+          40,
+          56,
+          80
+        ]
+      },
+      "typography": {
+        "examined": 187,
+        "mismatches": [],
+        "allowed": [
+          12,
+          13,
+          15,
+          16,
+          20,
+          28,
+          40,
+          64
+        ]
+      },
+      "colors": {
+        "examined": 4,
+        "mismatches": [
+          {
+            "tag": "A",
+            "selector": "*, ::after, ::before, ::backdrop, ::file-selector-button",
+            "property": "borderTopColor",
+            "value": "rgba(0, 0, 0, 0)",
+            "source": "currentcolor",
+            "rendered": true
+          },
+          {
+            "tag": "A",
+            "selector": "*, ::after, ::before, ::backdrop, ::file-selector-button",
+            "property": "borderRightColor",
+            "value": "rgba(0, 0, 0, 0)",
+            "source": "currentcolor",
+            "rendered": true
+          },
+          {
+            "tag": "A",
+            "selector": "*, ::after, ::before, ::backdrop, ::file-selector-button",
+            "property": "borderBottomColor",
+            "value": "rgba(0, 0, 0, 0)",
+            "source": "currentcolor",
+            "rendered": true
+          },
+          {
+            "tag": "A",
+            "selector": "*, ::after, ::before, ::backdrop, ::file-selector-button",
+            "property": "borderLeftColor",
+            "value": "rgba(0, 0, 0, 0)",
+            "source": "currentcolor",
+            "rendered": true
+          }
+        ],
+        "exceptions": [
+          "0px, auto, normal, inherit, currentColor, transparent, percentages, and native control values are not spacing-token failures.",
+          "Borders, outlines, icon geometry, and deliberate 6/7/9px radii are not spacing-token checks.",
+          "Line-height is checked against the documented type leading values rather than raw unitless declarations.",
+          "Generated utility CSS, native controls, Radix portals, and CodeMirror internals are reported as exceptions when their stylesheet cannot be mapped to the app token sheet."
+        ]
+      },
+      "media": {
+        "examined": 0,
+        "mismatches": []
+      },
+      "focus": {
+        "examined": 41,
+        "focusRuleCount": 16,
+        "missing": [],
+        "method": "programmatic focus plus :focus-visible stylesheet inspection"
+      },
+      "reducedMotion": {
+        "examined": true,
+        "violations": []
+      },
+      "cls": 0.000352197265625,
+      "longTasks": [
+        {
+          "duration": 94,
+          "startTime": 227.90000000037253
+        }
+      ],
+      "redaction": {
+        "checked": true,
+        "violations": []
+      },
+      "headingCount": 1,
+      "credit": true,
+      "fullCredit": true,
+      "contact": true,
+      "heading": "Scan report",
+      "loading": false,
+      "deadPlaceholder": false,
+      "performance": {
+        "cls": 0.000352197265625,
+        "longTasks": [
+          {
+            "duration": 94,
+            "startTime": 227.90000000037253
+          }
+        ],
+        "observers": {
+          "cls": true,
+          "longTask": true
+        },
+        "scope": "Development-source diagnostic; cumulative entries may include audit instrumentation. Not an isolated production interaction baseline."
+      },
+      "axe": [],
+      "errors": [
+        "INTERACTIVE_OVERLAP 6",
+        "STICKY_OR_FLOATING_COVERAGE 1",
+        "NON_TOKEN_COLOR 4",
+        "LONG_TASK_OVER_50MS 1"
+      ],
+      "apiErrors": [],
+      "notExamined": [],
+      "manualNeeded": [
+        "screen-reader traversal and announcement quality",
+        "expert visual score review (layout, hierarchy, copy, motion)",
+        "200% zoom, 320px reflow, and text-spacing override",
+        "low-end Android / slow-4G interaction review",
+        "tagged PDF reading order and page-break review"
+      ],
+      "output": "/home/ubuntu/koteapp/audit/generation11-target-v10/a-07-app-scans-60077-populated-1440-light.png",
+      "stitchedOutput": "/home/ubuntu/koteapp/audit/generation11-target-v10/a-07-app-scans-60077-populated-1440-light-stitched.png",
+      "segments": 2
+    }
+  ]
+}

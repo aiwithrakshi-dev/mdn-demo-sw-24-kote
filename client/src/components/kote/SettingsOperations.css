@@ -1,0 +1,518 @@
+/*!
+ * Kote · Design & developed by mydesignnexus — https://www.mydesignnexus.in/
+ * mydesignnexus
+ */
+.kote-settings-page .workspace-section-header {
+  align-items: flex-start;
+}
+.kote-settings-layout {
+  align-items: start;
+}
+.kote-settings-nav {
+  position: sticky;
+  top: var(--s80);
+  padding-top: var(--s4);
+}
+.kote-settings-nav a {
+  min-height: 40px;
+  display: flex;
+  align-items: center;
+}
+.kote-settings-card {
+  min-width: 0;
+  overflow: hidden;
+}
+.kote-settings-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s24);
+}
+.kote-settings-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--s16);
+  margin-bottom: var(--s16);
+}
+.kote-settings-section-heading .section-title {
+  margin: var(--s4) 0 0;
+}
+.kote-settings-count {
+  color: var(--ink-2);
+  font-size: var(--label);
+  white-space: nowrap;
+  padding-top: var(--s4);
+}
+.kote-settings-member-list,
+.kote-settings-workspace-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s8);
+}
+.kote-settings-member {
+  display: flex;
+  align-items: center;
+  gap: var(--s12);
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--r10);
+  padding: var(--s12);
+  background: var(--surface);
+}
+.kote-settings-member .workspace-avatar {
+  flex: 0 0 auto;
+}
+.kote-settings-member > div {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s4);
+  min-width: 0;
+  flex: 1;
+}
+.kote-settings-member strong,
+.kote-settings-member small {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.kote-settings-member strong {
+  font-size: var(--body-sm);
+  color: var(--ink);
+}
+.kote-settings-member small {
+  font-size: var(--label);
+  color: var(--ink-2);
+}
+.kote-settings-member .pill {
+  flex: 0 0 auto;
+}
+.kote-settings-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s16);
+  max-width: 680px;
+}
+.kote-settings-invite {
+  border-top: 1px solid var(--line);
+  padding-top: var(--s24);
+}
+.kote-settings-form-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+  gap: var(--s16);
+}
+.kote-settings-form-grid-single {
+  grid-template-columns: 1fr;
+  max-width: 520px;
+}
+.kote-settings-form .workspace-field {
+  margin-bottom: 0;
+}
+.kote-settings-form .workspace-field input,
+.kote-settings-form .workspace-field select {
+  background: var(--surface-2);
+}
+.kote-settings-form .workspace-field input:disabled,
+.kote-settings-form .workspace-field select:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+.kote-settings-field-error {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s4);
+  margin-top: var(--s4);
+  color: var(--critical);
+  font-size: var(--label);
+  line-height: 1.45;
+}
+.kote-settings-field-error svg {
+  flex: 0 0 auto;
+  margin-top: var(--s4);
+}
+.kote-settings-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--s8);
+  flex-wrap: wrap;
+  border-top: 1px solid var(--line);
+  padding-top: var(--s16);
+}
+.kote-settings-actions .btn {
+  min-height: 40px;
+}
+.kote-settings-success {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s8);
+  color: var(--ok);
+  font-size: var(--body-sm);
+  line-height: 1.45;
+}
+.kote-settings-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s8);
+  border-radius: var(--r10);
+  padding: var(--s12);
+  font-size: var(--body-sm);
+  line-height: 1.5;
+}
+.kote-settings-notice svg {
+  flex: 0 0 auto;
+  margin-top: var(--s4);
+  color: var(--primary);
+}
+.kote-settings-notice p {
+  margin: 0;
+  color: var(--ink-2);
+}
+.kote-settings-notice-muted {
+  background: color-mix(in srgb, var(--primary) 6%, var(--surface));
+  border: 1px solid color-mix(in srgb, var(--primary) 22%, var(--line));
+}
+.kote-settings-empty {
+  display: flex;
+  align-items: center;
+  gap: var(--s8);
+  border: 1px dashed var(--line);
+  border-radius: var(--r10);
+  padding: var(--s16);
+  color: var(--ink-2);
+  font-size: var(--body-sm);
+}
+.kote-settings-empty svg {
+  color: var(--primary);
+  flex: 0 0 auto;
+}
+.kote-settings-empty p {
+  margin: 0;
+}
+.kote-settings-account {
+  display: flex;
+  align-items: center;
+  gap: var(--s12);
+  padding-bottom: var(--s20);
+  border-bottom: 1px solid var(--line);
+}
+.kote-settings-account .workspace-avatar {
+  width: 42px;
+  height: 42px;
+  flex: 0 0 auto;
+}
+.kote-settings-account > div {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s4);
+  min-width: 0;
+}
+.kote-settings-account strong {
+  font-size: var(--body-sm);
+}
+.kote-settings-account span,
+.kote-settings-account small {
+  font-size: var(--label);
+  color: var(--ink-2);
+  overflow-wrap: anywhere;
+}
+.kote-settings-integration-head {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s12);
+  padding-bottom: var(--s20);
+  border-bottom: 1px solid var(--line);
+}
+.kote-settings-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: var(--s40);
+  height: var(--s40);
+  border-radius: var(--r10);
+  background: var(--surface-2);
+  color: var(--primary);
+}
+.kote-settings-integration-head .section-title {
+  display: flex;
+  align-items: center;
+  gap: var(--s8);
+  flex-wrap: wrap;
+  margin: 0 0 var(--s4);
+}
+.kote-settings-integration-head p {
+  margin: 0;
+  line-height: 1.5;
+}
+.kote-settings-toggle {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s12);
+  border: 1px solid var(--line);
+  border-radius: var(--r10);
+  padding: var(--s12);
+  background: var(--surface);
+  cursor: pointer;
+}
+.kote-settings-toggle:has(input:disabled) {
+  cursor: not-allowed;
+  opacity: 0.72;
+}
+.kote-settings-toggle input {
+  accent-color: var(--primary);
+  margin-top: var(--s4);
+  flex: 0 0 auto;
+}
+.kote-settings-toggle span {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s4);
+}
+.kote-settings-toggle strong {
+  font-size: var(--body-sm);
+}
+.kote-settings-toggle small {
+  color: var(--ink-2);
+  font-size: var(--label);
+  line-height: 1.45;
+}
+.kote-settings-optional {
+  color: var(--ink-2);
+  font-weight: 400;
+}
+.kote-settings-retention-field {
+  max-width: 320px;
+}
+.kote-settings-danger {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s16);
+  border-top: 1px solid color-mix(in srgb, var(--critical) 35%, var(--line));
+  padding-top: var(--s20);
+}
+.kote-settings-danger .section-title {
+  margin: var(--s4) 0 0;
+}
+.kote-settings-current-workspace,
+.kote-settings-dialog-workspace {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s4);
+  border: 1px solid color-mix(in srgb, var(--primary) 28%, var(--line));
+  border-radius: var(--r10);
+  padding: var(--s12);
+  background: color-mix(in srgb, var(--primary) 5%, var(--surface));
+}
+.kote-settings-current-workspace strong,
+.kote-settings-dialog-workspace strong {
+  font-size: var(--body-sm);
+  overflow-wrap: anywhere;
+}
+.kote-settings-current-workspace > span:last-child,
+.kote-settings-dialog-workspace > span:last-child {
+  color: var(--ink-2);
+  font-size: var(--label);
+}
+.kote-settings-danger-actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s12);
+}
+.kote-settings-danger-action {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s16);
+  border: 1px solid color-mix(in srgb, var(--critical) 24%, var(--line));
+  border-radius: var(--r10);
+  padding: var(--s16);
+  background: color-mix(in srgb, var(--critical) 3%, var(--surface));
+}
+.kote-settings-danger-action > div {
+  min-width: 0;
+}
+.kote-settings-danger-action strong {
+  display: block;
+  font-size: var(--body-sm);
+}
+.kote-settings-danger-action p {
+  max-width: 68ch;
+  margin: var(--s4) 0 0;
+  color: var(--ink-2);
+  font-size: var(--label);
+  line-height: 1.5;
+}
+.kote-settings-danger-action .btn {
+  flex: 0 0 auto;
+}
+.kote-settings-danger .btn-danger,
+.kote-settings-lifecycle-dialog .btn-danger {
+  background: var(--critical);
+  color: var(--surface);
+  border-color: var(--critical);
+}
+.kote-settings-danger .btn-danger:hover,
+.kote-settings-lifecycle-dialog .btn-danger:hover {
+  opacity: 0.88;
+}
+.kote-settings-disabled-action {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s16);
+  border: 1px solid color-mix(in srgb, var(--critical) 24%, var(--line));
+  border-radius: var(--r10);
+  padding: var(--s16);
+  background: color-mix(in srgb, var(--critical) 3%, var(--surface));
+}
+.kote-settings-disabled-action > div {
+  min-width: 0;
+}
+.kote-settings-disabled-action strong {
+  display: block;
+  font-size: var(--body-sm);
+}
+.kote-settings-disabled-action p {
+  max-width: 68ch;
+  margin: var(--s4) 0 0;
+  color: var(--ink-2);
+  font-size: var(--label);
+  line-height: 1.5;
+}
+.kote-settings-disabled-action .btn {
+  flex: 0 0 auto;
+}
+.kote-settings-lifecycle-dialog {
+  max-height: min(90vh, 760px);
+  overflow-y: auto;
+  background: var(--surface);
+  color: var(--ink);
+  border-color: var(--line);
+}
+.kote-settings-lifecycle-dialog .kote-settings-dialog-workspace {
+  margin-top: var(--s4);
+}
+.kote-settings-loss-list {
+  border: 1px solid color-mix(in srgb, var(--critical) 24%, var(--line));
+  border-radius: var(--r10);
+  padding: var(--s12);
+  background: color-mix(in srgb, var(--critical) 4%, var(--surface));
+}
+.kote-settings-loss-list strong {
+  font-size: var(--body-sm);
+}
+.kote-settings-loss-list ul {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s8);
+  margin: var(--s8) 0 0;
+  padding-left: var(--s20);
+  color: var(--ink-2);
+  font-size: var(--label);
+  line-height: 1.5;
+}
+.kote-settings-dialog-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s16);
+}
+.kote-settings-dialog-form .workspace-field {
+  margin-bottom: 0;
+}
+.kote-settings-dialog-form input {
+  background: var(--surface-2);
+}
+.kote-settings-dialog-form .btn {
+  min-height: 40px;
+}
+.kote-settings-workspace {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s16);
+  border: 1px solid var(--line);
+  border-radius: var(--r10);
+  padding: var(--s16);
+  background: var(--surface);
+}
+.kote-settings-workspace.is-current {
+  border-color: var(--primary);
+  background: color-mix(in srgb, var(--primary) 5%, var(--surface));
+}
+.kote-settings-workspace > div {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s4);
+  min-width: 0;
+}
+.kote-settings-workspace strong {
+  font-size: var(--body-sm);
+  overflow-wrap: anywhere;
+}
+.kote-settings-workspace span {
+  color: var(--ink-2);
+  font-size: var(--label);
+}
+.kote-settings-workspace .btn {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+@media (max-width: 720px) {
+  .kote-settings-nav {
+    position: static;
+    padding-top: 0;
+  }
+  .kote-settings-form-grid {
+    grid-template-columns: 1fr;
+  }
+  .kote-settings-actions {
+    justify-content: stretch;
+  }
+  .kote-settings-actions .btn {
+    flex: 1;
+    justify-content: center;
+  }
+  .kote-settings-disabled-action,
+  .kote-settings-danger-action,
+  .kote-settings-workspace {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .kote-settings-disabled-action .btn,
+  .kote-settings-danger-action .btn,
+  .kote-settings-workspace .btn {
+    width: 100%;
+    justify-content: center;
+  }
+  .kote-settings-lifecycle-dialog {
+    width: calc(100% - var(--s24));
+    padding: var(--s16);
+  }
+  .kote-settings-lifecycle-dialog [data-slot="dialog-close"] {
+    width: 48px;
+    height: 48px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .kote-settings-lifecycle-dialog .kote-settings-dialog-form input,
+  .kote-settings-lifecycle-dialog .btn {
+    min-height: 48px;
+  }
+  .kote-settings-lifecycle-dialog [data-slot="dialog-footer"] {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+}
+
+@media (max-width: 720px) {
+  .kote-settings-form .workspace-field input,
+  .kote-settings-form .workspace-field select,
+  .kote-settings-actions .btn {
+    min-height: 44px;
+  }
+  .kote-settings-nav a {
+    min-height: 44px;
+  }
+}

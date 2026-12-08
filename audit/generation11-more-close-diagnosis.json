@@ -1,0 +1,26 @@
+{
+  "className": "ring-offset-background focus:ring-ring data-[state=open]:bg-secondary absolute top-4 right-4 rounded-xs opacity-70 transition-opacity hover:opacity-100 focus:ring-2 focus:ring-offset-2 focus:outline-hidden disabled:pointer-events-none",
+  "position": "absolute",
+  "left": "338px",
+  "right": "4px",
+  "top": "4px",
+  "bottom": "487.5px",
+  "transform": "none",
+  "color": "rgb(21, 23, 26)",
+  "box": {
+    "x": 338,
+    "y": 308.5,
+    "width": 48,
+    "height": 48
+  },
+  "svg": {
+    "width": "4px",
+    "height": "4px",
+    "box": {
+      "x": 338,
+      "y": 330.5,
+      "width": 4,
+      "height": 4
+    }
+  }
+}

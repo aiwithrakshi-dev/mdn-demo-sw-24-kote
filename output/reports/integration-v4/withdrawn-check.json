@@ -1,0 +1,13 @@
+{
+  "scanId": 60074,
+  "workspaceId": 1,
+  "appId": 1,
+  "ruleId": "KT-AC-002",
+  "reasonCode": "B_RECORD_OWNERSHIP_NOT_ESTABLISHED",
+  "findingIds": [
+    60458
+  ],
+  "checkedRuleWithdrawn": true,
+  "preservedScanHistory": true,
+  "alreadyWithdrawn": false
+}

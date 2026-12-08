@@ -1,0 +1,75 @@
+{
+  "generatedAt": "2026-12-04T08:50:08.382Z",
+  "base": "http://127.0.0.1:3000",
+  "checks": [
+    {
+      "name": "health.ready",
+      "status": "pass",
+      "durationMs": 9091,
+      "details": {
+        "base": "http://127.0.0.1:3000"
+      }
+    },
+    {
+      "name": "auth.login.owner",
+      "status": "pass",
+      "durationMs": 2938,
+      "details": {
+        "status": 200,
+        "workspaceId": 1,
+        "role": "owner"
+      }
+    },
+    {
+      "name": "auth.login.admin",
+      "status": "pass",
+      "durationMs": 1560,
+      "details": {
+        "status": 200,
+        "workspaceId": 1,
+        "role": "admin"
+      }
+    },
+    {
+      "name": "auth.login.member",
+      "status": "pass",
+      "durationMs": 1573,
+      "details": {
+        "status": 200,
+        "workspaceId": 1,
+        "role": "member"
+      }
+    },
+    {
+      "name": "auth.login.clientViewer",
+      "status": "pass",
+      "durationMs": 1565,
+      "details": {
+        "status": 200,
+        "workspaceId": 1,
+        "role": "clientViewer"
+      }
+    },
+    {
+      "name": "auth.login.soloOwner",
+      "status": "pass",
+      "durationMs": 1623,
+      "details": {
+        "status": 200,
+        "workspaceId": 2,
+        "role": "owner"
+      }
+    },
+    {
+      "name": "auth.login.platformAdmin",
+      "status": "pass",
+      "durationMs": 1590,
+      "details": {
+        "status": 200,
+        "workspaceId": 1,
+        "role": "platformAdmin"
+      }
+    }
+  ],
+  "fatal": "fetch failed"
+}

@@ -1,0 +1,4 @@
+[00:00.4 - 00:03.4] Database findings show what a public read can reveal.
+[00:03.4 - 00:07.6] Inspect counts and column names, not customer values.
+[00:07.6 - 00:11.1] Review the suggested database changes with your team.
+[00:11.1 - 00:14.9] Quota never executes SQL in your database

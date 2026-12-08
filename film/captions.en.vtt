@@ -1,0 +1,110 @@
+WEBVTT
+
+01.01
+00:00:00.420 --> 00:00:01.440
+Welcome to Ko-tay.
+
+01.02
+00:00:02.240 --> 00:00:07.340
+You built your app with AI; Ko-tay checks it, safely, before someone else does.
+
+01.03
+00:00:08.140 --> 00:00:12.640
+See plain-language findings, then take a practical next step with your builder.
+
+02.01
+00:00:13.920 --> 00:00:16.180
+First, prove the app is yours.
+
+02.02
+00:00:16.900 --> 00:00:20.880
+Choose a DNS record, a meta tag, or a verification file.
+
+02.03
+00:00:21.500 --> 00:00:26.380
+Copy the instructions, publish your proof, and check ownership before the scanner starts.
+
+03.01
+00:00:27.500 --> 00:00:31.720
+Watch read-only checks move through bundles, headers and access.
+
+03.02
+00:00:32.540 --> 00:00:36.080
+Open the request log to see every URL and its purpose.
+
+03.03
+00:00:36.900 --> 00:00:39.300
+No attack payloads, no forms submitted.
+
+04.01
+00:00:40.640 --> 00:00:43.940
+A key in browser code is visible to visitors.
+
+04.02
+00:00:44.920 --> 00:00:49.300
+Read the finding, inspect its location, and review masked evidence.
+
+04.03
+00:00:50.440 --> 00:00:54.660
+Rotate the key with its provider first, then move the capability server-side.
+
+05.01
+00:00:55.840 --> 00:00:58.820
+Database findings show what a public read can reveal.
+
+05.02
+00:00:59.600 --> 00:01:03.000
+Inspect counts and column names, not customer values.
+
+05.03
+00:01:04.000 --> 00:01:10.280
+Review the suggested database changes with your team; Ko-tay never executes SQL in your database.
+
+06.01
+00:01:11.420 --> 00:01:15.660
+An admin button can be hidden while its endpoint remains open.
+
+06.02
+00:01:16.540 --> 00:01:20.540
+Inspect the unauthenticated response and the evidence behind the finding.
+
+06.03
+00:01:21.540 --> 00:01:25.400
+Optional account checks need an owner’s permission, not a guess.
+
+07.01
+00:01:26.460 --> 00:01:28.220
+Choose your builder’s fix prompt.
+
+07.02
+00:01:28.820 --> 00:01:33.220
+Copy it, review the configuration or downloadable patch, and redeploy.
+
+07.03
+00:01:33.980 --> 00:01:36.080
+Request a recheck to see what changed.
+
+07.04
+00:01:36.900 --> 00:01:40.700
+GitHub pull requests in this demo are clearly labelled simulated.
+
+08.01
+00:01:41.920 --> 00:01:44.980
+Review monitors, alerts and scan history.
+
+08.02
+00:01:45.820 --> 00:01:51.120
+Keep a dated status instead of a promise of safety, and share read-only reports with clients.
+
+08.03
+00:01:51.880 --> 00:01:56.140
+Automated checks describe what was checked, not everything that could go wrong.
+
+outro.01
+00:01:57.340 --> 00:01:59.740
+Designed and developed by MyDesignNexus.
+
+outro.02
+00:02:00.620 --> 00:02:08.720
+Contact us on WhatsApp at plus nine one, eight eight six one, two four one nine eight four, to get started free today.
+

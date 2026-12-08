@@ -1,0 +1,3 @@
+[00:00.5 - 00:02.7] First, prove the app is yours.
+[00:02.7 - 00:07.4] Choose a DNS record, a meta tag, or a verification file.
+[00:07.4 - 00:12.9] Copy the instructions, publish your proof, and check ownership before the scanner starts

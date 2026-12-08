@@ -1,0 +1,56 @@
+{
+  "observedAt": "2026-12-04T09:09:12.903Z",
+  "scans": [
+    {
+      "id": 60055,
+      "status": "queued",
+      "phase": "verify",
+      "requests": 0,
+      "pages": 0
+    },
+    {
+      "id": 60056,
+      "status": "queued",
+      "phase": "verify",
+      "requests": 0,
+      "pages": 0
+    },
+    {
+      "id": 60057,
+      "status": "queued",
+      "phase": "verify",
+      "requests": 0,
+      "pages": 0
+    },
+    {
+      "id": 60058,
+      "status": "queued",
+      "phase": "verify",
+      "requests": 0,
+      "pages": 0
+    }
+  ],
+  "jobs": [
+    {
+      "id": 1,
+      "status": "queued",
+      "attempts": 0
+    },
+    {
+      "id": 2,
+      "status": "queued",
+      "attempts": 0
+    },
+    {
+      "id": 3,
+      "status": "queued",
+      "attempts": 0
+    },
+    {
+      "id": 4,
+      "status": "queued",
+      "attempts": 0
+    }
+  ],
+  "note": "Actual queued scan attempts have not executed; invalid MySQL claim ordering identified. No seeded history is counted as execution."
+}

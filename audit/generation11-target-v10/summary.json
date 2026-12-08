@@ -1,0 +1,11 @@
+{
+  "scope": "A-07 only after SharePanel phone target repair; prior to shared zero reset",
+  "captures": 4,
+  "failedCaptures": 4,
+  "notExamined": 0,
+  "targetBoxes": 0,
+  "overflowCaptures": 0,
+  "clipping": 0,
+  "axe": 0,
+  "executedScannerProof": false
+}

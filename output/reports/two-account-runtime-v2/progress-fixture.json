@@ -1,0 +1,11 @@
+{
+  "phase": "fixture",
+  "status": "completed",
+  "at": "2026-12-04T10:44:14.404Z",
+  "details": {
+    "workspaceCount": 2,
+    "roleCount": 6,
+    "syntheticRows": true,
+    "verification": "actual-http-hash-installed; worker-proof-only-not-production-origin-proof"
+  }
+}

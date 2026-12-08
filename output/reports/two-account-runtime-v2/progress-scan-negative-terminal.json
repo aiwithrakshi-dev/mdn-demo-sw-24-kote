@@ -1,0 +1,14 @@
+{
+  "phase": "scan-negative-terminal",
+  "status": "observed",
+  "at": "2026-12-04T10:47:44.813Z",
+  "details": {
+    "scanId": 60084,
+    "status": "completed",
+    "persistedRequests": 13,
+    "persistedBytes": 4067,
+    "loggedRequests": 13,
+    "loggedBytes": 4067,
+    "executed": true
+  }
+}

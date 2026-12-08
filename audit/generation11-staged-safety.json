@@ -1,0 +1,9 @@
+{
+  "scope": "Staged tracked tree only; compares against available environment credential values and basic file-policy checks. Not a complete secret, dependency, history, database, log, bundle or production audit.",
+  "filesChecked": 489,
+  "bytesChecked": 6958147,
+  "environmentCredentialCandidatesCompared": 8,
+  "failures": [],
+  "passed": true,
+  "credentialValuesPrinted": false
+}

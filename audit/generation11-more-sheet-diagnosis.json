@@ -1,0 +1,45 @@
+{
+  "scope": "Read-only phone geometry diagnosis; no scanner, fixture or accepted UI pass",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "observed": [
+    {
+      "slot": "sheet-content",
+      "position": "fixed",
+      "top": "2871.39px",
+      "bottom": "-2567.89px",
+      "left": "0px",
+      "right": "0px",
+      "transform": "none",
+      "opacity": "1",
+      "inset": "2871.39px 0px -2567.89px",
+      "box": {
+        "x": 0,
+        "y": 2871.390625,
+        "width": 390,
+        "height": 540.5
+      },
+      "dataState": "open"
+    },
+    {
+      "slot": "sheet-overlay",
+      "position": "fixed",
+      "top": "2871.39px",
+      "bottom": "-2027.39px",
+      "left": "0px",
+      "right": "390px",
+      "transform": "none",
+      "opacity": "1",
+      "inset": "2871.39px 390px -2027.39px 0px",
+      "box": {
+        "x": 0,
+        "y": 2871.390625,
+        "width": 0,
+        "height": 0
+      },
+      "dataState": "open"
+    }
+  ]
+}

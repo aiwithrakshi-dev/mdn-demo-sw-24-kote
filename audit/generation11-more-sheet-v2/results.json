@@ -1,0 +1,403 @@
+{
+  "scope": "Read-only phone More-sheet positioning/focus regression at360/390 both themes; auth session writes only; no fixture, scan, worker or full UI acceptance",
+  "checks": [
+    {
+      "label": "360-light login",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "label": "360-light dialog within viewport",
+      "passed": true,
+      "box": {
+        "x": 0,
+        "y": 199.5,
+        "width": 360,
+        "height": 540.5
+      }
+    },
+    {
+      "label": "360-light backdrop covers viewport",
+      "passed": true,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "width": 360,
+        "height": 740
+      }
+    },
+    {
+      "label": "360-light background inert and initial focus contained",
+      "passed": true
+    },
+    {
+      "label": "360-light forward/backward tab containment",
+      "passed": true
+    },
+    {
+      "label": "360-light full visible credit and contact",
+      "passed": true
+    },
+    {
+      "label": "360-light close target and 16px icon",
+      "passed": true,
+      "geometry": {
+        "x": 296,
+        "y": 216.5,
+        "width": 48,
+        "height": 48,
+        "icon": {
+          "width": 16,
+          "height": 16
+        }
+      }
+    },
+    {
+      "label": "360-light close click and trigger focus return",
+      "passed": true
+    },
+    {
+      "label": "360-light Escape and trigger focus return",
+      "passed": true
+    },
+    {
+      "label": "360-dark login",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "label": "360-dark dialog within viewport",
+      "passed": true,
+      "box": {
+        "x": 0,
+        "y": 199.5,
+        "width": 360,
+        "height": 540.5
+      }
+    },
+    {
+      "label": "360-dark backdrop covers viewport",
+      "passed": true,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "width": 360,
+        "height": 740
+      }
+    },
+    {
+      "label": "360-dark background inert and initial focus contained",
+      "passed": true
+    },
+    {
+      "label": "360-dark forward/backward tab containment",
+      "passed": true
+    },
+    {
+      "label": "360-dark full visible credit and contact",
+      "passed": true
+    },
+    {
+      "label": "360-dark close target and 16px icon",
+      "passed": true,
+      "geometry": {
+        "x": 296,
+        "y": 216.5,
+        "width": 48,
+        "height": 48,
+        "icon": {
+          "width": 16,
+          "height": 16
+        }
+      }
+    },
+    {
+      "label": "360-dark close click and trigger focus return",
+      "passed": true
+    },
+    {
+      "label": "360-dark Escape and trigger focus return",
+      "passed": true
+    },
+    {
+      "label": "390-light login",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "label": "390-light dialog within viewport",
+      "passed": true,
+      "box": {
+        "x": 0,
+        "y": 303.5,
+        "width": 390,
+        "height": 540.5
+      }
+    },
+    {
+      "label": "390-light backdrop covers viewport",
+      "passed": true,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "label": "390-light background inert and initial focus contained",
+      "passed": true
+    },
+    {
+      "label": "390-light forward/backward tab containment",
+      "passed": true
+    },
+    {
+      "label": "390-light full visible credit and contact",
+      "passed": true
+    },
+    {
+      "label": "390-light close target and 16px icon",
+      "passed": true,
+      "geometry": {
+        "x": 326,
+        "y": 320.5,
+        "width": 48,
+        "height": 48,
+        "icon": {
+          "width": 16,
+          "height": 16
+        }
+      }
+    },
+    {
+      "label": "390-light close click and trigger focus return",
+      "passed": true
+    },
+    {
+      "label": "390-light Escape and trigger focus return",
+      "passed": true
+    },
+    {
+      "label": "390-dark login",
+      "passed": true,
+      "status": 200
+    },
+    {
+      "label": "390-dark dialog within viewport",
+      "passed": true,
+      "box": {
+        "x": 0,
+        "y": 303.5,
+        "width": 390,
+        "height": 540.5
+      }
+    },
+    {
+      "label": "390-dark backdrop covers viewport",
+      "passed": true,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "label": "390-dark background inert and initial focus contained",
+      "passed": true
+    },
+    {
+      "label": "390-dark forward/backward tab containment",
+      "passed": true
+    },
+    {
+      "label": "390-dark full visible credit and contact",
+      "passed": true
+    },
+    {
+      "label": "390-dark close target and 16px icon",
+      "passed": true,
+      "geometry": {
+        "x": 326,
+        "y": 320.5,
+        "width": 48,
+        "height": 48,
+        "icon": {
+          "width": 16,
+          "height": 16
+        }
+      }
+    },
+    {
+      "label": "390-dark close click and trigger focus return",
+      "passed": true
+    },
+    {
+      "label": "390-dark Escape and trigger focus return",
+      "passed": true
+    },
+    {
+      "label": "no page JavaScript errors",
+      "passed": true,
+      "pageErrors": []
+    }
+  ],
+  "observations": [
+    {
+      "key": "360-light",
+      "width": 360,
+      "height": 740,
+      "theme": "light",
+      "geometry": {
+        "sheet-content": {
+          "position": "fixed",
+          "top": "199.5px",
+          "bottom": "0px",
+          "left": "0px",
+          "right": "0px",
+          "box": {
+            "x": 0,
+            "y": 199.5,
+            "width": 360,
+            "height": 540.5
+          },
+          "state": "open"
+        },
+        "sheet-overlay": {
+          "position": "fixed",
+          "top": "0px",
+          "bottom": "0px",
+          "left": "0px",
+          "right": "0px",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 360,
+            "height": 740
+          },
+          "state": "open"
+        },
+        "backgroundInert": true,
+        "focusInside": true
+      }
+    },
+    {
+      "key": "360-dark",
+      "width": 360,
+      "height": 740,
+      "theme": "dark",
+      "geometry": {
+        "sheet-content": {
+          "position": "fixed",
+          "top": "199.5px",
+          "bottom": "0px",
+          "left": "0px",
+          "right": "0px",
+          "box": {
+            "x": 0,
+            "y": 199.5,
+            "width": 360,
+            "height": 540.5
+          },
+          "state": "open"
+        },
+        "sheet-overlay": {
+          "position": "fixed",
+          "top": "0px",
+          "bottom": "0px",
+          "left": "0px",
+          "right": "0px",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 360,
+            "height": 740
+          },
+          "state": "open"
+        },
+        "backgroundInert": true,
+        "focusInside": true
+      }
+    },
+    {
+      "key": "390-light",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "geometry": {
+        "sheet-content": {
+          "position": "fixed",
+          "top": "303.5px",
+          "bottom": "0px",
+          "left": "0px",
+          "right": "0px",
+          "box": {
+            "x": 0,
+            "y": 303.5,
+            "width": 390,
+            "height": 540.5
+          },
+          "state": "open"
+        },
+        "sheet-overlay": {
+          "position": "fixed",
+          "top": "0px",
+          "bottom": "0px",
+          "left": "0px",
+          "right": "0px",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 844
+          },
+          "state": "open"
+        },
+        "backgroundInert": true,
+        "focusInside": true
+      }
+    },
+    {
+      "key": "390-dark",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "geometry": {
+        "sheet-content": {
+          "position": "fixed",
+          "top": "303.5px",
+          "bottom": "0px",
+          "left": "0px",
+          "right": "0px",
+          "box": {
+            "x": 0,
+            "y": 303.5,
+            "width": 390,
+            "height": 540.5
+          },
+          "state": "open"
+        },
+        "sheet-overlay": {
+          "position": "fixed",
+          "top": "0px",
+          "bottom": "0px",
+          "left": "0px",
+          "right": "0px",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 844
+          },
+          "state": "open"
+        },
+        "backgroundInert": true,
+        "focusInside": true
+      }
+    }
+  ],
+  "passed": 37,
+  "failed": 0,
+  "executedScannerProof": false
+}

@@ -1,0 +1,19 @@
+/*! Kote · Design & developed by mydesignnexus — https://www.mydesignnexus.in/ */
+.rule-search { max-width: 480px; margin-bottom: var(--s32); }
+.public-report-summary { display: flex; flex-wrap: wrap; gap: var(--s16); align-items: center; margin-top: var(--s24); }
+.public-report-summary h2 { margin: 0; }
+.public-report-summary .mono { width: 100%; overflow-wrap: anywhere; }
+.public-evidence { overflow-wrap: anywhere; }
+.public-report-credit { margin-top: var(--s40); padding: var(--s24) 0; border-top: 1px solid var(--line); font-size: var(--body-sm); color: var(--ink-2); }
+.guide-clips { margin-top: var(--s40); }
+.transcript-copy { white-space: pre-line; max-width: 68ch; }
+.actual-film-poster { width: 100%; height: 100%; object-fit: contain; position: absolute; inset: 0; }
+.poster-play { position: absolute; bottom: var(--s40); left: var(--s40); z-index: 2; background: var(--surface); color: var(--primary); }
+.film-poster.has-poster { display: block; }
+.film-preview-fort { align-self: center; text-align: left; display: flex; align-items: center; gap: var(--s24); color: var(--primary); }
+.film-preview-fort svg { width: 100px; height: 112px; }
+.film-preview-fort p { font-size: var(--h2); color: var(--ink-2); }
+.film-preview-fort strong { color: var(--ink); }
+.film-error { position: absolute; inset: 0; padding: var(--s40); background: var(--surface); display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: var(--s16); z-index: 3; }
+.film-question { margin-top: var(--s20); display: inline-flex; }
+@media (max-width: 767px) { .poster-play { bottom: var(--s16); left: var(--s16); font-size: var(--label); } .film-preview-fort { display: none; } .public-report-summary { align-items: flex-start; flex-direction: column; } }

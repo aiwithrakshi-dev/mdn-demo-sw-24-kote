@@ -1,0 +1,21 @@
+/*! Kote · Design & developed by mydesignnexus — https://www.mydesignnexus.in/ */
+.kote-ui-button{display:inline-flex;align-items:center;justify-content:center;gap:var(--s8);height:40px;min-width:40px;flex-shrink:0;padding:0 var(--s16);border:1px solid transparent;border-radius:var(--r10);font-family:var(--font-sans);font-size:var(--body-sm);font-weight:600;line-height:1.5;white-space:nowrap;cursor:pointer;text-decoration:none}
+.kote-ui-button svg{width:16px;height:16px;flex-shrink:0;stroke-width:1.5;pointer-events:none}
+.kote-ui-button--default{background:var(--primary);color:var(--on-primary)}
+.kote-ui-button--destructive{background:var(--critical);color:var(--surface)}
+.kote-ui-button--outline{background:var(--surface);color:var(--ink);border-color:var(--line)}
+.kote-ui-button--secondary{background:var(--surface-2);color:var(--ink);border-color:var(--line)}
+.kote-ui-button--ghost{background:transparent;color:var(--ink)}
+.kote-ui-button--link{background:transparent;color:var(--primary);text-decoration:underline;text-underline-offset:var(--s4)}
+.kote-ui-button--sm{height:32px;padding:0 var(--s12)}
+.kote-ui-button--lg{height:48px;padding:0 var(--s24)}
+.kote-ui-button--icon,.kote-ui-button--icon-sm,.kote-ui-button--icon-lg{width:40px;padding:0}
+.kote-ui-button--icon-sm{width:32px;min-width:32px;height:32px}
+.kote-ui-button--icon-lg{width:48px;height:48px}
+.kote-ui-button:hover:not(:disabled){outline:1px solid var(--primary);outline-offset:0}
+.kote-ui-button--outline:hover,.kote-ui-button--ghost:hover{background:var(--surface-2)}
+.kote-ui-button:active:not(:disabled){transform:translateY(1px)}
+.kote-ui-button:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+.kote-ui-button:disabled,.kote-ui-button[aria-disabled=true]{opacity:.55;cursor:not-allowed}
+@media(max-width:640px){.kote-ui-button{height:48px;min-width:48px}.kote-ui-button--icon,.kote-ui-button--icon-sm,.kote-ui-button--icon-lg{width:48px}}
+@media(prefers-reduced-motion:reduce){.kote-ui-button:active:not(:disabled){transform:none}}

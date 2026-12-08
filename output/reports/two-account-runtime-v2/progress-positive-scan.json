@@ -1,0 +1,10 @@
+{
+  "phase": "positive-scan",
+  "status": "completed",
+  "at": "2026-12-04T10:46:01.124Z",
+  "details": {
+    "scanId": 60083,
+    "findingId": 60498,
+    "checkedRulesIncludes": "KT-AC-002"
+  }
+}

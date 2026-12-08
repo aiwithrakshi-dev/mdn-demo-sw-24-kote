@@ -1,0 +1,57 @@
+/*! Kote · Design & developed by mydesignnexus — https://www.mydesignnexus.in/ */
+.mobile-menu.icon-btn { display: none; }
+.hero-title { text-wrap: balance; }
+.fort-preview { width: 100%; height: 100%; min-width: 0; aspect-ratio: 1 / 1; }
+[lang="kn"], .brand-kannada { font-family: 'Noto Sans Kannada', var(--font-sans); }
+[lang="hi"] { font-family: 'Noto Sans Devanagari', var(--font-sans); }
+.public-content.landing-wrap { padding: var(--s80) var(--s40); }
+.public-json { max-width: 100%; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; padding: var(--s16); background: var(--surface-2); border-radius: var(--r6); font-family: var(--font-mono); font-size: var(--code); }
+.public-rules { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: var(--s24); }
+.public-rule.card { max-width: none; margin: 0; padding: var(--s24); min-width: 0; }
+.public-rule > div:first-child { display: flex; align-items: center; justify-content: space-between; gap: var(--s12); margin-bottom: var(--s16); flex-wrap: wrap; }
+.film-frame { max-width: 1120px; margin-left: auto; margin-right: auto; }
+@media (max-width: 767px) {
+ .mobile-menu.icon-btn { display: inline-flex; }
+ .hero-title { white-space: normal; font-size: var(--figure-xl); letter-spacing: -.055em; }
+ .hero-title span { display: block; }
+ .hero-visual { margin-bottom: var(--s24); }
+ .note-ownership { right: var(--s16); max-width: calc(100% - var(--s32)); }
+ .whatsapp-floating { bottom: var(--s24); right: var(--s24); }
+ .public-content.landing-wrap { padding: var(--s40) var(--s16); }
+ .public-rules { grid-template-columns: minmax(0,1fr); }
+ .public-content h1 { overflow-wrap: anywhere; text-wrap: balance; }
+ .film-details { flex-wrap: wrap; }
+ .chapter-chips button { min-height: 44px; }
+}
+
+.sample-app-icon { color: var(--ink); }
+
+
+/* Shared contract repair: keep required credit/contact links readable and targetable. */
+.credit a,
+.credit-popover-copy a,
+.workspace-back,
+.workspace-back-link,
+.styleguide-media-footer a {
+  min-height: var(--s24);
+  display: inline-flex;
+  align-items: center;
+}
+@media (max-width: 720px) {
+  .credit a,
+  .credit-popover-copy a,
+  .workspace-back,
+  .workspace-back-link,
+  .styleguide-media-footer a,
+  .workspace-report-filters input {
+    min-height: 44px;
+  }
+}
+
+.workspace-more-sheet > button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  top: var(--s16);
+  right: var(--s16);
+}

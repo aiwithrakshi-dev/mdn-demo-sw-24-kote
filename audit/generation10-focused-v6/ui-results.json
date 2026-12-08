@@ -1,0 +1,926 @@
+[
+  {
+    "id": "a-01-app-populated-390-dark",
+    "routeId": "A-01",
+    "route": "/app",
+    "state": "populated",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "fixtureMetadata": {
+      "routeId": "A-01",
+      "state": "populated",
+      "source": "read-only API response",
+      "resolvedIds": {
+        "appId": "1",
+        "scanId": "60077",
+        "findingId": "60460",
+        "scanFinishedAt": "2026-12-04 10:00:37",
+        "scanEvidence": {
+          "status": "completed",
+          "executed": true,
+          "seededHistory": false,
+          "seedMarker": null
+        }
+      },
+      "seededHistory": false,
+      "actualExecuted": true,
+      "actualExecutedScannerProof": false,
+      "scannerProof": "not established by UI capture; this is read-only rendering evidence only",
+      "mutationPolicy": "no database writes, no scanner start, no form submission"
+    },
+    "notExamined": [
+      "page.evaluate: ReferenceError: loadingSelector is not defined\n    at eval (eval at evaluate (:370:30), <anonymous>:168:47)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+    ],
+    "manualNeeded": [
+      "screen-reader traversal and announcement quality",
+      "expert visual score review (layout, hierarchy, copy, motion)",
+      "200% zoom, 320px reflow, and text-spacing override",
+      "low-end Android / slow-4G interaction review",
+      "tagged PDF reading order and page-break review"
+    ],
+    "error": "page.evaluate: ReferenceError: loadingSelector is not defined\n    at eval (eval at evaluate (:370:30), <anonymous>:168:47)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+  },
+  {
+    "id": "a-01-app-populated-390-light",
+    "routeId": "A-01",
+    "route": "/app",
+    "state": "populated",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "fixtureMetadata": {
+      "routeId": "A-01",
+      "state": "populated",
+      "source": "read-only API response",
+      "resolvedIds": {
+        "appId": "1",
+        "scanId": "60077",
+        "findingId": "60460",
+        "scanFinishedAt": "2026-12-04 10:00:37",
+        "scanEvidence": {
+          "status": "completed",
+          "executed": true,
+          "seededHistory": false,
+          "seedMarker": null
+        }
+      },
+      "seededHistory": false,
+      "actualExecuted": true,
+      "actualExecutedScannerProof": false,
+      "scannerProof": "not established by UI capture; this is read-only rendering evidence only",
+      "mutationPolicy": "no database writes, no scanner start, no form submission"
+    },
+    "notExamined": [
+      "page.evaluate: ReferenceError: loadingSelector is not defined\n    at eval (eval at evaluate (:370:30), <anonymous>:168:47)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+    ],
+    "manualNeeded": [
+      "screen-reader traversal and announcement quality",
+      "expert visual score review (layout, hierarchy, copy, motion)",
+      "200% zoom, 320px reflow, and text-spacing override",
+      "low-end Android / slow-4G interaction review",
+      "tagged PDF reading order and page-break review"
+    ],
+    "error": "page.evaluate: ReferenceError: loadingSelector is not defined\n    at eval (eval at evaluate (:370:30), <anonymous>:168:47)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+  },
+  {
+    "id": "a-01-app-command-dialog-390-dark",
+    "routeId": "A-01",
+    "route": "/app",
+    "state": "command-dialog",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "fixtureMetadata": {
+      "routeId": "A-01",
+      "state": "command-dialog",
+      "source": "bounded read-only UI state",
+      "resolvedIds": {
+        "appId": "1",
+        "scanId": "60077",
+        "findingId": "60460",
+        "scanFinishedAt": "2026-12-04 10:00:37",
+        "scanEvidence": {
+          "status": "completed",
+          "executed": true,
+          "seededHistory": false,
+          "seedMarker": null
+        }
+      },
+      "seededHistory": true,
+      "actualExecuted": false,
+      "actualExecutedScannerProof": false,
+      "scannerProof": "not established by UI capture; this is read-only rendering evidence only",
+      "mutationPolicy": "no database writes, no scanner start, no form submission"
+    },
+    "notExamined": [
+      "page.evaluate: TypeError: Cannot read properties of undefined (reading 'some')\n    at eval (eval at evaluate (:370:30), <anonymous>:87:31)\n    at Array.forEach (<anonymous>)\n    at eval (eval at evaluate (:370:30), <anonymous>:84:20)\n    at"
+    ],
+    "manualNeeded": [
+      "screen-reader traversal and announcement quality",
+      "expert visual score review (layout, hierarchy, copy, motion)",
+      "200% zoom, 320px reflow, and text-spacing override",
+      "low-end Android / slow-4G interaction review",
+      "tagged PDF reading order and page-break review"
+    ],
+    "error": "page.evaluate: TypeError: Cannot read properties of undefined (reading 'some')\n    at eval (eval at evaluate (:370:30), <anonymous>:87:31)\n    at Array.forEach (<anonymous>)\n    at eval (eval at evaluate (:370:30), <anonymous>:84:20)\n    at"
+  },
+  {
+    "id": "a-01-app-account-menu-390-dark",
+    "routeId": "A-01",
+    "route": "/app",
+    "state": "account-menu",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "fixtureMetadata": {
+      "routeId": "A-01",
+      "state": "account-menu",
+      "source": "bounded read-only UI state",
+      "resolvedIds": {
+        "appId": "1",
+        "scanId": "60077",
+        "findingId": "60460",
+        "scanFinishedAt": "2026-12-04 10:00:37",
+        "scanEvidence": {
+          "status": "completed",
+          "executed": true,
+          "seededHistory": false,
+          "seedMarker": null
+        }
+      },
+      "seededHistory": true,
+      "actualExecuted": false,
+      "actualExecutedScannerProof": false,
+      "scannerProof": "not established by UI capture; this is read-only rendering evidence only",
+      "mutationPolicy": "no database writes, no scanner start, no form submission"
+    },
+    "notExamined": [
+      "page.evaluate: ReferenceError: loadingSelector is not defined\n    at eval (eval at evaluate (:370:30), <anonymous>:168:47)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+    ],
+    "manualNeeded": [
+      "screen-reader traversal and announcement quality",
+      "expert visual score review (layout, hierarchy, copy, motion)",
+      "200% zoom, 320px reflow, and text-spacing override",
+      "low-end Android / slow-4G interaction review",
+      "tagged PDF reading order and page-break review"
+    ],
+    "error": "page.evaluate: ReferenceError: loadingSelector is not defined\n    at eval (eval at evaluate (:370:30), <anonymous>:168:47)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+  },
+  {
+    "id": "a-01-app-command-dialog-390-light",
+    "routeId": "A-01",
+    "route": "/app",
+    "state": "command-dialog",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "fixtureMetadata": {
+      "routeId": "A-01",
+      "state": "command-dialog",
+      "source": "bounded read-only UI state",
+      "resolvedIds": {
+        "appId": "1",
+        "scanId": "60077",
+        "findingId": "60460",
+        "scanFinishedAt": "2026-12-04 10:00:37",
+        "scanEvidence": {
+          "status": "completed",
+          "executed": true,
+          "seededHistory": false,
+          "seedMarker": null
+        }
+      },
+      "seededHistory": true,
+      "actualExecuted": false,
+      "actualExecutedScannerProof": false,
+      "scannerProof": "not established by UI capture; this is read-only rendering evidence only",
+      "mutationPolicy": "no database writes, no scanner start, no form submission"
+    },
+    "notExamined": [
+      "page.evaluate: TypeError: Cannot read properties of undefined (reading 'some')\n    at eval (eval at evaluate (:370:30), <anonymous>:87:31)\n    at Array.forEach (<anonymous>)\n    at eval (eval at evaluate (:370:30), <anonymous>:84:20)\n    at"
+    ],
+    "manualNeeded": [
+      "screen-reader traversal and announcement quality",
+      "expert visual score review (layout, hierarchy, copy, motion)",
+      "200% zoom, 320px reflow, and text-spacing override",
+      "low-end Android / slow-4G interaction review",
+      "tagged PDF reading order and page-break review"
+    ],
+    "error": "page.evaluate: TypeError: Cannot read properties of undefined (reading 'some')\n    at eval (eval at evaluate (:370:30), <anonymous>:87:31)\n    at Array.forEach (<anonymous>)\n    at eval (eval at evaluate (:370:30), <anonymous>:84:20)\n    at"
+  },
+  {
+    "id": "a-01-app-more-sheet-390-dark",
+    "routeId": "A-01",
+    "route": "/app",
+    "state": "more-sheet",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "fixtureMetadata": {
+      "routeId": "A-01",
+      "state": "more-sheet",
+      "source": "bounded read-only UI state",
+      "resolvedIds": {
+        "appId": "1",
+        "scanId": "60077",
+        "findingId": "60460",
+        "scanFinishedAt": "2026-12-04 10:00:37",
+        "scanEvidence": {
+          "status": "completed",
+          "executed": true,
+          "seededHistory": false,
+          "seedMarker": null
+        }
+      },
+      "seededHistory": true,
+      "actualExecuted": false,
+      "actualExecutedScannerProof": false,
+      "scannerProof": "not established by UI capture; this is read-only rendering evidence only",
+      "mutationPolicy": "no database writes, no scanner start, no form submission"
+    },
+    "notExamined": [
+      "page.evaluate: TypeError: Cannot read properties of undefined (reading 'some')\n    at eval (eval at evaluate (:370:30), <anonymous>:87:31)\n    at Array.forEach (<anonymous>)\n    at eval (eval at evaluate (:370:30), <anonymous>:84:20)\n    at"
+    ],
+    "manualNeeded": [
+      "screen-reader traversal and announcement quality",
+      "expert visual score review (layout, hierarchy, copy, motion)",
+      "200% zoom, 320px reflow, and text-spacing override",
+      "low-end Android / slow-4G interaction review",
+      "tagged PDF reading order and page-break review"
+    ],
+    "error": "page.evaluate: TypeError: Cannot read properties of undefined (reading 'some')\n    at eval (eval at evaluate (:370:30), <anonymous>:87:31)\n    at Array.forEach (<anonymous>)\n    at eval (eval at evaluate (:370:30), <anonymous>:84:20)\n    at"
+  },
+  {
+    "id": "a-01-app-account-menu-390-light",
+    "routeId": "A-01",
+    "route": "/app",
+    "state": "account-menu",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "fixtureMetadata": {
+      "routeId": "A-01",
+      "state": "account-menu",
+      "source": "bounded read-only UI state",
+      "resolvedIds": {
+        "appId": "1",
+        "scanId": "60077",
+        "findingId": "60460",
+        "scanFinishedAt": "2026-12-04 10:00:37",
+        "scanEvidence": {
+          "status": "completed",
+          "executed": true,
+          "seededHistory": false,
+          "seedMarker": null
+        }
+      },
+      "seededHistory": true,
+      "actualExecuted": false,
+      "actualExecutedScannerProof": false,
+      "scannerProof": "not established by UI capture; this is read-only rendering evidence only",
+      "mutationPolicy": "no database writes, no scanner start, no form submission"
+    },
+    "notExamined": [
+      "page.evaluate: ReferenceError: loadingSelector is not defined\n    at eval (eval at evaluate (:370:30), <anonymous>:168:47)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+    ],
+    "manualNeeded": [
+      "screen-reader traversal and announcement quality",
+      "expert visual score review (layout, hierarchy, copy, motion)",
+      "200% zoom, 320px reflow, and text-spacing override",
+      "low-end Android / slow-4G interaction review",
+      "tagged PDF reading order and page-break review"
+    ],
+    "error": "page.evaluate: ReferenceError: loadingSelector is not defined\n    at eval (eval at evaluate (:370:30), <anonymous>:168:47)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+  },
+  {
+    "id": "a-01-app-more-sheet-390-light",
+    "routeId": "A-01",
+    "route": "/app",
+    "state": "more-sheet",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "fixtureMetadata": {
+      "routeId": "A-01",
+      "state": "more-sheet",
+      "source": "bounded read-only UI state",
+      "resolvedIds": {
+        "appId": "1",
+        "scanId": "60077",
+        "findingId": "60460",
+        "scanFinishedAt": "2026-12-04 10:00:37",
+        "scanEvidence": {
+          "status": "completed",
+          "executed": true,
+          "seededHistory": false,
+          "seedMarker": null
+        }
+      },
+      "seededHistory": true,
+      "actualExecuted": false,
+      "actualExecutedScannerProof": false,
+      "scannerProof": "not established by UI capture; this is read-only rendering evidence only",
+      "mutationPolicy": "no database writes, no scanner start, no form submission"
+    },
+    "notExamined": [
+      "page.evaluate: TypeError: Cannot read properties of undefined (reading 'some')\n    at eval (eval at evaluate (:370:30), <anonymous>:87:31)\n    at Array.forEach (<anonymous>)\n    at eval (eval at evaluate (:370:30), <anonymous>:84:20)\n    at"
+    ],
+    "manualNeeded": [
+      "screen-reader traversal and announcement quality",
+      "expert visual score review (layout, hierarchy, copy, motion)",
+      "200% zoom, 320px reflow, and text-spacing override",
+      "low-end Android / slow-4G interaction review",
+      "tagged PDF reading order and page-break review"
+    ],
+    "error": "page.evaluate: TypeError: Cannot read properties of undefined (reading 'some')\n    at eval (eval at evaluate (:370:30), <anonymous>:87:31)\n    at Array.forEach (<anonymous>)\n    at eval (eval at evaluate (:370:30), <anonymous>:84:20)\n    at"
+  },
+  {
+    "id": "a-03-app-apps-1-populated-390-dark",
+    "routeId": "A-03",
+    "route": "/app/apps/1",
+    "state": "populated",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "fixtureMetadata": {
+      "routeId": "A-03",
+      "state": "populated",
+      "source": "read-only API response",
+      "resolvedIds": {
+        "appId": "1",
+        "scanId": "60077",
+        "findingId": "60460",
+        "scanFinishedAt": "2026-12-04 10:00:37",
+        "scanEvidence": {
+          "status": "completed",
+          "executed": true,
+          "seededHistory": false,
+          "seedMarker": null
+        }
+      },
+      "seededHistory": false,
+      "actualExecuted": true,
+      "actualExecutedScannerProof": false,
+      "scannerProof": "not established by UI capture; this is read-only rendering evidence only",
+      "mutationPolicy": "no database writes, no scanner start, no form submission"
+    },
+    "notExamined": [
+      "page.evaluate: ReferenceError: loadingSelector is not defined\n    at eval (eval at evaluate (:370:30), <anonymous>:168:47)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+    ],
+    "manualNeeded": [
+      "screen-reader traversal and announcement quality",
+      "expert visual score review (layout, hierarchy, copy, motion)",
+      "200% zoom, 320px reflow, and text-spacing override",
+      "low-end Android / slow-4G interaction review",
+      "tagged PDF reading order and page-break review"
+    ],
+    "error": "page.evaluate: ReferenceError: loadingSelector is not defined\n    at eval (eval at evaluate (:370:30), <anonymous>:168:47)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+  },
+  {
+    "id": "a-03-app-apps-1-populated-390-light",
+    "routeId": "A-03",
+    "route": "/app/apps/1",
+    "state": "populated",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "fixtureMetadata": {
+      "routeId": "A-03",
+      "state": "populated",
+      "source": "read-only API response",
+      "resolvedIds": {
+        "appId": "1",
+        "scanId": "60077",
+        "findingId": "60460",
+        "scanFinishedAt": "2026-12-04 10:00:37",
+        "scanEvidence": {
+          "status": "completed",
+          "executed": true,
+          "seededHistory": false,
+          "seedMarker": null
+        }
+      },
+      "seededHistory": false,
+      "actualExecuted": true,
+      "actualExecutedScannerProof": false,
+      "scannerProof": "not established by UI capture; this is read-only rendering evidence only",
+      "mutationPolicy": "no database writes, no scanner start, no form submission"
+    },
+    "notExamined": [
+      "page.evaluate: ReferenceError: loadingSelector is not defined\n    at eval (eval at evaluate (:370:30), <anonymous>:168:47)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+    ],
+    "manualNeeded": [
+      "screen-reader traversal and announcement quality",
+      "expert visual score review (layout, hierarchy, copy, motion)",
+      "200% zoom, 320px reflow, and text-spacing override",
+      "low-end Android / slow-4G interaction review",
+      "tagged PDF reading order and page-break review"
+    ],
+    "error": "page.evaluate: ReferenceError: loadingSelector is not defined\n    at eval (eval at evaluate (:370:30), <anonymous>:168:47)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+  },
+  {
+    "id": "a-04-app-apps-1-verify-populated-390-dark",
+    "routeId": "A-04",
+    "route": "/app/apps/1/verify",
+    "state": "populated",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "fixtureMetadata": {
+      "routeId": "A-04",
+      "state": "populated",
+      "source": "read-only API response",
+      "resolvedIds": {
+        "appId": "1",
+        "scanId": "60077",
+        "findingId": "60460",
+        "scanFinishedAt": "2026-12-04 10:00:37",
+        "scanEvidence": {
+          "status": "completed",
+          "executed": true,
+          "seededHistory": false,
+          "seedMarker": null
+        }
+      },
+      "seededHistory": false,
+      "actualExecuted": true,
+      "actualExecutedScannerProof": false,
+      "scannerProof": "not established by UI capture; this is read-only rendering evidence only",
+      "mutationPolicy": "no database writes, no scanner start, no form submission"
+    },
+    "notExamined": [
+      "page.evaluate: TypeError: Cannot read properties of undefined (reading 'some')\n    at eval (eval at evaluate (:370:30), <anonymous>:87:31)\n    at Array.forEach (<anonymous>)\n    at eval (eval at evaluate (:370:30), <anonymous>:84:20)\n    at"
+    ],
+    "manualNeeded": [
+      "screen-reader traversal and announcement quality",
+      "expert visual score review (layout, hierarchy, copy, motion)",
+      "200% zoom, 320px reflow, and text-spacing override",
+      "low-end Android / slow-4G interaction review",
+      "tagged PDF reading order and page-break review"
+    ],
+    "error": "page.evaluate: TypeError: Cannot read properties of undefined (reading 'some')\n    at eval (eval at evaluate (:370:30), <anonymous>:87:31)\n    at Array.forEach (<anonymous>)\n    at eval (eval at evaluate (:370:30), <anonymous>:84:20)\n    at"
+  },
+  {
+    "id": "a-04-app-apps-1-verify-populated-390-light",
+    "routeId": "A-04",
+    "route": "/app/apps/1/verify",
+    "state": "populated",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "fixtureMetadata": {
+      "routeId": "A-04",
+      "state": "populated",
+      "source": "read-only API response",
+      "resolvedIds": {
+        "appId": "1",
+        "scanId": "60077",
+        "findingId": "60460",
+        "scanFinishedAt": "2026-12-04 10:00:37",
+        "scanEvidence": {
+          "status": "completed",
+          "executed": true,
+          "seededHistory": false,
+          "seedMarker": null
+        }
+      },
+      "seededHistory": false,
+      "actualExecuted": true,
+      "actualExecutedScannerProof": false,
+      "scannerProof": "not established by UI capture; this is read-only rendering evidence only",
+      "mutationPolicy": "no database writes, no scanner start, no form submission"
+    },
+    "notExamined": [
+      "page.evaluate: TypeError: Cannot read properties of undefined (reading 'some')\n    at eval (eval at evaluate (:370:30), <anonymous>:87:31)\n    at Array.forEach (<anonymous>)\n    at eval (eval at evaluate (:370:30), <anonymous>:84:20)\n    at"
+    ],
+    "manualNeeded": [
+      "screen-reader traversal and announcement quality",
+      "expert visual score review (layout, hierarchy, copy, motion)",
+      "200% zoom, 320px reflow, and text-spacing override",
+      "low-end Android / slow-4G interaction review",
+      "tagged PDF reading order and page-break review"
+    ],
+    "error": "page.evaluate: TypeError: Cannot read properties of undefined (reading 'some')\n    at eval (eval at evaluate (:370:30), <anonymous>:87:31)\n    at Array.forEach (<anonymous>)\n    at eval (eval at evaluate (:370:30), <anonymous>:84:20)\n    at"
+  },
+  {
+    "id": "a-05-app-apps-1-scan-populated-390-dark",
+    "routeId": "A-05",
+    "route": "/app/apps/1/scan",
+    "state": "populated",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "fixtureMetadata": {
+      "routeId": "A-05",
+      "state": "populated",
+      "source": "read-only API response",
+      "resolvedIds": {
+        "appId": "1",
+        "scanId": "60077",
+        "findingId": "60460",
+        "scanFinishedAt": "2026-12-04 10:00:37",
+        "scanEvidence": {
+          "status": "completed",
+          "executed": true,
+          "seededHistory": false,
+          "seedMarker": null
+        }
+      },
+      "seededHistory": false,
+      "actualExecuted": true,
+      "actualExecutedScannerProof": false,
+      "scannerProof": "not established by UI capture; this is read-only rendering evidence only",
+      "mutationPolicy": "no database writes, no scanner start, no form submission"
+    },
+    "notExamined": [
+      "page.evaluate: TypeError: Cannot read properties of undefined (reading 'some')\n    at eval (eval at evaluate (:370:30), <anonymous>:87:31)\n    at Array.forEach (<anonymous>)\n    at eval (eval at evaluate (:370:30), <anonymous>:84:20)\n    at"
+    ],
+    "manualNeeded": [
+      "screen-reader traversal and announcement quality",
+      "expert visual score review (layout, hierarchy, copy, motion)",
+      "200% zoom, 320px reflow, and text-spacing override",
+      "low-end Android / slow-4G interaction review",
+      "tagged PDF reading order and page-break review"
+    ],
+    "error": "page.evaluate: TypeError: Cannot read properties of undefined (reading 'some')\n    at eval (eval at evaluate (:370:30), <anonymous>:87:31)\n    at Array.forEach (<anonymous>)\n    at eval (eval at evaluate (:370:30), <anonymous>:84:20)\n    at"
+  },
+  {
+    "id": "a-05-app-apps-1-scan-populated-390-light",
+    "routeId": "A-05",
+    "route": "/app/apps/1/scan",
+    "state": "populated",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "fixtureMetadata": {
+      "routeId": "A-05",
+      "state": "populated",
+      "source": "read-only API response",
+      "resolvedIds": {
+        "appId": "1",
+        "scanId": "60077",
+        "findingId": "60460",
+        "scanFinishedAt": "2026-12-04 10:00:37",
+        "scanEvidence": {
+          "status": "completed",
+          "executed": true,
+          "seededHistory": false,
+          "seedMarker": null
+        }
+      },
+      "seededHistory": false,
+      "actualExecuted": true,
+      "actualExecutedScannerProof": false,
+      "scannerProof": "not established by UI capture; this is read-only rendering evidence only",
+      "mutationPolicy": "no database writes, no scanner start, no form submission"
+    },
+    "notExamined": [
+      "page.evaluate: TypeError: Cannot read properties of undefined (reading 'some')\n    at eval (eval at evaluate (:370:30), <anonymous>:87:31)\n    at Array.forEach (<anonymous>)\n    at eval (eval at evaluate (:370:30), <anonymous>:84:20)\n    at"
+    ],
+    "manualNeeded": [
+      "screen-reader traversal and announcement quality",
+      "expert visual score review (layout, hierarchy, copy, motion)",
+      "200% zoom, 320px reflow, and text-spacing override",
+      "low-end Android / slow-4G interaction review",
+      "tagged PDF reading order and page-break review"
+    ],
+    "error": "page.evaluate: TypeError: Cannot read properties of undefined (reading 'some')\n    at eval (eval at evaluate (:370:30), <anonymous>:87:31)\n    at Array.forEach (<anonymous>)\n    at eval (eval at evaluate (:370:30), <anonymous>:84:20)\n    at"
+  },
+  {
+    "id": "a-07-app-scans-60077-populated-390-dark",
+    "routeId": "A-07",
+    "route": "/app/scans/60077",
+    "state": "populated",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "fixtureMetadata": {
+      "routeId": "A-07",
+      "state": "populated",
+      "source": "read-only API response",
+      "resolvedIds": {
+        "appId": "1",
+        "scanId": "60077",
+        "findingId": "60460",
+        "scanFinishedAt": "2026-12-04 10:00:37",
+        "scanEvidence": {
+          "status": "completed",
+          "executed": true,
+          "seededHistory": false,
+          "seedMarker": null
+        }
+      },
+      "seededHistory": false,
+      "actualExecuted": true,
+      "actualExecutedScannerProof": false,
+      "scannerProof": "not established by UI capture; this is read-only rendering evidence only",
+      "mutationPolicy": "no database writes, no scanner start, no form submission"
+    },
+    "notExamined": [
+      "page.evaluate: ReferenceError: loadingSelector is not defined\n    at eval (eval at evaluate (:370:30), <anonymous>:168:47)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+    ],
+    "manualNeeded": [
+      "screen-reader traversal and announcement quality",
+      "expert visual score review (layout, hierarchy, copy, motion)",
+      "200% zoom, 320px reflow, and text-spacing override",
+      "low-end Android / slow-4G interaction review",
+      "tagged PDF reading order and page-break review"
+    ],
+    "error": "page.evaluate: ReferenceError: loadingSelector is not defined\n    at eval (eval at evaluate (:370:30), <anonymous>:168:47)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+  },
+  {
+    "id": "a-07-app-scans-60077-populated-390-light",
+    "routeId": "A-07",
+    "route": "/app/scans/60077",
+    "state": "populated",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "fixtureMetadata": {
+      "routeId": "A-07",
+      "state": "populated",
+      "source": "read-only API response",
+      "resolvedIds": {
+        "appId": "1",
+        "scanId": "60077",
+        "findingId": "60460",
+        "scanFinishedAt": "2026-12-04 10:00:37",
+        "scanEvidence": {
+          "status": "completed",
+          "executed": true,
+          "seededHistory": false,
+          "seedMarker": null
+        }
+      },
+      "seededHistory": false,
+      "actualExecuted": true,
+      "actualExecutedScannerProof": false,
+      "scannerProof": "not established by UI capture; this is read-only rendering evidence only",
+      "mutationPolicy": "no database writes, no scanner start, no form submission"
+    },
+    "notExamined": [
+      "page.evaluate: ReferenceError: loadingSelector is not defined\n    at eval (eval at evaluate (:370:30), <anonymous>:168:47)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+    ],
+    "manualNeeded": [
+      "screen-reader traversal and announcement quality",
+      "expert visual score review (layout, hierarchy, copy, motion)",
+      "200% zoom, 320px reflow, and text-spacing override",
+      "low-end Android / slow-4G interaction review",
+      "tagged PDF reading order and page-break review"
+    ],
+    "error": "page.evaluate: ReferenceError: loadingSelector is not defined\n    at eval (eval at evaluate (:370:30), <anonymous>:168:47)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+  },
+  {
+    "id": "a-09-app-findings-60460-populated-390-dark",
+    "routeId": "A-09",
+    "route": "/app/findings/60460",
+    "state": "populated",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "fixtureMetadata": {
+      "routeId": "A-09",
+      "state": "populated",
+      "source": "read-only API response",
+      "resolvedIds": {
+        "appId": "1",
+        "scanId": "60077",
+        "findingId": "60460",
+        "scanFinishedAt": "2026-12-04 10:00:37",
+        "scanEvidence": {
+          "status": "completed",
+          "executed": true,
+          "seededHistory": false,
+          "seedMarker": null
+        }
+      },
+      "seededHistory": false,
+      "actualExecuted": true,
+      "actualExecutedScannerProof": false,
+      "scannerProof": "not established by UI capture; this is read-only rendering evidence only",
+      "mutationPolicy": "no database writes, no scanner start, no form submission"
+    },
+    "notExamined": [
+      "page.evaluate: TypeError: Cannot read properties of undefined (reading 'some')\n    at eval (eval at evaluate (:370:30), <anonymous>:87:31)\n    at Array.forEach (<anonymous>)\n    at eval (eval at evaluate (:370:30), <anonymous>:84:20)\n    at"
+    ],
+    "manualNeeded": [
+      "screen-reader traversal and announcement quality",
+      "expert visual score review (layout, hierarchy, copy, motion)",
+      "200% zoom, 320px reflow, and text-spacing override",
+      "low-end Android / slow-4G interaction review",
+      "tagged PDF reading order and page-break review"
+    ],
+    "error": "page.evaluate: TypeError: Cannot read properties of undefined (reading 'some')\n    at eval (eval at evaluate (:370:30), <anonymous>:87:31)\n    at Array.forEach (<anonymous>)\n    at eval (eval at evaluate (:370:30), <anonymous>:84:20)\n    at"
+  },
+  {
+    "id": "a-09-app-findings-60460-populated-390-light",
+    "routeId": "A-09",
+    "route": "/app/findings/60460",
+    "state": "populated",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "fixtureMetadata": {
+      "routeId": "A-09",
+      "state": "populated",
+      "source": "read-only API response",
+      "resolvedIds": {
+        "appId": "1",
+        "scanId": "60077",
+        "findingId": "60460",
+        "scanFinishedAt": "2026-12-04 10:00:37",
+        "scanEvidence": {
+          "status": "completed",
+          "executed": true,
+          "seededHistory": false,
+          "seedMarker": null
+        }
+      },
+      "seededHistory": false,
+      "actualExecuted": true,
+      "actualExecutedScannerProof": false,
+      "scannerProof": "not established by UI capture; this is read-only rendering evidence only",
+      "mutationPolicy": "no database writes, no scanner start, no form submission"
+    },
+    "notExamined": [
+      "page.evaluate: TypeError: Cannot read properties of undefined (reading 'some')\n    at eval (eval at evaluate (:370:30), <anonymous>:87:31)\n    at Array.forEach (<anonymous>)\n    at eval (eval at evaluate (:370:30), <anonymous>:84:20)\n    at"
+    ],
+    "manualNeeded": [
+      "screen-reader traversal and announcement quality",
+      "expert visual score review (layout, hierarchy, copy, motion)",
+      "200% zoom, 320px reflow, and text-spacing override",
+      "low-end Android / slow-4G interaction review",
+      "tagged PDF reading order and page-break review"
+    ],
+    "error": "page.evaluate: TypeError: Cannot read properties of undefined (reading 'some')\n    at eval (eval at evaluate (:370:30), <anonymous>:87:31)\n    at Array.forEach (<anonymous>)\n    at eval (eval at evaluate (:370:30), <anonymous>:84:20)\n    at"
+  },
+  {
+    "id": "a-16-app-design-system-populated-390-dark",
+    "routeId": "A-16",
+    "route": "/app/design-system",
+    "state": "populated",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "fixtureMetadata": {
+      "routeId": "A-16",
+      "state": "populated",
+      "source": "read-only API response",
+      "resolvedIds": {
+        "appId": "1",
+        "scanId": "60077",
+        "findingId": "60460",
+        "scanFinishedAt": "2026-12-04 10:00:37",
+        "scanEvidence": {
+          "status": "completed",
+          "executed": true,
+          "seededHistory": false,
+          "seedMarker": null
+        }
+      },
+      "seededHistory": false,
+      "actualExecuted": true,
+      "actualExecutedScannerProof": false,
+      "scannerProof": "not established by UI capture; this is read-only rendering evidence only",
+      "mutationPolicy": "no database writes, no scanner start, no form submission"
+    },
+    "notExamined": [
+      "page.evaluate: TypeError: Cannot read properties of undefined (reading 'some')\n    at eval (eval at evaluate (:370:30), <anonymous>:87:31)\n    at Array.forEach (<anonymous>)\n    at eval (eval at evaluate (:370:30), <anonymous>:84:20)\n    at"
+    ],
+    "manualNeeded": [
+      "screen-reader traversal and announcement quality",
+      "expert visual score review (layout, hierarchy, copy, motion)",
+      "200% zoom, 320px reflow, and text-spacing override",
+      "low-end Android / slow-4G interaction review",
+      "tagged PDF reading order and page-break review"
+    ],
+    "error": "page.evaluate: TypeError: Cannot read properties of undefined (reading 'some')\n    at eval (eval at evaluate (:370:30), <anonymous>:87:31)\n    at Array.forEach (<anonymous>)\n    at eval (eval at evaluate (:370:30), <anonymous>:84:20)\n    at"
+  },
+  {
+    "id": "a-01-app-loading-390-dark",
+    "routeId": "A-01",
+    "route": "/app",
+    "state": "loading",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "fixtureMetadata": {
+      "routeId": "A-01",
+      "state": "loading",
+      "source": "audit-only API boundary override",
+      "resolvedIds": {
+        "appId": "1",
+        "scanId": "60077",
+        "findingId": "60460",
+        "scanFinishedAt": "2026-12-04 10:00:37",
+        "scanEvidence": {
+          "status": "completed",
+          "executed": true,
+          "seededHistory": false,
+          "seedMarker": null
+        }
+      },
+      "seededHistory": true,
+      "actualExecuted": false,
+      "actualExecutedScannerProof": false,
+      "scannerProof": "not established by UI capture; this is read-only rendering evidence only",
+      "mutationPolicy": "no database writes, no scanner start, no form submission"
+    },
+    "notExamined": [
+      "page.evaluate: ReferenceError: loadingSelector is not defined\n    at eval (eval at evaluate (:370:30), <anonymous>:168:47)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+    ],
+    "manualNeeded": [
+      "screen-reader traversal and announcement quality",
+      "expert visual score review (layout, hierarchy, copy, motion)",
+      "200% zoom, 320px reflow, and text-spacing override",
+      "low-end Android / slow-4G interaction review",
+      "tagged PDF reading order and page-break review"
+    ],
+    "error": "page.evaluate: ReferenceError: loadingSelector is not defined\n    at eval (eval at evaluate (:370:30), <anonymous>:168:47)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+  },
+  {
+    "id": "a-16-app-design-system-populated-390-light",
+    "routeId": "A-16",
+    "route": "/app/design-system",
+    "state": "populated",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "fixtureMetadata": {
+      "routeId": "A-16",
+      "state": "populated",
+      "source": "read-only API response",
+      "resolvedIds": {
+        "appId": "1",
+        "scanId": "60077",
+        "findingId": "60460",
+        "scanFinishedAt": "2026-12-04 10:00:37",
+        "scanEvidence": {
+          "status": "completed",
+          "executed": true,
+          "seededHistory": false,
+          "seedMarker": null
+        }
+      },
+      "seededHistory": false,
+      "actualExecuted": true,
+      "actualExecutedScannerProof": false,
+      "scannerProof": "not established by UI capture; this is read-only rendering evidence only",
+      "mutationPolicy": "no database writes, no scanner start, no form submission"
+    },
+    "notExamined": [
+      "page.evaluate: TypeError: Cannot read properties of undefined (reading 'some')\n    at eval (eval at evaluate (:370:30), <anonymous>:87:31)\n    at Array.forEach (<anonymous>)\n    at eval (eval at evaluate (:370:30), <anonymous>:84:20)\n    at"
+    ],
+    "manualNeeded": [
+      "screen-reader traversal and announcement quality",
+      "expert visual score review (layout, hierarchy, copy, motion)",
+      "200% zoom, 320px reflow, and text-spacing override",
+      "low-end Android / slow-4G interaction review",
+      "tagged PDF reading order and page-break review"
+    ],
+    "error": "page.evaluate: TypeError: Cannot read properties of undefined (reading 'some')\n    at eval (eval at evaluate (:370:30), <anonymous>:87:31)\n    at Array.forEach (<anonymous>)\n    at eval (eval at evaluate (:370:30), <anonymous>:84:20)\n    at"
+  },
+  {
+    "id": "a-01-app-loading-390-light",
+    "routeId": "A-01",
+    "route": "/app",
+    "state": "loading",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "fixtureMetadata": {
+      "routeId": "A-01",
+      "state": "loading",
+      "source": "audit-only API boundary override",
+      "resolvedIds": {
+        "appId": "1",
+        "scanId": "60077",
+        "findingId": "60460",
+        "scanFinishedAt": "2026-12-04 10:00:37",
+        "scanEvidence": {
+          "status": "completed",
+          "executed": true,
+          "seededHistory": false,
+          "seedMarker": null
+        }
+      },
+      "seededHistory": true,
+      "actualExecuted": false,
+      "actualExecutedScannerProof": false,
+      "scannerProof": "not established by UI capture; this is read-only rendering evidence only",
+      "mutationPolicy": "no database writes, no scanner start, no form submission"
+    },
+    "notExamined": [
+      "page.evaluate: ReferenceError: loadingSelector is not defined\n    at eval (eval at evaluate (:370:30), <anonymous>:168:47)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+    ],
+    "manualNeeded": [
+      "screen-reader traversal and announcement quality",
+      "expert visual score review (layout, hierarchy, copy, motion)",
+      "200% zoom, 320px reflow, and text-spacing override",
+      "low-end Android / slow-4G interaction review",
+      "tagged PDF reading order and page-break review"
+    ],
+    "error": "page.evaluate: ReferenceError: loadingSelector is not defined\n    at eval (eval at evaluate (:370:30), <anonymous>:168:47)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+  }
+]

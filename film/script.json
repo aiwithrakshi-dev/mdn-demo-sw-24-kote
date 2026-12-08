@@ -1,0 +1,129 @@
+{
+  "chapters": [
+    {
+      "id": "01",
+      "eyebrow": "SECURITY CHECKS FOR AI-BUILT APPS",
+      "headline": "Built it with AI?\nCheck it before\nsomeone else does.",
+      "bullets": [
+        "Ownership first · read-only",
+        "Fix prompts for your builder",
+        "Keys · Database rules · Logins · Headers"
+      ],
+      "highlight": "A clearer picture. A practical next step.",
+      "subline": "Prove it’s yours. Find the gaps. Keep building.",
+      "route": "/app",
+      "narration": "Welcome to Ko-tay. You built your app with AI; Ko-tay checks it, safely, before someone else does. See plain-language findings, then take a practical next step with your builder."
+    },
+    {
+      "id": "02",
+      "eyebrow": "PROVE IT’S YOURS",
+      "headline": "Verify ownership in a minute",
+      "bullets": [
+        "Choose DNS, a meta tag or a file",
+        "Copy your app’s verification token",
+        "Check ownership before work starts"
+      ],
+      "highlight": "DNS, meta tag or file",
+      "subline": "Your app. Your permission.",
+      "route": "/app/apps/1/verify",
+      "narration": "First, prove the app is yours. Choose a DNS record, a meta tag, or a verification file. Copy the instructions, publish your proof, and check ownership before the scanner starts."
+    },
+    {
+      "id": "03",
+      "eyebrow": "SCAN FROM OUTSIDE",
+      "headline": "See your app the way visitors can",
+      "bullets": [
+        "Follow the scan’s phases",
+        "Read the request log and purpose",
+        "Cancel whenever you need to"
+      ],
+      "highlight": "Read-only. Every request shown.",
+      "subline": "No attack payloads. No forms submitted.",
+      "route": "/app/scans/1",
+      "narration": "Watch read-only checks move through bundles, headers and access. Open the request log to see every URL and its purpose. No attack payloads, no forms submitted."
+    },
+    {
+      "id": "04",
+      "eyebrow": "LEAKED KEYS",
+      "headline": "Find secrets in your JavaScript",
+      "bullets": [
+        "Understand the issue in plain words",
+        "Inspect the location and masked evidence",
+        "Never use a discovered secret"
+      ],
+      "highlight": "Rotate first. Move it server-side.",
+      "subline": "Redacted evidence, not a copy of the key.",
+      "route": "/app/findings/1",
+      "narration": "A key in browser code is visible to visitors. Read the finding, inspect its location, and review masked evidence. Rotate the key with its provider first, then move the capability server-side."
+    },
+    {
+      "id": "05",
+      "eyebrow": "DATABASE RULES",
+      "headline": "Check your Supabase access rules",
+      "bullets": [
+        "Find tables used in your app’s own code",
+        "Keep counts and column names only",
+        "Review owner-supplied policy-export lints"
+      ],
+      "highlight": "Counts only, never your data",
+      "subline": "Kote never runs SQL in your database.",
+      "route": "/app/findings/3",
+      "narration": "Database findings show what a public read can reveal. Inspect counts and column names, not customer values. Review the suggested database changes with your team; Ko-tay never executes SQL in your database."
+    },
+    {
+      "id": "06",
+      "eyebrow": "LOGIN CHECKS",
+      "headline": "Catch pages that only hide a button",
+      "bullets": [
+        "Inspect endpoints without a login",
+        "Compare two owner-supplied test accounts",
+        "Prove cross-record reads without writes"
+      ],
+      "highlight": "Proved with two test accounts",
+      "subline": "Hiding a control doesn’t protect its endpoint.",
+      "route": "/app/findings/4",
+      "narration": "An admin button can be hidden while its endpoint remains open. Inspect the unauthenticated response and the evidence behind the finding. Optional account checks need an owner’s permission, not a guess."
+    },
+    {
+      "id": "07",
+      "eyebrow": "ONE-CLICK FIXES",
+      "headline": "A fix prompt for your builder",
+      "bullets": [
+        "Choose a builder-specific prompt",
+        "Review SQL, configuration or a patch",
+        "Redeploy, then request a recheck"
+      ],
+      "highlight": "Copy. Review. Redeploy. Recheck.",
+      "subline": "GitHub pull requests are labelled Simulated.",
+      "route": "/app/findings/1",
+      "narration": "Choose your builder’s fix prompt. Copy it, review the configuration or downloadable patch, and redeploy. Request a recheck to see what changed. GitHub pull requests in this demo are clearly labelled simulated."
+    },
+    {
+      "id": "08",
+      "eyebrow": "STAY CHECKED",
+      "headline": "Monitors, alerts and an honest badge",
+      "bullets": [
+        "Compare scans; review monitors and alerts",
+        "Show a dated badge, never a safety promise",
+        "Share expiring, read-only client reports"
+      ],
+      "highlight": "Read-only reports for clients",
+      "subline": "Automated checks can’t prove an app is safe.",
+      "route": "/app/monitors",
+      "narration": "Review monitors, alerts and scan history. Keep a dated status instead of a promise of safety, and share read-only reports with clients. Automated checks describe what was checked, not everything that could go wrong."
+    },
+    {
+      "id": "outro",
+      "eyebrow": "FIND IT. FIX IT. KEEP BUILDING.",
+      "headline": "Prove it’s yours.\nFind it. Fix it.",
+      "bullets": [
+        "Lovable · Bolt · Replit · v0 · Base44",
+        "Read-only checks. Plain-language fixes."
+      ],
+      "highlight": "WhatsApp Contact: +91 8861 241984",
+      "subline": "Design & developed by mydesignnexus — https://www.mydesignnexus.in/",
+      "route": "/",
+      "narration": "Designed and developed by MyDesignNexus. Contact us on WhatsApp at plus nine one, eight eight six one, two four one nine eight four, to get started free today."
+    }
+  ]
+}

@@ -1,0 +1,512 @@
+{
+  "generatedAt": "2026-12-04T10:00:38.829Z",
+  "base": "http://127.0.0.1:3000",
+  "checks": [
+    {
+      "name": "health.ready",
+      "status": "pass",
+      "durationMs": 531,
+      "details": {
+        "base": "http://127.0.0.1:3000"
+      }
+    },
+    {
+      "name": "auth.login.owner",
+      "status": "pass",
+      "durationMs": 2619,
+      "details": {
+        "status": 200,
+        "workspaceId": 1,
+        "role": "owner"
+      }
+    },
+    {
+      "name": "auth.login.admin",
+      "status": "pass",
+      "durationMs": 1917,
+      "details": {
+        "status": 200,
+        "workspaceId": 1,
+        "role": "admin"
+      }
+    },
+    {
+      "name": "auth.login.member",
+      "status": "pass",
+      "durationMs": 1561,
+      "details": {
+        "status": 200,
+        "workspaceId": 1,
+        "role": "member"
+      }
+    },
+    {
+      "name": "auth.login.clientViewer",
+      "status": "pass",
+      "durationMs": 1586,
+      "details": {
+        "status": 200,
+        "workspaceId": 1,
+        "role": "clientViewer"
+      }
+    },
+    {
+      "name": "auth.login.soloOwner",
+      "status": "pass",
+      "durationMs": 1674,
+      "details": {
+        "status": 200,
+        "workspaceId": 2,
+        "role": "owner"
+      }
+    },
+    {
+      "name": "auth.login.platformAdmin",
+      "status": "pass",
+      "durationMs": 1582,
+      "details": {
+        "status": 200,
+        "workspaceId": 1,
+        "role": "platformAdmin"
+      }
+    },
+    {
+      "name": "verification.file.chai",
+      "status": "pass",
+      "durationMs": 2023,
+      "details": {
+        "status": 200,
+        "verified": true,
+        "method": "file"
+      }
+    },
+    {
+      "name": "verification.file.tutorly",
+      "status": "pass",
+      "durationMs": 2018,
+      "details": {
+        "status": 200,
+        "verified": true,
+        "method": "file"
+      }
+    },
+    {
+      "name": "isolation.workspace-cross-owner",
+      "status": "pass",
+      "durationMs": 910,
+      "details": {
+        "status": 404
+      }
+    },
+    {
+      "name": "isolation.workspace-cross-solo",
+      "status": "pass",
+      "durationMs": 906,
+      "details": {
+        "status": 404
+      }
+    },
+    {
+      "name": "isolation.client-app-list",
+      "status": "pass",
+      "durationMs": 0,
+      "details": {
+        "status": 200,
+        "appCount": 1
+      }
+    },
+    {
+      "name": "isolation.client-cross-client-404",
+      "status": "pass",
+      "durationMs": 0,
+      "details": {
+        "status": 404
+      }
+    },
+    {
+      "name": "permissions.member-full-403",
+      "status": "pass",
+      "durationMs": 0,
+      "details": {
+        "status": 403,
+        "code": "OPT_IN_CONSENT_REQUIRED"
+      }
+    },
+    {
+      "name": "permissions.full-without-step-up-403",
+      "status": "pass",
+      "durationMs": 0,
+      "details": {
+        "status": 403,
+        "code": "STEP_UP_REQUIRED"
+      }
+    },
+    {
+      "name": "permissions.client-full-403",
+      "status": "pass",
+      "durationMs": 0,
+      "details": {
+        "status": 403,
+        "code": "FORBIDDEN"
+      }
+    },
+    {
+      "name": "scan.chai.standard.complete",
+      "status": "pass",
+      "durationMs": 82181,
+      "details": {
+        "scanId": 60072,
+        "status": "completed",
+        "findingCount": 10,
+        "phase": "report"
+      }
+    },
+    {
+      "name": "scan.tutorly.standard.complete",
+      "status": "pass",
+      "durationMs": 58526,
+      "details": {
+        "scanId": 60073,
+        "status": "completed",
+        "findingCount": 3,
+        "phase": "report"
+      }
+    },
+    {
+      "name": "step-up.owner",
+      "status": "pass",
+      "durationMs": 0,
+      "details": {
+        "status": 200,
+        "hasExpiry": true
+      }
+    },
+    {
+      "name": "resources.encrypted-inputs",
+      "status": "pass",
+      "durationMs": 0,
+      "details": {
+        "testAccountStatuses": [
+          201,
+          201
+        ],
+        "policyStatus": 201,
+        "noCleartextResponse": true
+      }
+    },
+    {
+      "name": "scan.chai.full.complete",
+      "status": "pass",
+      "durationMs": 102773,
+      "details": {
+        "scanId": 60074,
+        "status": "completed",
+        "findingCount": 13,
+        "phase": "report"
+      }
+    },
+    {
+      "name": "findings.chai.standard",
+      "status": "pass",
+      "durationMs": 0,
+      "details": {
+        "scanId": 60072,
+        "findingIds": [
+          "KT-AC-001",
+          "KT-AC-001",
+          "KT-DEP-001",
+          "KT-EX-001",
+          "KT-HD-001",
+          "KT-HD-003",
+          "KT-HD-004",
+          "KT-HD-005",
+          "KT-SEC-001",
+          "KT-SEC-002"
+        ]
+      }
+    },
+    {
+      "name": "report.chai.json",
+      "status": "pass",
+      "durationMs": 1346,
+      "details": {
+        "scanId": 60072,
+        "status": 200,
+        "bytes": 10082,
+        "path": "output/reports/integration-v4/chai.json"
+      }
+    },
+    {
+      "name": "report.chai.csv",
+      "status": "pass",
+      "durationMs": 1341,
+      "details": {
+        "scanId": 60072,
+        "status": 200,
+        "bytes": 1773,
+        "path": "output/reports/integration-v4/chai.csv"
+      }
+    },
+    {
+      "name": "report.chai.sarif",
+      "status": "pass",
+      "durationMs": 1339,
+      "details": {
+        "scanId": 60072,
+        "status": 200,
+        "bytes": 3914,
+        "path": "output/reports/integration-v4/chai.sarif"
+      }
+    },
+    {
+      "name": "report.chai.pdf",
+      "status": "pass",
+      "durationMs": 1548,
+      "details": {
+        "scanId": 60072,
+        "status": 200,
+        "bytes": 36602,
+        "path": "output/reports/integration-v4/chai.pdf"
+      }
+    },
+    {
+      "name": "requests.chai.read-only-and-scope",
+      "status": "pass",
+      "durationMs": 0,
+      "details": {
+        "scanId": 60072,
+        "requestCount": 11,
+        "methods": [
+          "GET"
+        ]
+      }
+    },
+    {
+      "name": "findings.tutorly.standard",
+      "status": "pass",
+      "durationMs": 0,
+      "details": {
+        "scanId": 60073,
+        "findingIds": [
+          "KT-EX-001",
+          "KT-HD-004",
+          "KT-HD-005"
+        ]
+      }
+    },
+    {
+      "name": "report.tutorly.json",
+      "status": "pass",
+      "durationMs": 1334,
+      "details": {
+        "scanId": 60073,
+        "status": 200,
+        "bytes": 3229,
+        "path": "output/reports/integration-v4/tutorly.json"
+      }
+    },
+    {
+      "name": "report.tutorly.csv",
+      "status": "pass",
+      "durationMs": 1338,
+      "details": {
+        "scanId": 60073,
+        "status": 200,
+        "bytes": 424,
+        "path": "output/reports/integration-v4/tutorly.csv"
+      }
+    },
+    {
+      "name": "report.tutorly.sarif",
+      "status": "pass",
+      "durationMs": 1340,
+      "details": {
+        "scanId": 60073,
+        "status": 200,
+        "bytes": 1051,
+        "path": "output/reports/integration-v4/tutorly.sarif"
+      }
+    },
+    {
+      "name": "report.tutorly.pdf",
+      "status": "pass",
+      "durationMs": 1557,
+      "details": {
+        "scanId": 60073,
+        "status": 200,
+        "bytes": 30754,
+        "path": "output/reports/integration-v4/tutorly.pdf"
+      }
+    },
+    {
+      "name": "findings.chai.full",
+      "status": "pass",
+      "durationMs": 0,
+      "details": {
+        "scanId": 60074,
+        "findingIds": [
+          "KT-AC-001",
+          "KT-AC-001",
+          "KT-AC-002",
+          "KT-DEP-001",
+          "KT-EX-001",
+          "KT-HD-001",
+          "KT-HD-003",
+          "KT-HD-004",
+          "KT-HD-005",
+          "KT-SB-001",
+          "KT-SB-003",
+          "KT-SEC-001",
+          "KT-SEC-002"
+        ]
+      }
+    },
+    {
+      "name": "report.chai-full.json",
+      "status": "pass",
+      "durationMs": 1345,
+      "details": {
+        "scanId": 60074,
+        "status": 200,
+        "bytes": 12982,
+        "path": "output/reports/integration-v4/chai-full.json"
+      }
+    },
+    {
+      "name": "report.chai-full.csv",
+      "status": "pass",
+      "durationMs": 1336,
+      "details": {
+        "scanId": 60074,
+        "status": 200,
+        "bytes": 2161,
+        "path": "output/reports/integration-v4/chai-full.csv"
+      }
+    },
+    {
+      "name": "report.chai-full.sarif",
+      "status": "pass",
+      "durationMs": 1331,
+      "details": {
+        "scanId": 60074,
+        "status": 200,
+        "bytes": 4848,
+        "path": "output/reports/integration-v4/chai-full.sarif"
+      }
+    },
+    {
+      "name": "report.chai-full.pdf",
+      "status": "pass",
+      "durationMs": 1550,
+      "details": {
+        "scanId": 60074,
+        "status": 200,
+        "bytes": 37823,
+        "path": "output/reports/integration-v4/chai-full.pdf"
+      }
+    },
+    {
+      "name": "verification.removed-token-refuses-scan",
+      "status": "pass",
+      "durationMs": 0,
+      "details": {
+        "toggleStatus": 200,
+        "refusedStatus": 202,
+        "workerStatus": "failed"
+      }
+    },
+    {
+      "name": "verification.restore-token",
+      "status": "pass",
+      "durationMs": 0,
+      "details": {
+        "status": 200
+      }
+    },
+    {
+      "name": "scan.cancel",
+      "status": "pass",
+      "durationMs": 0,
+      "details": {
+        "scanId": 60076,
+        "cancelStatus": 200,
+        "finalStatus": "cancelled"
+      }
+    },
+    {
+      "name": "fixes.all-kinds",
+      "status": "pass",
+      "durationMs": 0,
+      "details": {
+        "findingId": 60459,
+        "statuses": {
+          "prompt": 201,
+          "sql": 201,
+          "config": 201,
+          "patch": 201,
+          "pullRequest": 201
+        }
+      }
+    },
+    {
+      "name": "findings.mark-false-positive",
+      "status": "pass",
+      "durationMs": 0,
+      "details": {
+        "findingId": 60459,
+        "status": 200
+      }
+    },
+    {
+      "name": "findings.reset-reopened",
+      "status": "pass",
+      "durationMs": 0,
+      "details": {
+        "findingId": 60459,
+        "status": 200
+      }
+    },
+    {
+      "name": "request-log.methods-scope",
+      "status": "pass",
+      "durationMs": 0,
+      "details": {
+        "status": 200
+      }
+    },
+    {
+      "name": "monitor.run.actual-scan",
+      "status": "pass",
+      "durationMs": 0,
+      "details": {
+        "monitorId": 11,
+        "scanId": 60077,
+        "status": "completed"
+      }
+    }
+  ],
+  "scanIds": [
+    60072,
+    60073,
+    60074,
+    60072,
+    60072,
+    60072,
+    60072,
+    60072,
+    60072,
+    60073,
+    60073,
+    60073,
+    60073,
+    60073,
+    60074,
+    60074,
+    60074,
+    60074,
+    60074,
+    60076,
+    60077
+  ],
+  "note": "Results contain safe identifiers and durations only; seeded-history fixture rows are not used as actual scan evidence."
+}

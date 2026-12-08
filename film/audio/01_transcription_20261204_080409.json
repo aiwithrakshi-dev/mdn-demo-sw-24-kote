@@ -1,0 +1,22 @@
+{
+  "duration": 12.96,
+  "language": "eng",
+  "segments": [
+    {
+      "start": 0.42,
+      "end": 1.46,
+      "text": "Welcome to CodeT."
+    },
+    {
+      "start": 1.46,
+      "end": 7.34,
+      "text": "You built your app with AI, CodeT checks it safely before someone else does."
+    },
+    {
+      "start": 7.34,
+      "end": 12.64,
+      "text": "See plain language findings, then take a practical next step with your builder."
+    }
+  ],
+  "full_text": "Welcome to CodeT. You built your app with AI, CodeT checks it safely before someone else does. See plain language findings, then take a practical next step with your builder."
+}

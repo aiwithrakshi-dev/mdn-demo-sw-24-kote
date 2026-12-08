@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-12-04T10:50:12.711272+00:00",
+  "scope": "Read-only HTTP page availability only. No scanner or UI/control acceptance; no response body retained. Express demo routes are distinct from the React route switch.",
+  "results": [
+    {
+      "path": "/demo-apps/chai-corner/",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "Chai Corner Orders",
+      "bytes": 365,
+      "sha256": "fbe681145d5c650094a73de82c9769d643e80cf9b36209909f71ce7add6e37c6",
+      "hasMain": true
+    },
+    {
+      "path": "/demo-apps/tutorly/",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "title": "Tutorly",
+      "bytes": 412,
+      "sha256": "093c3707194adfd44c7705b5fbd47fc814f50e820a7e0d238f1f89526385e38d",
+      "hasMain": true
+    }
+  ]
+}

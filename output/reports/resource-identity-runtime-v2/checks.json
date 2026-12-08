@@ -1,0 +1,502 @@
+{
+  "schemaVersion": 1,
+  "source": "Kote · Design & developed by mydesignnexus — https://www.mydesignnexus.in/",
+  "generatedAt": "2026-12-04T11:15:14.468Z",
+  "runStatus": "passed",
+  "baseUrl": "http://127.0.0.1:3000",
+  "checks": [
+    {
+      "name": "owner-auth-me-initial-workspace-and-role",
+      "status": "pass",
+      "durationMs": 744,
+      "details": {
+        "status": 200,
+        "errorCode": null,
+        "responseKeys": [
+          "user",
+          "workspace"
+        ],
+        "responseBytes": 301,
+        "responseBodyRetained": "[REDACTED]",
+        "userId": 150091,
+        "workspaceId": 150023,
+        "role": "owner"
+      }
+    },
+    {
+      "name": "owner-switches-to-second-fixture-workspace-and-role",
+      "status": "pass",
+      "durationMs": 1135,
+      "details": {
+        "status": 200,
+        "errorCode": null,
+        "responseKeys": [
+          "membership",
+          "workspace"
+        ],
+        "responseBytes": 175,
+        "responseBodyRetained": "[REDACTED]",
+        "workspaceId": 150024,
+        "role": "admin"
+      }
+    },
+    {
+      "name": "auth-me-follows-selected-workspace-with-same-user",
+      "status": "pass",
+      "durationMs": 680,
+      "details": {
+        "status": 200,
+        "errorCode": null,
+        "responseKeys": [
+          "user",
+          "workspace"
+        ],
+        "responseBytes": 302,
+        "responseBodyRetained": "[REDACTED]",
+        "userId": 150091,
+        "workspaceId": 150024,
+        "role": "admin"
+      }
+    },
+    {
+      "name": "owner-switches-back-to-primary-fixture-workspace",
+      "status": "pass",
+      "durationMs": 1138,
+      "details": {
+        "status": 200,
+        "errorCode": null,
+        "responseKeys": [
+          "membership",
+          "workspace"
+        ],
+        "responseBytes": 174,
+        "responseBodyRetained": "[REDACTED]",
+        "role": "owner"
+      }
+    },
+    {
+      "name": "owner-delete-test-accounts-without-step-up-is-403",
+      "status": "pass",
+      "durationMs": 912,
+      "details": {
+        "status": 403,
+        "errorCode": "STEP_UP_REQUIRED",
+        "responseKeys": [
+          "error"
+        ],
+        "responseBytes": 105,
+        "responseBodyRetained": "[REDACTED]"
+      }
+    },
+    {
+      "name": "owner-step-up-succeeds-without-retaining-secret",
+      "status": "pass",
+      "durationMs": 1647,
+      "details": {
+        "status": 200,
+        "errorCode": null,
+        "responseKeys": [
+          "expiresAt",
+          "success"
+        ],
+        "responseBytes": 55,
+        "responseBodyRetained": "[REDACTED]"
+      }
+    },
+    {
+      "name": "owner-adds-fictional-other-app-account-for-scope-control",
+      "status": "pass",
+      "durationMs": 1821,
+      "details": {
+        "status": 201,
+        "errorCode": null,
+        "responseKeys": [
+          "testAccount"
+        ],
+        "responseBytes": 150,
+        "responseBodyRetained": "[REDACTED]",
+        "createdId": 27
+      }
+    },
+    {
+      "name": "owner-scoped-test-account-collection-delete-returns-200",
+      "status": "pass",
+      "durationMs": 1763,
+      "details": {
+        "status": 200,
+        "errorCode": null,
+        "responseKeys": [
+          "success"
+        ],
+        "responseBytes": 16,
+        "responseBodyRetained": "[REDACTED]",
+        "deletedCollection": true
+      }
+    },
+    {
+      "name": "owner-delete-readback-removes-only-primary-app-accounts",
+      "status": "pass",
+      "durationMs": 447,
+      "details": {
+        "primaryBefore": 2,
+        "primaryAfter": 0,
+        "tutorlyBefore": 1,
+        "tutorlyAfter": 1,
+        "isolationBefore": 0,
+        "isolationAfter": 0
+      }
+    },
+    {
+      "name": "owner-repeated-test-account-delete-is-idempotent",
+      "status": "pass",
+      "durationMs": 2029,
+      "details": {
+        "status": 200,
+        "errorCode": null,
+        "responseKeys": [
+          "success"
+        ],
+        "responseBytes": 16,
+        "responseBodyRetained": "[REDACTED]",
+        "remaining": 0
+      }
+    },
+    {
+      "name": "other-app-and-other-workspace-inputs-remain-unchanged",
+      "status": "pass",
+      "durationMs": 468,
+      "details": {
+        "otherApp": 1,
+        "otherWorkspace": 0
+      }
+    },
+    {
+      "name": "cross-workspace-app-delete-is-exact-404-under-allowed-admin-role",
+      "status": "pass",
+      "durationMs": 2232,
+      "details": {
+        "status": 404,
+        "errorCode": "NOT_FOUND",
+        "responseKeys": [
+          "error"
+        ],
+        "responseBytes": 57,
+        "responseBodyRetained": "[REDACTED]",
+        "switchStatus": 200
+      }
+    },
+    {
+      "name": "owner-adds-primary-account-before-role-denials",
+      "status": "pass",
+      "durationMs": 1560,
+      "details": {
+        "status": 201,
+        "errorCode": null,
+        "responseKeys": [
+          "testAccount"
+        ],
+        "responseBytes": 150,
+        "responseBodyRetained": "[REDACTED]",
+        "createdId": 28
+      }
+    },
+    {
+      "name": "member-client-viewer-platform-admin-delete-denials",
+      "status": "pass",
+      "durationMs": 1985,
+      "details": {
+        "denialCount": 3,
+        "statuses": [
+          403,
+          403,
+          403
+        ]
+      }
+    },
+    {
+      "name": "forbidden-roles-do-not-change-fixture-account-counts",
+      "status": "pass",
+      "durationMs": 446,
+      "details": {
+        "primary": 1,
+        "tutorly": 1
+      }
+    },
+    {
+      "name": "owner-final-scoped-delete-clears-anti-vacuity-account",
+      "status": "pass",
+      "durationMs": 2045,
+      "details": {
+        "status": 200,
+        "errorCode": null,
+        "responseKeys": [
+          "success"
+        ],
+        "responseBytes": 16,
+        "responseBodyRetained": "[REDACTED]",
+        "remaining": 0
+      }
+    },
+    {
+      "name": "owner-create-daily-monitor-returns-201",
+      "status": "pass",
+      "durationMs": 1355,
+      "details": {
+        "status": 201,
+        "errorCode": null,
+        "responseKeys": [
+          "monitor"
+        ],
+        "responseBytes": 245,
+        "responseBodyRetained": "[REDACTED]",
+        "monitorId": 13,
+        "monitorKeys": [
+          "alert_channels",
+          "app_id",
+          "cadence",
+          "checks",
+          "created_at",
+          "enabled",
+          "id",
+          "next_run_at",
+          "updated_at",
+          "workspace_id"
+        ]
+      }
+    },
+    {
+      "name": "daily-monitor-db-timestamp-readback-and-initial-cadence",
+      "status": "pass",
+      "durationMs": 0,
+      "details": {
+        "monitorPresent": true,
+        "cadence": "daily",
+        "enabled": true,
+        "expectedDays": 1,
+        "deltaHours": 24,
+        "withinTolerance": true,
+        "nextRunAtReadBack": true,
+        "createdAtReadBack": true
+      }
+    },
+    {
+      "name": "owner-create-weekly-monitor-returns-201",
+      "status": "pass",
+      "durationMs": 1353,
+      "details": {
+        "status": 201,
+        "errorCode": null,
+        "responseKeys": [
+          "monitor"
+        ],
+        "responseBytes": 246,
+        "responseBodyRetained": "[REDACTED]",
+        "monitorId": 14,
+        "monitorKeys": [
+          "alert_channels",
+          "app_id",
+          "cadence",
+          "checks",
+          "created_at",
+          "enabled",
+          "id",
+          "next_run_at",
+          "updated_at",
+          "workspace_id"
+        ]
+      }
+    },
+    {
+      "name": "weekly-monitor-db-timestamp-readback-and-initial-cadence",
+      "status": "pass",
+      "durationMs": 0,
+      "details": {
+        "monitorPresent": true,
+        "cadence": "weekly",
+        "enabled": true,
+        "expectedDays": 7,
+        "deltaHours": 168,
+        "withinTolerance": true,
+        "nextRunAtReadBack": true,
+        "createdAtReadBack": true
+      }
+    },
+    {
+      "name": "selected-metadata-snapshot-restored",
+      "status": "pass",
+      "durationMs": 0,
+      "details": {
+        "tablesCompared": 13,
+        "restored": true,
+        "stableChangedTables": [],
+        "volatileChangedTables": [],
+        "volatileRestorationAsserted": false,
+        "fieldsOnly": true
+      }
+    }
+  ],
+  "cleanup": {
+    "attempted": true,
+    "completed": true,
+    "fixtureRowsAbsent": true,
+    "errors": []
+  },
+  "metadataSnapshot": {
+    "captured": true,
+    "stableRestored": true,
+    "stableBefore": {
+      "users": {
+        "count": 6,
+        "fingerprint": "8409f9117321ff53aa3fd523b769fd38f5672bd19be9b22364c01471e2d8d23b"
+      },
+      "workspaces": {
+        "count": 2,
+        "fingerprint": "5b37061303033aa438fc6e02d882cb9324de297517fe7a0b1f3d3176671d2392"
+      },
+      "memberships": {
+        "count": 6,
+        "fingerprint": "44af3eca40214289b3fcf9a835cacea73ce2f327b732751f46b7f964609f2838"
+      },
+      "sessions": {
+        "count": 125,
+        "fingerprint": "0dd823be9e42012f98d3420937c47e25de4df783faeeefa3d9e7cc32d0d63967"
+      },
+      "clients": {
+        "count": 4,
+        "fingerprint": "b6c68fb8efb0e5056430ea686a48be0edd574c5aecdcb00bd6ee91ae49d27547"
+      },
+      "apps": {
+        "count": 9,
+        "fingerprint": "80eeb5d70535544d9d98a1ede0c02c9ab029699d9545f6cb864cea743f039957"
+      },
+      "scans": {
+        "count": 72,
+        "fingerprint": "e8aaa53fe73c0437fab9ef322e67be2509d1be17f26a27e26b72e5e1a59e5ceb"
+      },
+      "findings": {
+        "count": 474,
+        "fingerprint": "ef4b91c5053df733ea6d3edc98d88f79ab219a37c7a40e7be3324235c84700f9"
+      },
+      "monitors": {
+        "count": 11,
+        "fingerprint": "aad4b942cffcfdafc0412af6e84b1e5a48e3bb83a8a292041ec4deac7396d736"
+      },
+      "testAccounts": {
+        "count": 0,
+        "fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "auditLog": {
+        "count": 135,
+        "fingerprint": "ddc14b4537d443d6ebe74971954ca716883db48f43bc0a0dab98a0b61609f175"
+      },
+      "jobs": {
+        "count": 16,
+        "fingerprint": "f3120f5b21e2bcb171c3364186f5452425996f6a75f85b0215d9c5930bad36b0"
+      },
+      "jobRuns": {
+        "count": 12,
+        "fingerprint": "5b54ae93b1a3ae6d37505d0c7ecbd9b0c1a03dc11bca60bcbfea7fbd415de89a"
+      }
+    },
+    "stableAfter": {
+      "users": {
+        "count": 6,
+        "fingerprint": "8409f9117321ff53aa3fd523b769fd38f5672bd19be9b22364c01471e2d8d23b"
+      },
+      "workspaces": {
+        "count": 2,
+        "fingerprint": "5b37061303033aa438fc6e02d882cb9324de297517fe7a0b1f3d3176671d2392"
+      },
+      "memberships": {
+        "count": 6,
+        "fingerprint": "44af3eca40214289b3fcf9a835cacea73ce2f327b732751f46b7f964609f2838"
+      },
+      "sessions": {
+        "count": 125,
+        "fingerprint": "0dd823be9e42012f98d3420937c47e25de4df783faeeefa3d9e7cc32d0d63967"
+      },
+      "clients": {
+        "count": 4,
+        "fingerprint": "b6c68fb8efb0e5056430ea686a48be0edd574c5aecdcb00bd6ee91ae49d27547"
+      },
+      "apps": {
+        "count": 9,
+        "fingerprint": "80eeb5d70535544d9d98a1ede0c02c9ab029699d9545f6cb864cea743f039957"
+      },
+      "scans": {
+        "count": 72,
+        "fingerprint": "e8aaa53fe73c0437fab9ef322e67be2509d1be17f26a27e26b72e5e1a59e5ceb"
+      },
+      "findings": {
+        "count": 474,
+        "fingerprint": "ef4b91c5053df733ea6d3edc98d88f79ab219a37c7a40e7be3324235c84700f9"
+      },
+      "monitors": {
+        "count": 11,
+        "fingerprint": "aad4b942cffcfdafc0412af6e84b1e5a48e3bb83a8a292041ec4deac7396d736"
+      },
+      "testAccounts": {
+        "count": 0,
+        "fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "auditLog": {
+        "count": 135,
+        "fingerprint": "ddc14b4537d443d6ebe74971954ca716883db48f43bc0a0dab98a0b61609f175"
+      },
+      "jobs": {
+        "count": 16,
+        "fingerprint": "f3120f5b21e2bcb171c3364186f5452425996f6a75f85b0215d9c5930bad36b0"
+      },
+      "jobRuns": {
+        "count": 12,
+        "fingerprint": "5b54ae93b1a3ae6d37505d0c7ecbd9b0c1a03dc11bca60bcbfea7fbd415de89a"
+      }
+    },
+    "stableChangedTables": [],
+    "volatileFields": {
+      "sessions": [
+        "expires_at",
+        "step_up_until"
+      ]
+    },
+    "volatileBefore": {
+      "sessions": {
+        "count": 125,
+        "fingerprint": "21b02623c1d912f159b576a8bf681881ac933b69ff637e12d7bbba581ae37ff6"
+      }
+    },
+    "volatileAfter": {
+      "sessions": {
+        "count": 125,
+        "fingerprint": "21b02623c1d912f159b576a8bf681881ac933b69ff637e12d7bbba581ae37ff6"
+      }
+    },
+    "volatileChangedTables": [],
+    "volatileRestorationAsserted": false,
+    "tables": [
+      "users",
+      "workspaces",
+      "memberships",
+      "sessions",
+      "clients",
+      "apps",
+      "scans",
+      "findings",
+      "monitors",
+      "testAccounts",
+      "auditLog",
+      "jobs",
+      "jobRuns"
+    ],
+    "fieldsOnly": true,
+    "secretValuesExcluded": true
+  },
+  "limitations": [
+    "This is a bounded live-contract check, not an all-feature audit.",
+    "Synthetic fixture scans and findings remain executed:false and are never started or used as live evidence.",
+    "Monitor evidence covers creation timing only; no native cadence, due-run, worker, or maintenance proof was attempted.",
+    "No response bodies, raw database rows, cookies, passwords, ciphertext, or secret fields are retained in artifacts.",
+    "Session expires_at and step_up_until are classified volatile because authenticated reads can renew them; volatile restoration is not claimed."
+  ],
+  "error": null
+}

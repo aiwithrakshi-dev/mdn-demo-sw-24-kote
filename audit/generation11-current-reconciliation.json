@@ -1,0 +1,65 @@
+{
+  "scope": "Current-summary reconciliation, not new execution or acceptance",
+  "originals": [
+    {
+      "path": "docs/FEATURE_MATRIX.md",
+      "before": "- The known preflight is 89/89 tests across 17 files, plus four later focused cleanup-guard tests. That is not a full 93-test rerun. No later parent output was promoted to pass evidence.",
+      "after": "- Current evidence index: `GENERATION11_PREFLIGHT.md`. The actual combined configured source gate passed **112 tests across 21 files**. Fresh resource-contract v2 passed **21/21 bounded HTTP/DB checks**; native cadence, restart and full role/control acceptance remain open. Original synthesis totals (89/17 plus four later fixtures) are historical, not a 93-test rerun; their original wording is retained in `audit/generation11-current-reconciliation.json`.",
+      "sha256BeforeFile": "5779f1f52bb9d0fc28f4fc6fdebb527820bce1b45739cecb6e7c405eed5e5fb1"
+    },
+    {
+      "path": "docs/FEATURE_MATRIX.md",
+      "before": "- Withdrawn two-account observations from scans 60067/60074 (including the associated KT-AC-002 ownership result) remain invalid as positive evidence. The active/current two-account runner result is unknown or failed as described by the supplied area reports.",
+      "after": "- Withdrawn two-account observations from scans 60067/60074 remain invalid positive evidence. Full two-account runtime-v2 is **failed: 16 passed, 1 failed**. Its fresh B-owned positive, exact-denial/fixed, reopened and manual-monitor worker slices are valid only within their recorded scope. The separate 6/6 missing-input probe is synthetic, not worker proof. No full acceptance is inferred.",
+      "sha256BeforeFile": "4a02137c345bbb0c9cb9f4ea20737a38321ad22ec60a8ec60bb3d1751e436558"
+    },
+    {
+      "path": "docs/FEATURE_AUDIT_REPORT.md",
+      "before": "- The known preflight is 89/89 tests across 17 files, plus four later focused cleanup-guard tests. That is not a full 93-test rerun. No later parent output was promoted to pass evidence.",
+      "after": "- Current evidence index: `GENERATION11_PREFLIGHT.md`. The actual combined configured source gate passed **112 tests across 21 files**. Fresh resource-contract v2 passed **21/21 bounded HTTP/DB checks**; native cadence, restart and full role/control acceptance remain open. Original synthesis totals (89/17 plus four later fixtures) are historical, not a 93-test rerun; their original wording is retained in `audit/generation11-current-reconciliation.json`.",
+      "sha256BeforeFile": "803b747075ba987b4b0c03a9d3c6f48f8e84c22be653284a4a9530bf33332abf"
+    },
+    {
+      "path": "docs/FEATURE_AUDIT_REPORT.md",
+      "before": "- Withdrawn two-account observations from scans 60067/60074 (including the associated KT-AC-002 ownership result) remain invalid as positive evidence. The active/current two-account runner result is unknown or failed as described by the supplied area reports.",
+      "after": "- Withdrawn two-account observations from scans 60067/60074 remain invalid positive evidence. Full two-account runtime-v2 is **failed: 16 passed, 1 failed**. Its fresh B-owned positive, exact-denial/fixed, reopened and manual-monitor worker slices are valid only within their recorded scope. The separate 6/6 missing-input probe is synthetic, not worker proof. No full acceptance is inferred.",
+      "sha256BeforeFile": "eeb4d71638b6a9ee1c9af5f88c474b0c5c0911f239db048583ee9f8a287bfaae"
+    },
+    {
+      "path": "docs/FEATURE_AUDIT_REPORT.md",
+      "before": "- Current build facts are bounded: design lint 0, source-credit guard checked 259 source files at that build snapshot, `/app` build graph 208.73 KB gzip and production gzip 198.17 KB. These are not a runtime performance grade; source-count changes require a new guard run.",
+      "after": "- Build and exact-byte evidence is versioned in `GENERATION11_PREFLIGHT.md`; the 259-source/198.17 kB figures were an earlier snapshot. Source/bundle guards and emitted gzip budgets do not establish runtime/Lighthouse performance or visible-route/film credits. Focused UI **v9 completed 50 captures, 47 failed, 0 not examined**; prior v7/v8 failures remain preserved. A fresh A-07-only V10 recheck is separately scoped in `UI_TARGET_FOLLOWUP.md`.",
+      "sha256BeforeFile": "93be337d4c1d2fd457375d49bcdc5978363094a181c576403e7971dad6f92b75"
+    },
+    {
+      "path": "docs/FEATURE_AUDIT_REPORT.md",
+      "before": "| AUTH | 49 | Mixed source/partial runtime: six bounded demo logins and one step-up slice exist; lockout, reset, invite, password mutation, step-up expiry, switching readback, full roles and restart remain open. |",
+      "after": "| AUTH | 49 | Mixed source/partial runtime: six historical demo logins plus fresh selected identity/role switching and step-up deletion checks exist (resource v2 21/21); lockout, reset, invite, password mutation, step-up expiry, full roles and restart remain open. |",
+      "sha256BeforeFile": "0a2176a0c4181210124e711604fa9b0b1e46c5064a6bc1f00d142a48eba27cd9"
+    },
+    {
+      "path": "docs/FEATURE_AUDIT_REPORT.md",
+      "before": "| TA | 30 | Local conservative fixtures and source guards exist; runtime-v1 failed its scope/privacy gate, runtime-v2 is unknown; no fresh B-owned positive/A-replay denial proof is accepted. |",
+      "after": "| TA | 30 | Conservative fixtures/source guards and four valid real-worker slices exist: fresh B-owned positive, exact denial/fixed, reopened and manual monitor. Full runtime-v2 remains failed16/1; the later6/6 missing-input UI probe is synthetic. Collection deletion has bounded resource v2 proof; full deployed acceptance remains open. |",
+      "sha256BeforeFile": "a116e40c714f7092ce75e0bf3f8bedf1a3579cf89fdcbf642b5789cde7f90c23"
+    },
+    {
+      "path": "docs/FEATURE_AUDIT_REPORT.md",
+      "before": "| WA | 28 | Static routes and selected isolation/lifecycle evidence exist; invite scope/outbox, A-14 actions, switch route, settings mutations, retention/restart and account theme/session controls remain open. |",
+      "after": "| WA | 28 | Static routes, selected isolation/lifecycle evidence and fresh same-user selected-role switching exist. Both workspace settings aliases are source-supported. Invite scope/outbox, A-14 actions, rendered switch/control coverage, wider settings mutations, retention/restart and account theme/session controls remain open. |",
+      "sha256BeforeFile": "d4f2e42b2f02e8a3fd50075035d31ca43cbc06ba5acd6467fc0bd9b3d9357538"
+    },
+    {
+      "path": "README.md",
+      "before": "Stronger UI v7 remains54/54failed.",
+      "after": "Focused UI v9 completed **50 captures, 47 failed, 0 not examined**; v7 (54/54 failed) and v8 (50/50 failed) remain historical failures. Fresh resource-contract v2 passed **21/21** selected identity/deletion/initial-cadence HTTP/DB checks with scoped fixture cleanup, not native execution or full feature acceptance. The later A-07-only target recheck is tracked separately in `docs/UI_TARGET_FOLLOWUP.md`.",
+      "sha256BeforeFile": "92e50ee89e82a12e3cb16277f5516a2bfd5dc4beffb5a45376b43ebb8fc03f9c"
+    },
+    {
+      "path": "README.md",
+      "before": "`/api/health` and `/api/v 1/health`",
+      "after": "`/api/health` and `/api/v1/health`",
+      "sha256BeforeFile": "ee68d45a39da8dafcf63f8eef2c1b8bf60370a93511288070991ca1b36e39e46"
+    }
+  ]
+}

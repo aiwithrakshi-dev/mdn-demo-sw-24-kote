@@ -1,0 +1,2282 @@
+[
+  {
+    "id": "r-expired-fixture-populated-390-dark",
+    "route": "/r/expired-fixture",
+    "state": "populated",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "This report isn’t available.",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/r-expired-fixture-populated-390-dark.png",
+    "stitchedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/r-expired-fixture-populated-390-dark-stitched.png",
+    "segments": 1
+  },
+  {
+    "id": "r-expired-fixture-populated-390-light",
+    "route": "/r/expired-fixture",
+    "state": "populated",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "This report isn’t available.",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/r-expired-fixture-populated-390-light.png",
+    "stitchedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/r-expired-fixture-populated-390-light-stitched.png",
+    "segments": 1
+  },
+  {
+    "id": "app-populated-390-light",
+    "route": "/app",
+    "state": "populated",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Know what needs attention",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-populated-390-light.png",
+    "stitchedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-populated-390-light-stitched.png",
+    "segments": 4
+  },
+  {
+    "id": "app-populated-390-dark",
+    "route": "/app",
+    "state": "populated",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Know what needs attention",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-populated-390-dark.png",
+    "stitchedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-populated-390-dark-stitched.png",
+    "segments": 4
+  },
+  {
+    "id": "app-command-dialog-390-light",
+    "route": "/app",
+    "state": "command-dialog",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Know what needs attention",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-command-dialog-390-light.png"
+  },
+  {
+    "id": "app-command-dialog-390-dark",
+    "route": "/app",
+    "state": "command-dialog",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Know what needs attention",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-command-dialog-390-dark.png"
+  },
+  {
+    "id": "app-account-menu-390-light",
+    "route": "/app",
+    "state": "account-menu",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Know what needs attention",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-account-menu-390-light.png"
+  },
+  {
+    "id": "app-account-menu-390-dark",
+    "route": "/app",
+    "state": "account-menu",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Know what needs attention",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-account-menu-390-dark.png"
+  },
+  {
+    "id": "app-more-390-light",
+    "route": "/app",
+    "state": "more",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Know what needs attention",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-more-390-light.png"
+  },
+  {
+    "id": "app-more-390-dark",
+    "route": "/app",
+    "state": "more",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Know what needs attention",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-more-390-dark.png"
+  },
+  {
+    "id": "app-apps-1-populated-390-light",
+    "route": "/app/apps/1",
+    "state": "populated",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "touch": [
+      {
+        "tag": "BUTTON",
+        "label": "All apps",
+        "box": {
+          "x": 16,
+          "y": 163.5,
+          "width": 67,
+          "height": 16
+        }
+      }
+    ],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Chai Corner Orders",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [
+      {
+        "path": "/api/v1/badges/app-1",
+        "status": 404
+      }
+    ],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-apps-1-populated-390-light.png",
+    "stitchedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-apps-1-populated-390-light-stitched.png",
+    "segments": 3,
+    "annotatedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-apps-1-populated-390-light-annotated.png"
+  },
+  {
+    "id": "app-apps-1-populated-390-dark",
+    "route": "/app/apps/1",
+    "state": "populated",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "touch": [
+      {
+        "tag": "BUTTON",
+        "label": "All apps",
+        "box": {
+          "x": 16,
+          "y": 163.5,
+          "width": 67,
+          "height": 16
+        }
+      }
+    ],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Chai Corner Orders",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [
+      {
+        "path": "/api/v1/badges/app-1",
+        "status": 404
+      }
+    ],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-apps-1-populated-390-dark.png",
+    "stitchedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-apps-1-populated-390-dark-stitched.png",
+    "segments": 3,
+    "annotatedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-apps-1-populated-390-dark-annotated.png"
+  },
+  {
+    "id": "app-findings-1-populated-390-light",
+    "route": "/app/findings/1",
+    "state": "populated",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "touch": [
+      {
+        "tag": "BUTTON",
+        "label": "Back to report",
+        "box": {
+          "x": 16,
+          "y": 163.5,
+          "width": 103,
+          "height": 16
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "label": "SQL",
+        "box": {
+          "x": 135,
+          "y": 1459.3125,
+          "width": 40,
+          "height": 44
+        }
+      }
+    ],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Admin endpoint answers without login",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-findings-1-populated-390-light.png",
+    "stitchedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-findings-1-populated-390-light-stitched.png",
+    "segments": 3,
+    "annotatedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-findings-1-populated-390-light-annotated.png"
+  },
+  {
+    "id": "app-findings-1-populated-390-dark",
+    "route": "/app/findings/1",
+    "state": "populated",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "touch": [
+      {
+        "tag": "BUTTON",
+        "label": "Back to report",
+        "box": {
+          "x": 16,
+          "y": 163.5,
+          "width": 103,
+          "height": 16
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "label": "SQL",
+        "box": {
+          "x": 135,
+          "y": 1459.3125,
+          "width": 40,
+          "height": 44
+        }
+      }
+    ],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Admin endpoint answers without login",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-findings-1-populated-390-dark.png",
+    "stitchedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-findings-1-populated-390-dark-stitched.png",
+    "segments": 3,
+    "annotatedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-findings-1-populated-390-dark-annotated.png"
+  },
+  {
+    "id": "app-design-system-populated-390-light",
+    "route": "/app/design-system",
+    "state": "populated",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "overflow": true,
+    "scrollWidth": 460,
+    "outside": [
+      {
+        "tag": "DIV",
+        "cls": "bg-card text-card-foreground flex flex-col gap-6 rounded-xl border py-6 shadow-sm",
+        "text": "Read-only codeUI fixture · fictional stateevidence.tsline 18",
+        "box": {
+          "x": 32,
+          "y": 8386.171875,
+          "width": 428,
+          "height": 224.375
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "@container/card-header grid auto-rows-min grid-rows-[auto_auto] items-start gap-2 px-6 has-data-[slot=card-action]:grid-cols-[1fr_auto] [.border-b]:pb-6",
+        "text": "Read-only codeUI fixture · fictional state",
+        "box": {
+          "x": 33,
+          "y": 8387.171875,
+          "width": 426,
+          "height": 52.1875
+        }
+      },
+      {
+        "tag": "SPAN",
+        "cls": "styleguide-fixture",
+        "text": "UI fixture · fictional state",
+        "box": {
+          "x": 285,
+          "y": 8403.171875,
+          "width": 158,
+          "height": 19.1875
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "px-6",
+        "text": "evidence.tsline 184184 const key = \"sk_l…9fQa\";185 fetch(\"/a",
+        "box": {
+          "x": 33,
+          "y": 8439.359375,
+          "width": 426,
+          "height": 170.1875
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "styleguide-code-block",
+        "text": "evidence.tsline 184184 const key = \"sk_l…9fQa\";185 fetch(\"/a",
+        "box": {
+          "x": 49,
+          "y": 8455.359375,
+          "width": 394,
+          "height": 105.390625
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "styleguide-code-head",
+        "text": "evidence.tsline 184",
+        "box": {
+          "x": 50,
+          "y": 8456.359375,
+          "width": 392,
+          "height": 37.796875
+        }
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "text": "line 184",
+        "box": {
+          "x": 366,
+          "y": 8464.359375,
+          "width": 64,
+          "height": 20.796875
+        }
+      },
+      {
+        "tag": "P",
+        "cls": "styleguide-code-note",
+        "text": "Secret evidence is redacted to first and last four character",
+        "box": {
+          "x": 49,
+          "y": 8572.75,
+          "width": 394,
+          "height": 20.796875
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "bg-card text-card-foreground flex flex-col gap-6 rounded-xl border py-6 shadow-sm",
+        "text": "Request logUI fixture · fictional stateGET/assets/app.js200H",
+        "box": {
+          "x": 32,
+          "y": 8630.546875,
+          "width": 428,
+          "height": 224.375
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "@container/card-header grid auto-rows-min grid-rows-[auto_auto] items-start gap-2 px-6 has-data-[slot=card-action]:grid-cols-[1fr_auto] [.border-b]:pb-6",
+        "text": "Request logUI fixture · fictional state",
+        "box": {
+          "x": 33,
+          "y": 8631.546875,
+          "width": 426,
+          "height": 52.1875
+        }
+      },
+      {
+        "tag": "SPAN",
+        "cls": "styleguide-fixture",
+        "text": "UI fixture · fictional state",
+        "box": {
+          "x": 285,
+          "y": 8647.546875,
+          "width": 158,
+          "height": 19.1875
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "px-6",
+        "text": "GET/assets/app.js200HEAD/.well-known/kote-verify.txt200GET/a",
+        "box": {
+          "x": 33,
+          "y": 8683.734375,
+          "width": 426,
+          "height": 170.1875
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "styleguide-request-log",
+        "text": "GET/assets/app.js200HEAD/.well-known/kote-verify.txt200GET/a",
+        "box": {
+          "x": 49,
+          "y": 8699.734375,
+          "width": 394,
+          "height": 105.390625
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "",
+        "text": "GET/assets/app.js200",
+        "box": {
+          "x": 49,
+          "y": 8699.734375,
+          "width": 394,
+          "height": 29.796875
+        }
+      },
+      {
+        "tag": "CODE",
+        "cls": "",
+        "text": "/assets/app.js",
+        "box": {
+          "x": 97,
+          "y": 8699.734375,
+          "width": 306,
+          "height": 20.796875
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "",
+        "text": "HEAD/.well-known/kote-verify.txt200",
+        "box": {
+          "x": 49,
+          "y": 8737.53125,
+          "width": 394,
+          "height": 29.796875
+        }
+      },
+      {
+        "tag": "CODE",
+        "cls": "",
+        "text": "/.well-known/kote-verify.txt",
+        "box": {
+          "x": 97,
+          "y": 8737.53125,
+          "width": 306,
+          "height": 20.796875
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "",
+        "text": "GET/api/orders403",
+        "box": {
+          "x": 49,
+          "y": 8775.328125,
+          "width": 394,
+          "height": 29.796875
+        }
+      },
+      {
+        "tag": "CODE",
+        "cls": "",
+        "text": "/api/orders",
+        "box": {
+          "x": 97,
+          "y": 8775.328125,
+          "width": 306,
+          "height": 20.796875
+        }
+      },
+      {
+        "tag": "P",
+        "cls": "styleguide-row-note",
+        "text": "Fixture requests use safe read-only methods.",
+        "box": {
+          "x": 49,
+          "y": 8817.125,
+          "width": 394,
+          "height": 20.796875
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "bg-card text-card-foreground flex flex-col gap-6 rounded-xl border py-6 shadow-sm",
+        "text": "Consent checklistUI fixture · fictional stateOptional checks",
+        "box": {
+          "x": 32,
+          "y": 8874.921875,
+          "width": 428,
+          "height": 278.171875
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "@container/card-header grid auto-rows-min grid-rows-[auto_auto] items-start gap-2 px-6 has-data-[slot=card-action]:grid-cols-[1fr_auto] [.border-b]:pb-6",
+        "text": "Consent checklistUI fixture · fictional state",
+        "box": {
+          "x": 33,
+          "y": 8875.921875,
+          "width": 426,
+          "height": 52.1875
+        }
+      },
+      {
+        "tag": "SPAN",
+        "cls": "styleguide-fixture",
+        "text": "UI fixture · fictional state",
+        "box": {
+          "x": 285,
+          "y": 8891.921875,
+          "width": 158,
+          "height": 19.1875
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "px-6",
+        "text": "Optional checks need explicit consentSupabase policy checkRe",
+        "box": {
+          "x": 33,
+          "y": 8928.109375,
+          "width": 426,
+          "height": 223.984375
+        }
+      },
+      {
+        "tag": "FIELDSET",
+        "cls": "styleguide-consent",
+        "text": "Optional checks need explicit consentSupabase policy checkRe",
+        "box": {
+          "x": 49,
+          "y": 8944.109375,
+          "width": 394,
+          "height": 191.984375
+        }
+      },
+      {
+        "tag": "LABEL",
+        "cls": "",
+        "text": "Supabase policy checkRead counts and policy text only.",
+        "box": {
+          "x": 49,
+          "y": 8968.90625,
+          "width": 394,
+          "height": 45.59375
+        }
+      },
+      {
+        "tag": "LABEL",
+        "cls": "",
+        "text": "Two-account checkUse only owner-supplied test accounts.",
+        "box": {
+          "x": 49,
+          "y": 9026.5,
+          "width": 394,
+          "height": 45.59375
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "kote-ui-button kote-ui-button--default kote-ui-button--md",
+        "text": "Select both to continue",
+        "box": {
+          "x": 49,
+          "y": 9088.09375,
+          "width": 394,
+          "height": 48
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "bg-card text-card-foreground flex flex-col gap-6 rounded-xl border py-6 shadow-sm",
+        "text": "Badge and share cardUI fixture · fictional stateChecked · is",
+        "box": {
+          "x": 32,
+          "y": 9173.09375,
+          "width": 428,
+          "height": 274.78125
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "@container/card-header grid auto-rows-min grid-rows-[auto_auto] items-start gap-2 px-6 has-data-[slot=card-action]:grid-cols-[1fr_auto] [.border-b]:pb-6",
+        "text": "Badge and share cardUI fixture · fictional state",
+        "box": {
+          "x": 33,
+          "y": 9174.09375,
+          "width": 426,
+          "height": 52.1875
+        }
+      }
+    ],
+    "touch": [
+      {
+        "tag": "BUTTON",
+        "label": "Keyboard focus demo ",
+        "box": {
+          "x": 53,
+          "y": 4262.53125,
+          "width": 205,
+          "height": 42
+        }
+      }
+    ],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Limestone fort, made inspectable.",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".relative"
+            ],
+            "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-design-system-populated-390-light.png",
+    "stitchedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-design-system-populated-390-light-stitched.png",
+    "segments": 15,
+    "annotatedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-design-system-populated-390-light-annotated.png"
+  },
+  {
+    "id": "app-design-system-populated-390-dark",
+    "route": "/app/design-system",
+    "state": "populated",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "overflow": true,
+    "scrollWidth": 460,
+    "outside": [
+      {
+        "tag": "DIV",
+        "cls": "bg-card text-card-foreground flex flex-col gap-6 rounded-xl border py-6 shadow-sm",
+        "text": "Read-only codeUI fixture · fictional stateevidence.tsline 18",
+        "box": {
+          "x": 32,
+          "y": 8386.171875,
+          "width": 428,
+          "height": 224.375
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "@container/card-header grid auto-rows-min grid-rows-[auto_auto] items-start gap-2 px-6 has-data-[slot=card-action]:grid-cols-[1fr_auto] [.border-b]:pb-6",
+        "text": "Read-only codeUI fixture · fictional state",
+        "box": {
+          "x": 33,
+          "y": 8387.171875,
+          "width": 426,
+          "height": 52.1875
+        }
+      },
+      {
+        "tag": "SPAN",
+        "cls": "styleguide-fixture",
+        "text": "UI fixture · fictional state",
+        "box": {
+          "x": 285,
+          "y": 8403.171875,
+          "width": 158,
+          "height": 19.1875
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "px-6",
+        "text": "evidence.tsline 184184 const key = \"sk_l…9fQa\";185 fetch(\"/a",
+        "box": {
+          "x": 33,
+          "y": 8439.359375,
+          "width": 426,
+          "height": 170.1875
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "styleguide-code-block",
+        "text": "evidence.tsline 184184 const key = \"sk_l…9fQa\";185 fetch(\"/a",
+        "box": {
+          "x": 49,
+          "y": 8455.359375,
+          "width": 394,
+          "height": 105.390625
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "styleguide-code-head",
+        "text": "evidence.tsline 184",
+        "box": {
+          "x": 50,
+          "y": 8456.359375,
+          "width": 392,
+          "height": 37.796875
+        }
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "text": "line 184",
+        "box": {
+          "x": 366,
+          "y": 8464.359375,
+          "width": 64,
+          "height": 20.796875
+        }
+      },
+      {
+        "tag": "P",
+        "cls": "styleguide-code-note",
+        "text": "Secret evidence is redacted to first and last four character",
+        "box": {
+          "x": 49,
+          "y": 8572.75,
+          "width": 394,
+          "height": 20.796875
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "bg-card text-card-foreground flex flex-col gap-6 rounded-xl border py-6 shadow-sm",
+        "text": "Request logUI fixture · fictional stateGET/assets/app.js200H",
+        "box": {
+          "x": 32,
+          "y": 8630.546875,
+          "width": 428,
+          "height": 224.375
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "@container/card-header grid auto-rows-min grid-rows-[auto_auto] items-start gap-2 px-6 has-data-[slot=card-action]:grid-cols-[1fr_auto] [.border-b]:pb-6",
+        "text": "Request logUI fixture · fictional state",
+        "box": {
+          "x": 33,
+          "y": 8631.546875,
+          "width": 426,
+          "height": 52.1875
+        }
+      },
+      {
+        "tag": "SPAN",
+        "cls": "styleguide-fixture",
+        "text": "UI fixture · fictional state",
+        "box": {
+          "x": 285,
+          "y": 8647.546875,
+          "width": 158,
+          "height": 19.1875
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "px-6",
+        "text": "GET/assets/app.js200HEAD/.well-known/kote-verify.txt200GET/a",
+        "box": {
+          "x": 33,
+          "y": 8683.734375,
+          "width": 426,
+          "height": 170.1875
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "styleguide-request-log",
+        "text": "GET/assets/app.js200HEAD/.well-known/kote-verify.txt200GET/a",
+        "box": {
+          "x": 49,
+          "y": 8699.734375,
+          "width": 394,
+          "height": 105.390625
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "",
+        "text": "GET/assets/app.js200",
+        "box": {
+          "x": 49,
+          "y": 8699.734375,
+          "width": 394,
+          "height": 29.796875
+        }
+      },
+      {
+        "tag": "CODE",
+        "cls": "",
+        "text": "/assets/app.js",
+        "box": {
+          "x": 97,
+          "y": 8699.734375,
+          "width": 306,
+          "height": 20.796875
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "",
+        "text": "HEAD/.well-known/kote-verify.txt200",
+        "box": {
+          "x": 49,
+          "y": 8737.53125,
+          "width": 394,
+          "height": 29.796875
+        }
+      },
+      {
+        "tag": "CODE",
+        "cls": "",
+        "text": "/.well-known/kote-verify.txt",
+        "box": {
+          "x": 97,
+          "y": 8737.53125,
+          "width": 306,
+          "height": 20.796875
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "",
+        "text": "GET/api/orders403",
+        "box": {
+          "x": 49,
+          "y": 8775.328125,
+          "width": 394,
+          "height": 29.796875
+        }
+      },
+      {
+        "tag": "CODE",
+        "cls": "",
+        "text": "/api/orders",
+        "box": {
+          "x": 97,
+          "y": 8775.328125,
+          "width": 306,
+          "height": 20.796875
+        }
+      },
+      {
+        "tag": "P",
+        "cls": "styleguide-row-note",
+        "text": "Fixture requests use safe read-only methods.",
+        "box": {
+          "x": 49,
+          "y": 8817.125,
+          "width": 394,
+          "height": 20.796875
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "bg-card text-card-foreground flex flex-col gap-6 rounded-xl border py-6 shadow-sm",
+        "text": "Consent checklistUI fixture · fictional stateOptional checks",
+        "box": {
+          "x": 32,
+          "y": 8874.921875,
+          "width": 428,
+          "height": 278.171875
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "@container/card-header grid auto-rows-min grid-rows-[auto_auto] items-start gap-2 px-6 has-data-[slot=card-action]:grid-cols-[1fr_auto] [.border-b]:pb-6",
+        "text": "Consent checklistUI fixture · fictional state",
+        "box": {
+          "x": 33,
+          "y": 8875.921875,
+          "width": 426,
+          "height": 52.1875
+        }
+      },
+      {
+        "tag": "SPAN",
+        "cls": "styleguide-fixture",
+        "text": "UI fixture · fictional state",
+        "box": {
+          "x": 285,
+          "y": 8891.921875,
+          "width": 158,
+          "height": 19.1875
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "px-6",
+        "text": "Optional checks need explicit consentSupabase policy checkRe",
+        "box": {
+          "x": 33,
+          "y": 8928.109375,
+          "width": 426,
+          "height": 223.984375
+        }
+      },
+      {
+        "tag": "FIELDSET",
+        "cls": "styleguide-consent",
+        "text": "Optional checks need explicit consentSupabase policy checkRe",
+        "box": {
+          "x": 49,
+          "y": 8944.109375,
+          "width": 394,
+          "height": 191.984375
+        }
+      },
+      {
+        "tag": "LABEL",
+        "cls": "",
+        "text": "Supabase policy checkRead counts and policy text only.",
+        "box": {
+          "x": 49,
+          "y": 8968.90625,
+          "width": 394,
+          "height": 45.59375
+        }
+      },
+      {
+        "tag": "LABEL",
+        "cls": "",
+        "text": "Two-account checkUse only owner-supplied test accounts.",
+        "box": {
+          "x": 49,
+          "y": 9026.5,
+          "width": 394,
+          "height": 45.59375
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "kote-ui-button kote-ui-button--default kote-ui-button--md",
+        "text": "Select both to continue",
+        "box": {
+          "x": 49,
+          "y": 9088.09375,
+          "width": 394,
+          "height": 48
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "bg-card text-card-foreground flex flex-col gap-6 rounded-xl border py-6 shadow-sm",
+        "text": "Badge and share cardUI fixture · fictional stateChecked · is",
+        "box": {
+          "x": 32,
+          "y": 9173.09375,
+          "width": 428,
+          "height": 274.78125
+        }
+      },
+      {
+        "tag": "DIV",
+        "cls": "@container/card-header grid auto-rows-min grid-rows-[auto_auto] items-start gap-2 px-6 has-data-[slot=card-action]:grid-cols-[1fr_auto] [.border-b]:pb-6",
+        "text": "Badge and share cardUI fixture · fictional state",
+        "box": {
+          "x": 33,
+          "y": 9174.09375,
+          "width": 426,
+          "height": 52.1875
+        }
+      }
+    ],
+    "touch": [
+      {
+        "tag": "BUTTON",
+        "label": "Keyboard focus demo ",
+        "box": {
+          "x": 53,
+          "y": 4262.53125,
+          "width": 205,
+          "height": 42
+        }
+      }
+    ],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Limestone fort, made inspectable.",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".relative"
+            ],
+            "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-design-system-populated-390-dark.png",
+    "stitchedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-design-system-populated-390-dark-stitched.png",
+    "segments": 15,
+    "annotatedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-design-system-populated-390-dark-annotated.png"
+  },
+  {
+    "id": "app-settings-team-populated-390-light",
+    "route": "/app/settings/team",
+    "state": "populated",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Team access",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-settings-team-populated-390-light.png",
+    "stitchedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-settings-team-populated-390-light-stitched.png",
+    "segments": 2
+  },
+  {
+    "id": "app-settings-team-populated-390-dark",
+    "route": "/app/settings/team",
+    "state": "populated",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Team access",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-settings-team-populated-390-dark.png",
+    "stitchedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-settings-team-populated-390-dark-stitched.png",
+    "segments": 2
+  },
+  {
+    "id": "app-settings-integrations-populated-390-dark",
+    "route": "/app/settings/integrations",
+    "state": "populated",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Integrations",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-settings-integrations-populated-390-dark.png",
+    "stitchedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-settings-integrations-populated-390-dark-stitched.png",
+    "segments": 2
+  },
+  {
+    "id": "app-settings-integrations-populated-390-light",
+    "route": "/app/settings/integrations",
+    "state": "populated",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Integrations",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-settings-integrations-populated-390-light.png",
+    "stitchedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-settings-integrations-populated-390-light-stitched.png",
+    "segments": 2
+  },
+  {
+    "id": "app-settings-account-populated-390-dark",
+    "route": "/app/settings/account",
+    "state": "populated",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Account security",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-settings-account-populated-390-dark.png",
+    "stitchedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-settings-account-populated-390-dark-stitched.png",
+    "segments": 2
+  },
+  {
+    "id": "app-settings-account-populated-390-light",
+    "route": "/app/settings/account",
+    "state": "populated",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Account security",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-settings-account-populated-390-light.png",
+    "stitchedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-settings-account-populated-390-light-stitched.png",
+    "segments": 2
+  },
+  {
+    "id": "admin-system-populated-390-dark",
+    "route": "/admin/system",
+    "state": "populated",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "System",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/admin-system-populated-390-dark.png",
+    "stitchedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/admin-system-populated-390-dark-stitched.png",
+    "segments": 3
+  },
+  {
+    "id": "admin-system-populated-390-light",
+    "route": "/admin/system",
+    "state": "populated",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "System",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/admin-system-populated-390-light.png",
+    "stitchedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/admin-system-populated-390-light-stitched.png",
+    "segments": 3
+  },
+  {
+    "id": "app-loading-390-dark",
+    "route": "/app",
+    "state": "loading",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Loading your workspace",
+    "loading": true,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-loading-390-dark.png"
+  },
+  {
+    "id": "app-loading-390-light",
+    "route": "/app",
+    "state": "loading",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Loading your workspace",
+    "loading": true,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-loading-390-light.png"
+  },
+  {
+    "id": "app-error-390-dark",
+    "route": "/app",
+    "state": "error",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-error-390-dark.png"
+  },
+  {
+    "id": "app-error-390-light",
+    "route": "/app",
+    "state": "error",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-error-390-light.png"
+  },
+  {
+    "id": "app-empty-390-dark",
+    "route": "/app",
+    "state": "empty",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Know what needs attention",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-empty-390-dark.png"
+  },
+  {
+    "id": "app-empty-390-light",
+    "route": "/app",
+    "state": "empty",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Know what needs attention",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-empty-390-light.png"
+  },
+  {
+    "id": "app-findings-1-worst-case-390-dark",
+    "route": "/app/findings/1",
+    "state": "worst-case",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "touch": [
+      {
+        "tag": "BUTTON",
+        "label": "Back to report",
+        "box": {
+          "x": 16,
+          "y": 163.5,
+          "width": 103,
+          "height": 16
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "label": "SQL",
+        "box": {
+          "x": 135,
+          "y": 3892.5625,
+          "width": 40,
+          "height": 44
+        }
+      }
+    ],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Admin endpoint answers without login",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-findings-1-worst-case-390-dark.png",
+    "annotatedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-findings-1-worst-case-390-dark-annotated.png"
+  },
+  {
+    "id": "app-findings-1-worst-case-390-light",
+    "route": "/app/findings/1",
+    "state": "worst-case",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "touch": [
+      {
+        "tag": "BUTTON",
+        "label": "Back to report",
+        "box": {
+          "x": 16,
+          "y": 163.5,
+          "width": 103,
+          "height": 16
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "label": "SQL",
+        "box": {
+          "x": 135,
+          "y": 3892.5625,
+          "width": 40,
+          "height": 44
+        }
+      }
+    ],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Admin endpoint answers without login",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-findings-1-worst-case-390-light.png",
+    "annotatedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-findings-1-worst-case-390-light-annotated.png"
+  },
+  {
+    "id": "r-expired-fixture-populated-1440-light",
+    "route": "/r/expired-fixture",
+    "state": "populated",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "This report isn’t available.",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/r-expired-fixture-populated-1440-light.png",
+    "stitchedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/r-expired-fixture-populated-1440-light-stitched.png",
+    "segments": 1
+  },
+  {
+    "id": "r-expired-fixture-populated-1440-dark",
+    "route": "/r/expired-fixture",
+    "state": "populated",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "This report isn’t available.",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/r-expired-fixture-populated-1440-dark.png",
+    "stitchedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/r-expired-fixture-populated-1440-dark-stitched.png",
+    "segments": 1
+  },
+  {
+    "id": "app-populated-1440-light",
+    "route": "/app",
+    "state": "populated",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Know what needs attention",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-populated-1440-light.png",
+    "stitchedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-populated-1440-light-stitched.png",
+    "segments": 2
+  },
+  {
+    "id": "app-populated-1440-dark",
+    "route": "/app",
+    "state": "populated",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Know what needs attention",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-populated-1440-dark.png",
+    "stitchedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-populated-1440-dark-stitched.png",
+    "segments": 2
+  },
+  {
+    "id": "app-command-dialog-1440-light",
+    "route": "/app",
+    "state": "command-dialog",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Know what needs attention",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-command-dialog-1440-light.png"
+  },
+  {
+    "id": "app-command-dialog-1440-dark",
+    "route": "/app",
+    "state": "command-dialog",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Know what needs attention",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-command-dialog-1440-dark.png"
+  },
+  {
+    "id": "app-account-menu-1440-light",
+    "route": "/app",
+    "state": "account-menu",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Know what needs attention",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-account-menu-1440-light.png"
+  },
+  {
+    "id": "app-account-menu-1440-dark",
+    "route": "/app",
+    "state": "account-menu",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Know what needs attention",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-account-menu-1440-dark.png"
+  },
+  {
+    "id": "app-apps-1-populated-1440-light",
+    "route": "/app/apps/1",
+    "state": "populated",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Chai Corner Orders",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [
+      {
+        "path": "/api/v1/badges/app-1",
+        "status": 404
+      }
+    ],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-apps-1-populated-1440-light.png",
+    "stitchedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-apps-1-populated-1440-light-stitched.png",
+    "segments": 2
+  },
+  {
+    "id": "app-apps-1-populated-1440-dark",
+    "route": "/app/apps/1",
+    "state": "populated",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Chai Corner Orders",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [
+      {
+        "path": "/api/v1/badges/app-1",
+        "status": 404
+      }
+    ],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-apps-1-populated-1440-dark.png",
+    "stitchedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-apps-1-populated-1440-dark-stitched.png",
+    "segments": 2
+  },
+  {
+    "id": "app-findings-1-populated-1440-light",
+    "route": "/app/findings/1",
+    "state": "populated",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Admin endpoint answers without login",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-findings-1-populated-1440-light.png",
+    "stitchedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-findings-1-populated-1440-light-stitched.png",
+    "segments": 2
+  },
+  {
+    "id": "app-findings-1-populated-1440-dark",
+    "route": "/app/findings/1",
+    "state": "populated",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Admin endpoint answers without login",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-findings-1-populated-1440-dark.png",
+    "stitchedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-findings-1-populated-1440-dark-stitched.png",
+    "segments": 2
+  },
+  {
+    "id": "app-design-system-populated-1440-dark",
+    "route": "/app/design-system",
+    "state": "populated",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Limestone fort, made inspectable.",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-design-system-populated-1440-dark.png",
+    "stitchedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-design-system-populated-1440-dark-stitched.png",
+    "segments": 8
+  },
+  {
+    "id": "app-design-system-populated-1440-light",
+    "route": "/app/design-system",
+    "state": "populated",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Limestone fort, made inspectable.",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-design-system-populated-1440-light.png",
+    "stitchedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-design-system-populated-1440-light-stitched.png",
+    "segments": 8
+  },
+  {
+    "id": "app-settings-team-populated-1440-dark",
+    "route": "/app/settings/team",
+    "state": "populated",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Team access",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-settings-team-populated-1440-dark.png",
+    "stitchedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-settings-team-populated-1440-dark-stitched.png",
+    "segments": 2
+  },
+  {
+    "id": "app-settings-team-populated-1440-light",
+    "route": "/app/settings/team",
+    "state": "populated",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Team access",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-settings-team-populated-1440-light.png",
+    "stitchedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-settings-team-populated-1440-light-stitched.png",
+    "segments": 2
+  },
+  {
+    "id": "app-settings-integrations-populated-1440-dark",
+    "route": "/app/settings/integrations",
+    "state": "populated",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Integrations",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-settings-integrations-populated-1440-dark.png",
+    "stitchedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-settings-integrations-populated-1440-dark-stitched.png",
+    "segments": 1
+  },
+  {
+    "id": "app-settings-integrations-populated-1440-light",
+    "route": "/app/settings/integrations",
+    "state": "populated",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Integrations",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-settings-integrations-populated-1440-light.png",
+    "stitchedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-settings-integrations-populated-1440-light-stitched.png",
+    "segments": 1
+  },
+  {
+    "id": "app-settings-account-populated-1440-light",
+    "route": "/app/settings/account",
+    "state": "populated",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Account security",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-settings-account-populated-1440-light.png",
+    "stitchedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-settings-account-populated-1440-light-stitched.png",
+    "segments": 2
+  },
+  {
+    "id": "app-settings-account-populated-1440-dark",
+    "route": "/app/settings/account",
+    "state": "populated",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Account security",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-settings-account-populated-1440-dark.png",
+    "stitchedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-settings-account-populated-1440-dark-stitched.png",
+    "segments": 2
+  },
+  {
+    "id": "admin-system-populated-1440-light",
+    "route": "/admin/system",
+    "state": "populated",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "System",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/admin-system-populated-1440-light.png",
+    "stitchedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/admin-system-populated-1440-light-stitched.png",
+    "segments": 2
+  },
+  {
+    "id": "admin-system-populated-1440-dark",
+    "route": "/admin/system",
+    "state": "populated",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "System",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/admin-system-populated-1440-dark.png",
+    "stitchedOutput": "/home/ubuntu/koteapp/audit/settled-focused-v3/admin-system-populated-1440-dark-stitched.png",
+    "segments": 2
+  },
+  {
+    "id": "app-loading-1440-light",
+    "route": "/app",
+    "state": "loading",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Loading your workspace",
+    "loading": true,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-loading-1440-light.png"
+  },
+  {
+    "id": "app-loading-1440-dark",
+    "route": "/app",
+    "state": "loading",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Loading your workspace",
+    "loading": true,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-loading-1440-dark.png"
+  },
+  {
+    "id": "app-error-1440-light",
+    "route": "/app",
+    "state": "error",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-error-1440-light.png"
+  },
+  {
+    "id": "app-error-1440-dark",
+    "route": "/app",
+    "state": "error",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-error-1440-dark.png"
+  },
+  {
+    "id": "app-empty-1440-light",
+    "route": "/app",
+    "state": "empty",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Know what needs attention",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-empty-1440-light.png"
+  },
+  {
+    "id": "app-empty-1440-dark",
+    "route": "/app",
+    "state": "empty",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Know what needs attention",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-empty-1440-dark.png"
+  },
+  {
+    "id": "app-findings-1-worst-case-1440-light",
+    "route": "/app/findings/1",
+    "state": "worst-case",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Admin endpoint answers without login",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-findings-1-worst-case-1440-light.png"
+  },
+  {
+    "id": "app-findings-1-worst-case-1440-dark",
+    "route": "/app/findings/1",
+    "state": "worst-case",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "touch": [],
+    "credit": true,
+    "fullCredit": true,
+    "contact": true,
+    "heading": "Admin endpoint answers without login",
+    "loading": false,
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "apiErrors": [],
+    "output": "/home/ubuntu/koteapp/audit/settled-focused-v3/app-findings-1-worst-case-1440-dark.png"
+  }
+]

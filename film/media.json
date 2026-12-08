@@ -1,0 +1,85 @@
+{
+  "status": "PREPARED_NOT_RENDERED",
+  "videos": [
+    {
+      "kind": "product",
+      "mp4": null,
+      "mp4720": null,
+      "webm": null,
+      "poster": null,
+      "captions": "captions.en.vtt",
+      "chapterTrack": "chapters.vtt",
+      "duration": 128.9395,
+      "chapters": [
+        {
+          "title": "Introduction",
+          "start": 0
+        },
+        {
+          "title": "02 / 08 · Verify ownership in a minute",
+          "start": 13.443708
+        },
+        {
+          "title": "03 / 08 · See your app the way visitors can",
+          "start": 27.174375
+        },
+        {
+          "title": "04 / 08 · Find secrets in your JavaScript",
+          "start": 40.111833000000004
+        },
+        {
+          "title": "05 / 08 · Check your Supabase access rules",
+          "start": 55.407500000000006
+        },
+        {
+          "title": "06 / 08 · Catch pages that only hide a button",
+          "start": 71.061042
+        },
+        {
+          "title": "07 / 08 · A fix prompt for your builder",
+          "start": 86.156709
+        },
+        {
+          "title": "08 / 08 · Monitors, alerts and an honest badge",
+          "start": 101.526167
+        },
+        {
+          "title": "Contact outro",
+          "start": 117.022792
+        }
+      ],
+      "transcript": "transcript.md",
+      "clips": [
+        {
+          "title": "02 / 08 · Verify ownership in a minute",
+          "mp4": null
+        },
+        {
+          "title": "03 / 08 · See your app the way visitors can",
+          "mp4": null
+        },
+        {
+          "title": "04 / 08 · Find secrets in your JavaScript",
+          "mp4": null
+        },
+        {
+          "title": "05 / 08 · Check your Supabase access rules",
+          "mp4": null
+        },
+        {
+          "title": "06 / 08 · Catch pages that only hide a button",
+          "mp4": null
+        },
+        {
+          "title": "07 / 08 · A fix prompt for your builder",
+          "mp4": null
+        },
+        {
+          "title": "08 / 08 · Monitors, alerts and an honest badge",
+          "mp4": null
+        }
+      ]
+    }
+  ],
+  "note": "Fill stable uploaded paths only after the audit-gated full render passes QA."
+}

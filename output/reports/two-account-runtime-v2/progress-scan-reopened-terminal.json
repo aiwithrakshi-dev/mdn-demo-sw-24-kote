@@ -1,0 +1,14 @@
+{
+  "phase": "scan-reopened-terminal",
+  "status": "observed",
+  "at": "2026-12-04T10:49:11.422Z",
+  "details": {
+    "scanId": 60085,
+    "status": "completed",
+    "persistedRequests": 13,
+    "persistedBytes": 4129,
+    "loggedRequests": 13,
+    "loggedBytes": 4129,
+    "executed": true
+  }
+}

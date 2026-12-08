@@ -1,0 +1,49 @@
+{
+  "source": "audio/voice_transcription_20261204_081424.json",
+  "duration": 128.9395,
+  "language": "eng",
+  "rules": {
+    "brand": {
+      "canonical": "Ko-tay",
+      "aliases": [
+        "kote",
+        "kotei",
+        "kotay",
+        "codet"
+      ]
+    },
+    "properNames": {
+      "canonical": [
+        "Ko-tay",
+        "Supabase",
+        "MyDesignNexus"
+      ],
+      "sourcePreserved": true
+    },
+    "spelling": {
+      "equivalent": [
+        [
+          "labelled",
+          "labeled"
+        ]
+      ]
+    },
+    "phoneNumbers": {
+      "canonicalForm": "digits-only comparison; retain each measured ASR group timestamp",
+      "sourcePreserved": true
+    }
+  },
+  "chapters": [
+    {
+      "chapter": "03",
+      "wer": 0.038461538461538464,
+      "findings": [
+        {
+          "kind": "substitute",
+          "expected": "forms",
+          "actual": "form"
+        }
+      ]
+    }
+  ]
+}

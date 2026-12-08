@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "source": "Kote · Design & developed by mydesignnexus — https://www.mydesignnexus.in/",
+  "generatedAt": "2026-12-04T11:08:08.336Z",
+  "runStatus": "failed",
+  "baseUrl": "http://127.0.0.1:3000",
+  "checks": [
+    {
+      "name": "owner-auth-me-initial-workspace-and-role",
+      "status": "pass",
+      "durationMs": 734,
+      "details": {}
+    },
+    {
+      "name": "owner-switches-to-second-fixture-workspace-and-role",
+      "status": "fail",
+      "durationMs": 1114,
+      "details": {}
+    }
+  ],
+  "cleanup": {
+    "attempted": true,
+    "completed": true,
+    "fixtureRowsAbsent": true,
+    "errors": []
+  },
+  "metadataSnapshot": {
+    "captured": true,
+    "restored": false,
+    "tables": [
+      "users",
+      "workspaces",
+      "memberships",
+      "sessions",
+      "clients",
+      "apps",
+      "scans",
+      "findings",
+      "monitors",
+      "testAccounts",
+      "auditLog",
+      "jobs",
+      "jobRuns"
+    ],
+    "fieldsOnly": true,
+    "secretValuesExcluded": true
+  },
+  "limitations": [
+    "This is a bounded live-contract check, not an all-feature audit.",
+    "Synthetic fixture scans and findings remain executed:false and are never started or used as live evidence.",
+    "Monitor evidence covers creation timing only; no native cadence, due-run, worker, or maintenance proof was attempted.",
+    "No response bodies, raw database rows, cookies, passwords, ciphertext, or secret fields are retained in artifacts."
+  ],
+  "error": "ASSERTION_FAILED:owner-switches-to-second-fixture-workspace-and-role"
+}

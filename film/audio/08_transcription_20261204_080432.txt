@@ -1,0 +1,3 @@
+[00:00.4 - 00:03.5] Review monitors, alerts, and scan history.
+[00:03.5 - 00:09.6] Keep a dated status instead of a promise of safety, and share read-only reports with clients.
+[00:09.6 - 00:14.6] Automated checks describe what was checked, not everything that could go wrong

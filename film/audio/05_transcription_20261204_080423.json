@@ -1,0 +1,27 @@
+{
+  "duration": 15.16,
+  "language": "eng",
+  "segments": [
+    {
+      "start": 0.44,
+      "end": 3.42,
+      "text": "Database findings show what a public read can reveal."
+    },
+    {
+      "start": 3.42,
+      "end": 7.6,
+      "text": "Inspect counts and column names, not customer values."
+    },
+    {
+      "start": 7.6,
+      "end": 11.14,
+      "text": "Review the suggested database changes with your team."
+    },
+    {
+      "start": 11.14,
+      "end": 14.86,
+      "text": "Quota never executes SQL in your database"
+    }
+  ],
+  "full_text": "Database findings show what a public read can reveal. Inspect counts and column names, not customer values. Review the suggested database changes with your team. Quota never executes SQL in your database"
+}

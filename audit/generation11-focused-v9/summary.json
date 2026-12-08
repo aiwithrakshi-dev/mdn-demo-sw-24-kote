@@ -1,0 +1,97 @@
+{
+  "scope": "V9 selected routes/states at390/1440 both themes; not full Section15 acceptance",
+  "captures": 50,
+  "failedCaptures": 47,
+  "notExamined": 0,
+  "pageOverflowCaptures": 0,
+  "counts": {
+    "touch": 4,
+    "overlap": 116,
+    "floatingOverlap": 26,
+    "offscreenFixed": 2,
+    "clipping": 0,
+    "outside": 0,
+    "obscuredFocus": 0,
+    "axe": 0,
+    "apiErrors": 0
+  },
+  "flaggedCapturesByErrorCode": {
+    "INTERACTIVE_OVERLAP": 22,
+    "STICKY_OR_FLOATING_COVERAGE": 26,
+    "NON_TOKEN_COLOR": 46,
+    "LONG_TASK_OVER_50MS": 23,
+    "FIXED_STICKY_OFFSCREEN": 2,
+    "CLS_OVER_BUDGET": 14,
+    "PHONE_TARGET_LT_44": 2,
+    "NON_TOKEN_SPACING": 8
+  },
+  "targetFailures": [
+    {
+      "id": "a-07-app-scans-60077-populated-390-light",
+      "boxes": [
+        {
+          "tag": "INPUT",
+          "label": "INPUT",
+          "box": {
+            "x": 33,
+            "y": 2256.390625,
+            "left": 33,
+            "top": 2256.390625,
+            "right": 357,
+            "bottom": 2296.390625,
+            "width": 324,
+            "height": 40
+          }
+        },
+        {
+          "tag": "INPUT",
+          "label": "INPUT",
+          "box": {
+            "x": 33,
+            "y": 2361.78125,
+            "left": 33,
+            "top": 2361.78125,
+            "right": 357,
+            "bottom": 2401.78125,
+            "width": 324,
+            "height": 40
+          }
+        }
+      ]
+    },
+    {
+      "id": "a-07-app-scans-60077-populated-390-dark",
+      "boxes": [
+        {
+          "tag": "INPUT",
+          "label": "INPUT",
+          "box": {
+            "x": 33,
+            "y": 2256.390625,
+            "left": 33,
+            "top": 2256.390625,
+            "right": 357,
+            "bottom": 2296.390625,
+            "width": 324,
+            "height": 40
+          }
+        },
+        {
+          "tag": "INPUT",
+          "label": "INPUT",
+          "box": {
+            "x": 33,
+            "y": 2361.78125,
+            "left": 33,
+            "top": 2361.78125,
+            "right": 357,
+            "bottom": 2401.78125,
+            "width": 324,
+            "height": 40
+          }
+        }
+      ]
+    }
+  ],
+  "executedScannerProof": false
+}

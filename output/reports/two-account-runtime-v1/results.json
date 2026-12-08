@@ -1,0 +1,72 @@
+{
+  "finalStatus": "failed",
+  "checks": [
+    {
+      "name": "baseline.safe-metadata-fingerprint",
+      "status": "pass",
+      "durationMs": 0,
+      "details": {
+        "tables": [
+          "users",
+          "workspaces",
+          "rules",
+          "demoIssues",
+          "scans",
+          "findings",
+          "jobs",
+          "scanRequests",
+          "jobRuns"
+        ]
+      }
+    },
+    {
+      "name": "fresh-fixture-and-inputs",
+      "status": "pass",
+      "durationMs": 0,
+      "details": {
+        "workspaceCount": 2,
+        "roleCount": 6,
+        "accounts": 2,
+        "policies": 1,
+        "syntheticRows": true
+      }
+    },
+    {
+      "name": "runtime-audit-fatal",
+      "status": "fail",
+      "durationMs": 0,
+      "details": {
+        "error": "SCAN_REQUEST_SCOPE_OR_PRIVACY_FAILED:positive"
+      }
+    },
+    {
+      "name": "original-demo-idor-switch-restored",
+      "status": "pass",
+      "durationMs": 0,
+      "details": {
+        "enabled": true
+      }
+    }
+  ],
+  "fixture": {
+    "fixtureId": "20261204103811-c458ebb2b2",
+    "workspaceIds": [
+      150011,
+      150012
+    ],
+    "appId": 150009,
+    "initialScanId": null,
+    "negativeScanId": null,
+    "reopenedScanId": null,
+    "initialFindingId": null,
+    "reopenedFindingId": null,
+    "monitorId": null,
+    "monitorScanId": null
+  },
+  "fixtureCleaned": true,
+  "globalIssueRestored": true,
+  "protectedSnapshotRestored": true,
+  "cleanupErrors": [],
+  "apiCalls": 39,
+  "elapsedMs": 155366
+}

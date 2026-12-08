@@ -1,0 +1,28 @@
+Kote — complete updated main project source export
+Design & developed by mydesignnexus — https://www.mydesignnexus.in/
+
+Export date: 7 December 2026
+Latest canonical main revision: ef1b9e96d8bcee336bca69c2005f770d24953291
+Project files: 491 (every tracked file, verified byte-for-byte)
+
+Includes: complete client/server/shared/scanner/examples/film source,
+database schema and migrations, seed scripts, tests, scripts, documentation,
+source configuration and the dependency lockfile. This is the full repository
+source, not a patch or documentation-only archive.
+
+Latest fixes in this export: the landing hero illustration now resolves
+through the mounted managed-storage proxy (with a designed fallback and a
+framed dark-theme treatment), and /app content is offset by the real
+sidebar width instead of an 80px margin. See docs/HERO_SIDEBAR_REPAIR.md.
+
+Excluded: .git history, node_modules, dist/build outputs, local caches,
+.env credentials, live database data/dumps, generated raw audit captures,
+prepared narration WAVs and final/generated media.
+
+Setup: read README.md. Use Node 20+ and pnpm 10.18.0.
+Run pnpm install --frozen-lockfile, pnpm check, pnpm test and pnpm build.
+Full runtime requires the documented Manus-managed database/storage and
+server-side environment configuration; this archive is not a database backup.
+
+Status: unfinished, unpublished development implementation. See
+docs/DELIVERY_STATUS.md, docs/ACCEPTANCE.md and TODO.md for remaining work.

@@ -1,0 +1,4 @@
+"findingId","ruleId","title","severity","confidence","status","location","explanation"
+"60446","KT-EX-001","Public source map","Medium","100","open","{""path"":""/demo-apps/tutorly/app.js.map""}","A source map exposes original source paths and code to visitors."
+"60444","KT-HD-004","","Low","100","open","{""path"":""/demo-apps/tutorly""}",""
+"60445","KT-HD-005","","Low","100","open","{""path"":""/demo-apps/tutorly""}",""

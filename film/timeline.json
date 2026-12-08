@@ -1,0 +1,2341 @@
+{
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "duration": 128.9395,
+  "chapterGap": 0.5,
+  "chapters": [
+    {
+      "id": "01",
+      "eyebrow": "SECURITY CHECKS FOR AI-BUILT APPS",
+      "headline": "Built it with AI?\nCheck it before\nsomeone else does.",
+      "bullets": [
+        "Ownership first · read-only",
+        "Fix prompts for your builder",
+        "Keys · Database rules · Logins · Headers"
+      ],
+      "highlight": "A clearer picture. A practical next step.",
+      "subline": "Prove it’s yours. Find the gaps. Keep building.",
+      "route": "/app",
+      "narration": "Welcome to Ko-tay. You built your app with AI; Ko-tay checks it, safely, before someone else does. See plain-language findings, then take a practical next step with your builder.",
+      "beats": [
+        {
+          "id": "01.01",
+          "text": "Welcome to Ko-tay.",
+          "start": 0.42,
+          "end": 1.44,
+          "words": [
+            {
+              "text": "Welcome",
+              "sourceText": "Welcome",
+              "start": 0.42,
+              "end": 0.82,
+              "measured": true
+            },
+            {
+              "text": "to",
+              "sourceText": "to",
+              "start": 0.88,
+              "end": 1,
+              "measured": true
+            },
+            {
+              "text": "Ko-tay",
+              "sourceText": "Kotei.",
+              "start": 1.04,
+              "end": 1.44,
+              "measured": true
+            }
+          ]
+        },
+        {
+          "id": "01.02",
+          "text": "You built your app with AI; Ko-tay checks it, safely, before someone else does.",
+          "start": 2.24,
+          "end": 7.34,
+          "words": [
+            {
+              "text": "You",
+              "sourceText": "You",
+              "start": 2.24,
+              "end": 2.34,
+              "measured": true
+            },
+            {
+              "text": "built",
+              "sourceText": "built",
+              "start": 2.38,
+              "end": 2.56,
+              "measured": true
+            },
+            {
+              "text": "your",
+              "sourceText": "your",
+              "start": 2.6,
+              "end": 2.7,
+              "measured": true
+            },
+            {
+              "text": "app",
+              "sourceText": "app",
+              "start": 2.74,
+              "end": 2.88,
+              "measured": true
+            },
+            {
+              "text": "with",
+              "sourceText": "with",
+              "start": 2.92,
+              "end": 3.06,
+              "measured": true
+            },
+            {
+              "text": "AI,",
+              "sourceText": "AI,",
+              "start": 3.14,
+              "end": 3.44,
+              "measured": true
+            },
+            {
+              "text": "Ko-tay",
+              "sourceText": "Kotei",
+              "start": 4,
+              "end": 4.3,
+              "measured": true
+            },
+            {
+              "text": "checks",
+              "sourceText": "checks",
+              "start": 4.38,
+              "end": 4.62,
+              "measured": true
+            },
+            {
+              "text": "it",
+              "sourceText": "it",
+              "start": 4.68,
+              "end": 4.78,
+              "measured": true
+            },
+            {
+              "text": "safely",
+              "sourceText": "safely",
+              "start": 5.24,
+              "end": 5.6,
+              "measured": true
+            },
+            {
+              "text": "before",
+              "sourceText": "before",
+              "start": 5.98,
+              "end": 6.26,
+              "measured": true
+            },
+            {
+              "text": "someone",
+              "sourceText": "someone",
+              "start": 6.54,
+              "end": 6.84,
+              "measured": true
+            },
+            {
+              "text": "else",
+              "sourceText": "else",
+              "start": 6.9,
+              "end": 7.06,
+              "measured": true
+            },
+            {
+              "text": "does.",
+              "sourceText": "does.",
+              "start": 7.1,
+              "end": 7.34,
+              "measured": true
+            }
+          ]
+        },
+        {
+          "id": "01.03",
+          "text": "See plain-language findings, then take a practical next step with your builder.",
+          "start": 8.14,
+          "end": 12.64,
+          "words": [
+            {
+              "text": "See",
+              "sourceText": "See",
+              "start": 8.14,
+              "end": 8.26,
+              "measured": true
+            },
+            {
+              "text": "plain-language",
+              "sourceText": "plain-language",
+              "start": 8.42,
+              "end": 9.14,
+              "measured": true
+            },
+            {
+              "text": "findings,",
+              "sourceText": "findings,",
+              "start": 9.2,
+              "end": 9.62,
+              "measured": true
+            },
+            {
+              "text": "then",
+              "sourceText": "then",
+              "start": 10.14,
+              "end": 10.28,
+              "measured": true
+            },
+            {
+              "text": "take",
+              "sourceText": "take",
+              "start": 10.72,
+              "end": 10.86,
+              "measured": true
+            },
+            {
+              "text": "a",
+              "sourceText": "a",
+              "start": 10.9,
+              "end": 10.98,
+              "measured": true
+            },
+            {
+              "text": "practical",
+              "sourceText": "practical",
+              "start": 11.04,
+              "end": 11.5,
+              "measured": true
+            },
+            {
+              "text": "next",
+              "sourceText": "next",
+              "start": 11.56,
+              "end": 11.76,
+              "measured": true
+            },
+            {
+              "text": "step",
+              "sourceText": "step",
+              "start": 11.78,
+              "end": 12.04,
+              "measured": true
+            },
+            {
+              "text": "with",
+              "sourceText": "with",
+              "start": 12.1,
+              "end": 12.18,
+              "measured": true
+            },
+            {
+              "text": "your",
+              "sourceText": "your",
+              "start": 12.22,
+              "end": 12.3,
+              "measured": true
+            },
+            {
+              "text": "builder.",
+              "sourceText": "builder.",
+              "start": 12.34,
+              "end": 12.64,
+              "measured": true
+            }
+          ]
+        }
+      ],
+      "start": 0,
+      "end": 12.943708,
+      "sourceOffset": 0,
+      "sourceDuration": 12.943708,
+      "measuredAsr": {
+        "path": "audio/voice_transcription_20261204_081424.json",
+        "text": "Welcome to Kotei. You built your app with AI, Kotei checks it safely before someone else does. See plain-language findings, then take a practical next step with your builder.",
+        "wer": 0,
+        "findings": []
+      },
+      "screenClip": null
+    },
+    {
+      "id": "02",
+      "eyebrow": "PROVE IT’S YOURS",
+      "headline": "Verify ownership in a minute",
+      "bullets": [
+        "Choose DNS, a meta tag or a file",
+        "Copy your app’s verification token",
+        "Check ownership before work starts"
+      ],
+      "highlight": "DNS, meta tag or file",
+      "subline": "Your app. Your permission.",
+      "route": "/app/apps/1/verify",
+      "narration": "First, prove the app is yours. Choose a DNS record, a meta tag, or a verification file. Copy the instructions, publish your proof, and check ownership before the scanner starts.",
+      "beats": [
+        {
+          "id": "02.01",
+          "text": "First, prove the app is yours.",
+          "start": 0.47629199999999905,
+          "end": 2.736291999999999,
+          "words": [
+            {
+              "text": "First,",
+              "sourceText": "First,",
+              "start": 0.47629199999999905,
+              "end": 0.8362919999999985,
+              "measured": true
+            },
+            {
+              "text": "prove",
+              "sourceText": "prove",
+              "start": 1.3762919999999994,
+              "end": 1.7162919999999993,
+              "measured": true
+            },
+            {
+              "text": "the",
+              "sourceText": "the",
+              "start": 1.7762919999999998,
+              "end": 1.896291999999999,
+              "measured": true
+            },
+            {
+              "text": "app",
+              "sourceText": "app",
+              "start": 1.9962919999999986,
+              "end": 2.1562919999999988,
+              "measured": true
+            },
+            {
+              "text": "is",
+              "sourceText": "is",
+              "start": 2.2162919999999993,
+              "end": 2.3362919999999985,
+              "measured": true
+            },
+            {
+              "text": "yours.",
+              "sourceText": "yours.",
+              "start": 2.4162919999999986,
+              "end": 2.736291999999999,
+              "measured": true
+            }
+          ]
+        },
+        {
+          "id": "02.02",
+          "text": "Choose a DNS record, a meta tag, or a verification file.",
+          "start": 3.4562919999999977,
+          "end": 7.436291999999998,
+          "words": [
+            {
+              "text": "Choose",
+              "sourceText": "Choose",
+              "start": 3.4562919999999977,
+              "end": 3.676292,
+              "measured": true
+            },
+            {
+              "text": "a",
+              "sourceText": "a",
+              "start": 3.736291999999999,
+              "end": 3.776291999999998,
+              "measured": true
+            },
+            {
+              "text": "DNS",
+              "sourceText": "DNS",
+              "start": 3.8362920000000003,
+              "end": 4.196292,
+              "measured": true
+            },
+            {
+              "text": "record,",
+              "sourceText": "record,",
+              "start": 4.276291999999998,
+              "end": 4.636291999999997,
+              "measured": true
+            },
+            {
+              "text": "a",
+              "sourceText": "a",
+              "start": 5.096291999999998,
+              "end": 5.1562920000000005,
+              "measured": true
+            },
+            {
+              "text": "meta",
+              "sourceText": "meta",
+              "start": 5.236291999999999,
+              "end": 5.456291999999998,
+              "measured": true
+            },
+            {
+              "text": "tag,",
+              "sourceText": "tag,",
+              "start": 5.516292,
+              "end": 5.776291999999998,
+              "measured": true
+            },
+            {
+              "text": "or",
+              "sourceText": "or",
+              "start": 6.216291999999999,
+              "end": 6.336292,
+              "measured": true
+            },
+            {
+              "text": "a",
+              "sourceText": "a",
+              "start": 6.4162919999999986,
+              "end": 6.456291999999998,
+              "measured": true
+            },
+            {
+              "text": "verification",
+              "sourceText": "verification",
+              "start": 6.496292,
+              "end": 7.096291999999998,
+              "measured": true
+            },
+            {
+              "text": "file.",
+              "sourceText": "file.",
+              "start": 7.176292,
+              "end": 7.436291999999998,
+              "measured": true
+            }
+          ]
+        },
+        {
+          "id": "02.03",
+          "text": "Copy the instructions, publish your proof, and check ownership before the scanner starts.",
+          "start": 8.056292,
+          "end": 12.936291999999998,
+          "words": [
+            {
+              "text": "Copy",
+              "sourceText": "Copy",
+              "start": 8.056292,
+              "end": 8.276291999999998,
+              "measured": true
+            },
+            {
+              "text": "the",
+              "sourceText": "the",
+              "start": 8.316292,
+              "end": 8.376292,
+              "measured": true
+            },
+            {
+              "text": "instructions,",
+              "sourceText": "instructions,",
+              "start": 8.396291999999999,
+              "end": 8.996292,
+              "measured": true
+            },
+            {
+              "text": "publish",
+              "sourceText": "publish",
+              "start": 9.476292,
+              "end": 9.836292,
+              "measured": true
+            },
+            {
+              "text": "your",
+              "sourceText": "your",
+              "start": 9.896291999999999,
+              "end": 9.996292,
+              "measured": true
+            },
+            {
+              "text": "proof,",
+              "sourceText": "proof,",
+              "start": 10.076291999999999,
+              "end": 10.376292,
+              "measured": true
+            },
+            {
+              "text": "and",
+              "sourceText": "and",
+              "start": 10.716292,
+              "end": 10.876292,
+              "measured": true
+            },
+            {
+              "text": "check",
+              "sourceText": "check",
+              "start": 10.956291999999998,
+              "end": 11.216292,
+              "measured": true
+            },
+            {
+              "text": "ownership",
+              "sourceText": "ownership",
+              "start": 11.296291999999998,
+              "end": 11.676292,
+              "measured": true
+            },
+            {
+              "text": "before",
+              "sourceText": "before",
+              "start": 11.736291999999999,
+              "end": 12.056292,
+              "measured": true
+            },
+            {
+              "text": "the",
+              "sourceText": "the",
+              "start": 12.116291999999998,
+              "end": 12.176292,
+              "measured": true
+            },
+            {
+              "text": "scanner",
+              "sourceText": "scanner",
+              "start": 12.236291999999999,
+              "end": 12.516292,
+              "measured": true
+            },
+            {
+              "text": "starts.",
+              "sourceText": "starts.",
+              "start": 12.576291999999999,
+              "end": 12.936291999999998,
+              "measured": true
+            }
+          ]
+        }
+      ],
+      "start": 13.443708,
+      "end": 26.674375,
+      "sourceOffset": 13.443708,
+      "sourceDuration": 13.230667,
+      "measuredAsr": {
+        "path": "audio/voice_transcription_20261204_081424.json",
+        "text": "First, prove the app is yours. Choose a DNS record, a meta tag, or a verification file. Copy the instructions, publish your proof, and check ownership before the scanner starts.",
+        "wer": 0,
+        "findings": []
+      },
+      "screenClip": "clips/02.mp4"
+    },
+    {
+      "id": "03",
+      "eyebrow": "SCAN FROM OUTSIDE",
+      "headline": "See your app the way visitors can",
+      "bullets": [
+        "Follow the scan’s phases",
+        "Read the request log and purpose",
+        "Cancel whenever you need to"
+      ],
+      "highlight": "Read-only. Every request shown.",
+      "subline": "No attack payloads. No forms submitted.",
+      "route": "/app/scans/1",
+      "narration": "Watch read-only checks move through bundles, headers and access. Open the request log to see every URL and its purpose. No attack payloads, no forms submitted.",
+      "beats": [
+        {
+          "id": "03.01",
+          "text": "Watch read-only checks move through bundles, headers and access.",
+          "start": 0.3256249999999987,
+          "end": 4.545624999999998,
+          "words": [
+            {
+              "text": "Watch",
+              "sourceText": "Watch",
+              "start": 0.3256249999999987,
+              "end": 0.6856249999999982,
+              "measured": true
+            },
+            {
+              "text": "read-only",
+              "sourceText": "read-only",
+              "start": 0.7856249999999996,
+              "end": 1.3056249999999991,
+              "measured": true
+            },
+            {
+              "text": "checks",
+              "sourceText": "checks",
+              "start": 1.3656249999999979,
+              "end": 1.7456250000000004,
+              "measured": true
+            },
+            {
+              "text": "move",
+              "sourceText": "move",
+              "start": 1.8256249999999987,
+              "end": 2.025624999999998,
+              "measured": true
+            },
+            {
+              "text": "through",
+              "sourceText": "through",
+              "start": 2.065624999999997,
+              "end": 2.2456250000000004,
+              "measured": true
+            },
+            {
+              "text": "bundles,",
+              "sourceText": "bundles,",
+              "start": 2.305624999999999,
+              "end": 2.765625,
+              "measured": true
+            },
+            {
+              "text": "headers,",
+              "sourceText": "headers,",
+              "start": 3.1656249999999986,
+              "end": 3.5856250000000003,
+              "measured": true
+            },
+            {
+              "text": "and",
+              "sourceText": "and",
+              "start": 3.925625,
+              "end": 4.045624999999998,
+              "measured": true
+            },
+            {
+              "text": "access.",
+              "sourceText": "access.",
+              "start": 4.145624999999999,
+              "end": 4.545624999999998,
+              "measured": true
+            }
+          ]
+        },
+        {
+          "id": "03.02",
+          "text": "Open the request log to see every URL and its purpose.",
+          "start": 5.365624999999998,
+          "end": 8.905624999999997,
+          "words": [
+            {
+              "text": "Open",
+              "sourceText": "Open",
+              "start": 5.365624999999998,
+              "end": 5.545624999999998,
+              "measured": true
+            },
+            {
+              "text": "the",
+              "sourceText": "the",
+              "start": 5.584624999999999,
+              "end": 5.645624999999999,
+              "measured": true
+            },
+            {
+              "text": "request",
+              "sourceText": "request",
+              "start": 5.685624999999998,
+              "end": 6.065625000000001,
+              "measured": true
+            },
+            {
+              "text": "log",
+              "sourceText": "log",
+              "start": 6.145624999999999,
+              "end": 6.405624999999997,
+              "measured": true
+            },
+            {
+              "text": "to",
+              "sourceText": "to",
+              "start": 6.445624999999996,
+              "end": 6.545624999999998,
+              "measured": true
+            },
+            {
+              "text": "see",
+              "sourceText": "see",
+              "start": 6.625624999999996,
+              "end": 6.865624999999998,
+              "measured": true
+            },
+            {
+              "text": "every",
+              "sourceText": "every",
+              "start": 7.005624999999998,
+              "end": 7.285625,
+              "measured": true
+            },
+            {
+              "text": "URL",
+              "sourceText": "URL",
+              "start": 7.385625000000001,
+              "end": 7.805624999999996,
+              "measured": true
+            },
+            {
+              "text": "and",
+              "sourceText": "and",
+              "start": 8.185624999999998,
+              "end": 8.265624999999996,
+              "measured": true
+            },
+            {
+              "text": "its",
+              "sourceText": "its",
+              "start": 8.305624999999996,
+              "end": 8.445624999999996,
+              "measured": true
+            },
+            {
+              "text": "purpose.",
+              "sourceText": "purpose.",
+              "start": 8.505624999999998,
+              "end": 8.905624999999997,
+              "measured": true
+            }
+          ]
+        },
+        {
+          "id": "03.03",
+          "text": "No attack payloads, no forms submitted.",
+          "start": 9.725624999999997,
+          "end": 12.125624999999996,
+          "words": [
+            {
+              "text": "No",
+              "sourceText": "No",
+              "start": 9.725624999999997,
+              "end": 9.845625000000002,
+              "measured": true
+            },
+            {
+              "text": "attack",
+              "sourceText": "attack",
+              "start": 9.905624999999997,
+              "end": 10.165625000000002,
+              "measured": true
+            },
+            {
+              "text": "payloads,",
+              "sourceText": "payloads,",
+              "start": 10.205625000000001,
+              "end": 10.605625,
+              "measured": true
+            },
+            {
+              "text": "no",
+              "sourceText": "no",
+              "start": 11.185624999999998,
+              "end": 11.345625000000002,
+              "measured": true
+            },
+            {
+              "text": "form",
+              "sourceText": "form",
+              "start": 11.425625,
+              "end": 11.645624999999999,
+              "measured": true
+            },
+            {
+              "text": "submitted.",
+              "sourceText": "submitted.",
+              "start": 11.705625000000001,
+              "end": 12.125624999999996,
+              "measured": true
+            }
+          ]
+        }
+      ],
+      "start": 27.174375,
+      "end": 39.611833000000004,
+      "sourceOffset": 27.174375,
+      "sourceDuration": 12.437458,
+      "measuredAsr": {
+        "path": "audio/voice_transcription_20261204_081424.json",
+        "text": "Watch read-only checks move through bundles, headers, and access. Open the request log to see every URL and its purpose. No attack payloads, no form submitted.",
+        "wer": 0.038461538461538464,
+        "findings": [
+          {
+            "kind": "substitute",
+            "expected": "forms",
+            "actual": "form"
+          }
+        ]
+      },
+      "screenClip": "clips/03.mp4"
+    },
+    {
+      "id": "04",
+      "eyebrow": "LEAKED KEYS",
+      "headline": "Find secrets in your JavaScript",
+      "bullets": [
+        "Understand the issue in plain words",
+        "Inspect the location and masked evidence",
+        "Never use a discovered secret"
+      ],
+      "highlight": "Rotate first. Move it server-side.",
+      "subline": "Redacted evidence, not a copy of the key.",
+      "route": "/app/findings/1",
+      "narration": "A key in browser code is visible to visitors. Read the finding, inspect its location, and review masked evidence. Rotate the key with its provider first, then move the capability server-side.",
+      "beats": [
+        {
+          "id": "04.01",
+          "text": "A key in browser code is visible to visitors.",
+          "start": 0.5281669999999963,
+          "end": 3.8281669999999934,
+          "words": [
+            {
+              "text": "A",
+              "sourceText": "A",
+              "start": 0.5281669999999963,
+              "end": 0.6081669999999946,
+              "measured": true
+            },
+            {
+              "text": "key",
+              "sourceText": "key",
+              "start": 0.708166999999996,
+              "end": 1.0681669999999954,
+              "measured": true
+            },
+            {
+              "text": "in",
+              "sourceText": "in",
+              "start": 1.1481669999999937,
+              "end": 1.3081669999999974,
+              "measured": true
+            },
+            {
+              "text": "browser",
+              "sourceText": "browser",
+              "start": 1.3681669999999926,
+              "end": 1.7681669999999983,
+              "measured": true
+            },
+            {
+              "text": "code",
+              "sourceText": "code",
+              "start": 1.8481669999999966,
+              "end": 2.0881669999999986,
+              "measured": true
+            },
+            {
+              "text": "is",
+              "sourceText": "is",
+              "start": 2.668166999999997,
+              "end": 2.8081669999999974,
+              "measured": true
+            },
+            {
+              "text": "visible",
+              "sourceText": "visible",
+              "start": 2.8481669999999966,
+              "end": 3.208166999999996,
+              "measured": true
+            },
+            {
+              "text": "to",
+              "sourceText": "to",
+              "start": 3.248166999999995,
+              "end": 3.3481669999999966,
+              "measured": true
+            },
+            {
+              "text": "visitors.",
+              "sourceText": "visitors.",
+              "start": 3.3881669999999957,
+              "end": 3.8281669999999934,
+              "measured": true
+            }
+          ]
+        },
+        {
+          "id": "04.02",
+          "text": "Read the finding, inspect its location, and review masked evidence.",
+          "start": 4.808166999999997,
+          "end": 9.188166999999993,
+          "words": [
+            {
+              "text": "Read",
+              "sourceText": "Read",
+              "start": 4.808166999999997,
+              "end": 4.968166999999994,
+              "measured": true
+            },
+            {
+              "text": "the",
+              "sourceText": "the",
+              "start": 5.028166999999996,
+              "end": 5.108166999999995,
+              "measured": true
+            },
+            {
+              "text": "finding,",
+              "sourceText": "finding,",
+              "start": 5.168166999999997,
+              "end": 5.508166999999993,
+              "measured": true
+            },
+            {
+              "text": "inspect",
+              "sourceText": "inspect",
+              "start": 6.148166999999994,
+              "end": 6.548166999999992,
+              "measured": true
+            },
+            {
+              "text": "its",
+              "sourceText": "its",
+              "start": 6.608166999999995,
+              "end": 6.768166999999998,
+              "measured": true
+            },
+            {
+              "text": "location,",
+              "sourceText": "location,",
+              "start": 6.828166999999993,
+              "end": 7.228166999999999,
+              "measured": true
+            },
+            {
+              "text": "and",
+              "sourceText": "and",
+              "start": 7.688166999999993,
+              "end": 7.808166999999997,
+              "measured": true
+            },
+            {
+              "text": "review",
+              "sourceText": "review",
+              "start": 7.848166999999997,
+              "end": 8.208166999999996,
+              "measured": true
+            },
+            {
+              "text": "masked",
+              "sourceText": "masked",
+              "start": 8.308166999999997,
+              "end": 8.648166999999994,
+              "measured": true
+            },
+            {
+              "text": "evidence.",
+              "sourceText": "evidence.",
+              "start": 8.748166999999995,
+              "end": 9.188166999999993,
+              "measured": true
+            }
+          ]
+        },
+        {
+          "id": "04.03",
+          "text": "Rotate the key with its provider first, then move the capability server-side.",
+          "start": 10.328166999999993,
+          "end": 14.548166999999992,
+          "words": [
+            {
+              "text": "Rotate",
+              "sourceText": "Rotate",
+              "start": 10.328166999999993,
+              "end": 10.628166999999998,
+              "measured": true
+            },
+            {
+              "text": "the",
+              "sourceText": "the",
+              "start": 10.668166999999997,
+              "end": 10.748166999999995,
+              "measured": true
+            },
+            {
+              "text": "key",
+              "sourceText": "key",
+              "start": 10.808166999999997,
+              "end": 10.988166999999997,
+              "measured": true
+            },
+            {
+              "text": "with",
+              "sourceText": "with",
+              "start": 11.048166999999992,
+              "end": 11.128166999999998,
+              "measured": true
+            },
+            {
+              "text": "its",
+              "sourceText": "its",
+              "start": 11.168166999999997,
+              "end": 11.328166999999993,
+              "measured": true
+            },
+            {
+              "text": "provider",
+              "sourceText": "provider",
+              "start": 11.368166999999993,
+              "end": 11.768166999999998,
+              "measured": true
+            },
+            {
+              "text": "first,",
+              "sourceText": "first,",
+              "start": 11.848166999999997,
+              "end": 12.168166999999997,
+              "measured": true
+            },
+            {
+              "text": "then",
+              "sourceText": "then",
+              "start": 12.608166999999995,
+              "end": 12.808166999999997,
+              "measured": true
+            },
+            {
+              "text": "move",
+              "sourceText": "move",
+              "start": 12.908166999999999,
+              "end": 13.148166999999994,
+              "measured": true
+            },
+            {
+              "text": "the",
+              "sourceText": "the",
+              "start": 13.188166999999993,
+              "end": 13.268166999999998,
+              "measured": true
+            },
+            {
+              "text": "capability",
+              "sourceText": "capability",
+              "start": 13.328166999999993,
+              "end": 13.848166999999997,
+              "measured": true
+            },
+            {
+              "text": "server-side.",
+              "sourceText": "server-side.",
+              "start": 14.028166999999996,
+              "end": 14.548166999999992,
+              "measured": true
+            }
+          ]
+        }
+      ],
+      "start": 40.111833000000004,
+      "end": 54.907500000000006,
+      "sourceOffset": 40.111833000000004,
+      "sourceDuration": 14.795667,
+      "measuredAsr": {
+        "path": "audio/voice_transcription_20261204_081424.json",
+        "text": "A key in browser code is visible to visitors. Read the finding, inspect its location, and review masked evidence. Rotate the key with its provider first, then move the capability server-side.",
+        "wer": 0,
+        "findings": []
+      },
+      "screenClip": "clips/04.mp4"
+    },
+    {
+      "id": "05",
+      "eyebrow": "DATABASE RULES",
+      "headline": "Check your Supabase access rules",
+      "bullets": [
+        "Recognize public-looking access",
+        "Inspect counts and column names",
+        "Review database fixes before applying"
+      ],
+      "highlight": "Counts and names. Never row values.",
+      "subline": "Kote never runs SQL in your database.",
+      "route": "/app/findings/3",
+      "narration": "Database findings show what a public read can reveal. Inspect counts and column names, not customer values. Review the suggested database changes with your team; Ko-tay never executes SQL in your database.",
+      "beats": [
+        {
+          "id": "05.01",
+          "text": "Database findings show what a public read can reveal.",
+          "start": 0.43249999999999744,
+          "end": 3.4124999999999943,
+          "words": [
+            {
+              "text": "Database",
+              "sourceText": "Database",
+              "start": 0.43249999999999744,
+              "end": 0.9924999999999926,
+              "measured": true
+            },
+            {
+              "text": "findings",
+              "sourceText": "findings",
+              "start": 1.0524999999999949,
+              "end": 1.5124999999999957,
+              "measured": true
+            },
+            {
+              "text": "show",
+              "sourceText": "show",
+              "start": 1.572499999999991,
+              "end": 1.832499999999996,
+              "measured": true
+            },
+            {
+              "text": "what",
+              "sourceText": "what",
+              "start": 1.9124999999999943,
+              "end": 2.0324999999999918,
+              "measured": true
+            },
+            {
+              "text": "a",
+              "sourceText": "a",
+              "start": 2.072499999999991,
+              "end": 2.1924999999999955,
+              "measured": true
+            },
+            {
+              "text": "public",
+              "sourceText": "public",
+              "start": 2.2524999999999906,
+              "end": 2.612499999999997,
+              "measured": true
+            },
+            {
+              "text": "read",
+              "sourceText": "read",
+              "start": 2.6524999999999963,
+              "end": 2.812499999999993,
+              "measured": true
+            },
+            {
+              "text": "can",
+              "sourceText": "can",
+              "start": 2.872499999999995,
+              "end": 3.0324999999999918,
+              "measured": true
+            },
+            {
+              "text": "reveal.",
+              "sourceText": "reveal.",
+              "start": 3.072499999999991,
+              "end": 3.4124999999999943,
+              "measured": true
+            }
+          ]
+        },
+        {
+          "id": "05.02",
+          "text": "Inspect counts and column names, not customer values.",
+          "start": 4.1924999999999955,
+          "end": 7.592499999999994,
+          "words": [
+            {
+              "text": "Inspect",
+              "sourceText": "Inspect",
+              "start": 4.1924999999999955,
+              "end": 4.672499999999992,
+              "measured": true
+            },
+            {
+              "text": "counts",
+              "sourceText": "counts",
+              "start": 4.752499999999991,
+              "end": 5.232499999999995,
+              "measured": true
+            },
+            {
+              "text": "and",
+              "sourceText": "and",
+              "start": 5.292499999999997,
+              "end": 5.432499999999997,
+              "measured": true
+            },
+            {
+              "text": "column",
+              "sourceText": "column",
+              "start": 5.512499999999996,
+              "end": 5.792499999999997,
+              "measured": true
+            },
+            {
+              "text": "names,",
+              "sourceText": "names,",
+              "start": 5.832499999999996,
+              "end": 6.112499999999997,
+              "measured": true
+            },
+            {
+              "text": "not",
+              "sourceText": "not",
+              "start": 6.572499999999991,
+              "end": 6.732499999999995,
+              "measured": true
+            },
+            {
+              "text": "customer",
+              "sourceText": "customer",
+              "start": 6.792499999999997,
+              "end": 7.152499999999996,
+              "measured": true
+            },
+            {
+              "text": "values.",
+              "sourceText": "values.",
+              "start": 7.1924999999999955,
+              "end": 7.592499999999994,
+              "measured": true
+            }
+          ]
+        },
+        {
+          "id": "05.03",
+          "text": "Review the suggested database changes with your team; Ko-tay never executes SQL in your database.",
+          "start": 8.592499999999994,
+          "end": 14.872499999999995,
+          "words": [
+            {
+              "text": "Review",
+              "sourceText": "Review",
+              "start": 8.592499999999994,
+              "end": 8.872499999999995,
+              "measured": true
+            },
+            {
+              "text": "the",
+              "sourceText": "the",
+              "start": 8.932499999999997,
+              "end": 9.012499999999996,
+              "measured": true
+            },
+            {
+              "text": "suggested",
+              "sourceText": "suggested",
+              "start": 9.072499999999998,
+              "end": 9.532499999999992,
+              "measured": true
+            },
+            {
+              "text": "database",
+              "sourceText": "database",
+              "start": 9.592499999999994,
+              "end": 10.051499999999997,
+              "measured": true
+            },
+            {
+              "text": "changes",
+              "sourceText": "changes",
+              "start": 10.1115,
+              "end": 10.47249999999999,
+              "measured": true
+            },
+            {
+              "text": "with",
+              "sourceText": "with",
+              "start": 10.532499999999992,
+              "end": 10.652499999999996,
+              "measured": true
+            },
+            {
+              "text": "your",
+              "sourceText": "your",
+              "start": 10.692499999999988,
+              "end": 10.812499999999993,
+              "measured": true
+            },
+            {
+              "text": "team.",
+              "sourceText": "team.",
+              "start": 10.892499999999991,
+              "end": 11.1325,
+              "measured": true
+            },
+            {
+              "text": "Ko-tay",
+              "sourceText": "Kotei",
+              "start": 11.97249999999999,
+              "end": 12.332499999999989,
+              "measured": true
+            },
+            {
+              "text": "never",
+              "sourceText": "never",
+              "start": 12.392499999999991,
+              "end": 12.592499999999994,
+              "measured": true
+            },
+            {
+              "text": "executes",
+              "sourceText": "executes",
+              "start": 12.652499999999996,
+              "end": 13.2725,
+              "measured": true
+            },
+            {
+              "text": "SQL",
+              "sourceText": "SQL",
+              "start": 13.452499999999993,
+              "end": 13.892499999999991,
+              "measured": true
+            },
+            {
+              "text": "in",
+              "sourceText": "in",
+              "start": 13.97249999999999,
+              "end": 14.092499999999994,
+              "measured": true
+            },
+            {
+              "text": "your",
+              "sourceText": "your",
+              "start": 14.152499999999996,
+              "end": 14.292499999999997,
+              "measured": true
+            },
+            {
+              "text": "database.",
+              "sourceText": "database.",
+              "start": 14.332499999999989,
+              "end": 14.872499999999995,
+              "measured": true
+            }
+          ]
+        }
+      ],
+      "start": 55.407500000000006,
+      "end": 70.561042,
+      "sourceOffset": 55.407500000000006,
+      "sourceDuration": 15.153542,
+      "measuredAsr": {
+        "path": "audio/voice_transcription_20261204_081424.json",
+        "text": "Database findings show what a public read can reveal. Inspect counts and column names, not customer values. Review the suggested database changes with your team. Kotei never executes SQL in your database.",
+        "wer": 0,
+        "findings": []
+      },
+      "screenClip": "clips/05.mp4"
+    },
+    {
+      "id": "06",
+      "eyebrow": "LOGIN CHECKS",
+      "headline": "Catch pages that only hide a button",
+      "bullets": [
+        "Inspect unauthenticated endpoints",
+        "Check the evidence behind the finding",
+        "Require consent for optional account checks"
+      ],
+      "highlight": "Permission belongs on the server.",
+      "subline": "Hiding a control doesn’t protect its endpoint.",
+      "route": "/app/findings/4",
+      "narration": "An admin button can be hidden while its endpoint remains open. Inspect the unauthenticated response and the evidence behind the finding. Optional account checks need an owner’s permission, not a guess.",
+      "beats": [
+        {
+          "id": "06.01",
+          "text": "An admin button can be hidden while its endpoint remains open.",
+          "start": 0.3589580000000012,
+          "end": 4.598957999999996,
+          "words": [
+            {
+              "text": "An",
+              "sourceText": "An",
+              "start": 0.3589580000000012,
+              "end": 0.4389579999999995,
+              "measured": true
+            },
+            {
+              "text": "admin",
+              "sourceText": "admin",
+              "start": 0.5389579999999938,
+              "end": 0.8389580000000052,
+              "measured": true
+            },
+            {
+              "text": "button",
+              "sourceText": "button",
+              "start": 0.8989579999999933,
+              "end": 1.2389579999999967,
+              "measured": true
+            },
+            {
+              "text": "can",
+              "sourceText": "can",
+              "start": 1.318957999999995,
+              "end": 1.4789580000000058,
+              "measured": true
+            },
+            {
+              "text": "be",
+              "sourceText": "be",
+              "start": 1.5189579999999978,
+              "end": 1.6389580000000024,
+              "measured": true
+            },
+            {
+              "text": "hidden",
+              "sourceText": "hidden",
+              "start": 1.7389579999999967,
+              "end": 2.038957999999994,
+              "measured": true
+            },
+            {
+              "text": "while",
+              "sourceText": "while",
+              "start": 2.538957999999994,
+              "end": 2.6989580000000046,
+              "measured": true
+            },
+            {
+              "text": "its",
+              "sourceText": "its",
+              "start": 2.7589579999999927,
+              "end": 3.018957999999998,
+              "measured": true
+            },
+            {
+              "text": "endpoint",
+              "sourceText": "endpoint",
+              "start": 3.098957999999996,
+              "end": 3.6589579999999984,
+              "measured": true
+            },
+            {
+              "text": "remains",
+              "sourceText": "remains",
+              "start": 3.7189580000000007,
+              "end": 4.198958000000005,
+              "measured": true
+            },
+            {
+              "text": "open.",
+              "sourceText": "open.",
+              "start": 4.318957999999995,
+              "end": 4.598957999999996,
+              "measured": true
+            }
+          ]
+        },
+        {
+          "id": "06.02",
+          "text": "Inspect the unauthenticated response and the evidence behind the finding.",
+          "start": 5.478958000000006,
+          "end": 9.478958000000006,
+          "words": [
+            {
+              "text": "Inspect",
+              "sourceText": "Inspect",
+              "start": 5.478958000000006,
+              "end": 5.858958000000001,
+              "measured": true
+            },
+            {
+              "text": "the",
+              "sourceText": "the",
+              "start": 5.898957999999993,
+              "end": 6.018957999999998,
+              "measured": true
+            },
+            {
+              "text": "unauthenticated",
+              "sourceText": "unauthenticated",
+              "start": 6.098957999999996,
+              "end": 6.818957999999995,
+              "measured": true
+            },
+            {
+              "text": "response",
+              "sourceText": "response",
+              "start": 6.858958000000001,
+              "end": 7.378957999999997,
+              "measured": true
+            },
+            {
+              "text": "and",
+              "sourceText": "and",
+              "start": 7.818957999999995,
+              "end": 7.9389579999999995,
+              "measured": true
+            },
+            {
+              "text": "the",
+              "sourceText": "the",
+              "start": 7.978958000000006,
+              "end": 8.138958000000002,
+              "measured": true
+            },
+            {
+              "text": "evidence",
+              "sourceText": "evidence",
+              "start": 8.238957999999997,
+              "end": 8.598957999999996,
+              "measured": true
+            },
+            {
+              "text": "behind",
+              "sourceText": "behind",
+              "start": 8.658957999999998,
+              "end": 8.938958,
+              "measured": true
+            },
+            {
+              "text": "the",
+              "sourceText": "the",
+              "start": 8.958957999999996,
+              "end": 9.038957999999994,
+              "measured": true
+            },
+            {
+              "text": "finding.",
+              "sourceText": "finding.",
+              "start": 9.098957999999996,
+              "end": 9.478958000000006,
+              "measured": true
+            }
+          ]
+        },
+        {
+          "id": "06.03",
+          "text": "Optional account checks need an owner’s permission, not a guess.",
+          "start": 10.478958000000006,
+          "end": 14.338958000000005,
+          "words": [
+            {
+              "text": "Optional",
+              "sourceText": "Optional",
+              "start": 10.478958000000006,
+              "end": 10.818957999999995,
+              "measured": true
+            },
+            {
+              "text": "account",
+              "sourceText": "account",
+              "start": 10.878957999999997,
+              "end": 11.118958000000006,
+              "measured": true
+            },
+            {
+              "text": "checks",
+              "sourceText": "checks",
+              "start": 11.158957999999998,
+              "end": 11.418958000000003,
+              "measured": true
+            },
+            {
+              "text": "need",
+              "sourceText": "need",
+              "start": 11.838958000000005,
+              "end": 12.098957999999996,
+              "measured": true
+            },
+            {
+              "text": "an",
+              "sourceText": "an",
+              "start": 12.178957999999994,
+              "end": 12.318957999999995,
+              "measured": true
+            },
+            {
+              "text": "owner's",
+              "sourceText": "owner's",
+              "start": 12.418958000000003,
+              "end": 12.718958,
+              "measured": true
+            },
+            {
+              "text": "permission,",
+              "sourceText": "permission,",
+              "start": 12.758957999999993,
+              "end": 13.178957999999994,
+              "measured": true
+            },
+            {
+              "text": "not",
+              "sourceText": "not",
+              "start": 13.738957999999997,
+              "end": 13.898957999999993,
+              "measured": true
+            },
+            {
+              "text": "a",
+              "sourceText": "a",
+              "start": 13.938958,
+              "end": 13.978958000000006,
+              "measured": true
+            },
+            {
+              "text": "guess.",
+              "sourceText": "guess.",
+              "start": 14.038957999999994,
+              "end": 14.338958000000005,
+              "measured": true
+            }
+          ]
+        }
+      ],
+      "start": 71.061042,
+      "end": 85.656709,
+      "sourceOffset": 71.061042,
+      "sourceDuration": 14.595667,
+      "measuredAsr": {
+        "path": "audio/voice_transcription_20261204_081424.json",
+        "text": "An admin button can be hidden while its endpoint remains open. Inspect the unauthenticated response and the evidence behind the finding. Optional account checks need an owner's permission, not a guess.",
+        "wer": 0,
+        "findings": []
+      },
+      "screenClip": "clips/06.mp4"
+    },
+    {
+      "id": "07",
+      "eyebrow": "ONE-CLICK FIXES",
+      "headline": "A fix prompt for your builder",
+      "bullets": [
+        "Choose a builder-specific prompt",
+        "Review SQL, configuration or a patch",
+        "Redeploy, then request a recheck"
+      ],
+      "highlight": "Copy. Review. Redeploy. Recheck.",
+      "subline": "GitHub pull requests are labelled Simulated.",
+      "route": "/app/findings/1",
+      "narration": "Choose your builder’s fix prompt. Copy it, review the configuration or downloadable patch, and redeploy. Request a recheck to see what changed. GitHub pull requests in this demo are clearly labelled simulated.",
+      "beats": [
+        {
+          "id": "07.01",
+          "text": "Choose your builder’s fix prompt.",
+          "start": 0.3032909999999873,
+          "end": 2.0632909999999924,
+          "words": [
+            {
+              "text": "Choose",
+              "sourceText": "Choose",
+              "start": 0.3032909999999873,
+              "end": 0.6232909999999947,
+              "measured": true
+            },
+            {
+              "text": "your",
+              "sourceText": "your",
+              "start": 0.6632909999999868,
+              "end": 0.8032909999999873,
+              "measured": true
+            },
+            {
+              "text": "builder's",
+              "sourceText": "builder's",
+              "start": 0.8832909999999998,
+              "end": 1.4032909999999958,
+              "measured": true
+            },
+            {
+              "text": "fix",
+              "sourceText": "fix",
+              "start": 1.4832909999999941,
+              "end": 1.703290999999993,
+              "measured": true
+            },
+            {
+              "text": "prompt,",
+              "sourceText": "prompt,",
+              "start": 1.7432909999999993,
+              "end": 2.0632909999999924,
+              "measured": true
+            }
+          ]
+        },
+        {
+          "id": "07.02",
+          "text": "Copy it, review the configuration or downloadable patch, and redeploy.",
+          "start": 2.6632909999999868,
+          "end": 7.063290999999992,
+          "words": [
+            {
+              "text": "copy",
+              "sourceText": "copy",
+              "start": 2.6632909999999868,
+              "end": 2.943290999999988,
+              "measured": true
+            },
+            {
+              "text": "it,",
+              "sourceText": "it,",
+              "start": 2.983290999999994,
+              "end": 3.0832909999999885,
+              "measured": true
+            },
+            {
+              "text": "review",
+              "sourceText": "review",
+              "start": 3.5832909999999885,
+              "end": 3.8632909999999896,
+              "measured": true
+            },
+            {
+              "text": "the",
+              "sourceText": "the",
+              "start": 3.903290999999996,
+              "end": 3.963290999999998,
+              "measured": true
+            },
+            {
+              "text": "configuration",
+              "sourceText": "configuration",
+              "start": 4.00329099999999,
+              "end": 4.903290999999996,
+              "measured": true
+            },
+            {
+              "text": "or",
+              "sourceText": "or",
+              "start": 4.983290999999994,
+              "end": 5.0832909999999885,
+              "measured": true
+            },
+            {
+              "text": "downloadable",
+              "sourceText": "downloadable",
+              "start": 5.143290999999991,
+              "end": 5.603290999999999,
+              "measured": true
+            },
+            {
+              "text": "patch,",
+              "sourceText": "patch,",
+              "start": 5.703290999999993,
+              "end": 6.00329099999999,
+              "measured": true
+            },
+            {
+              "text": "and",
+              "sourceText": "and",
+              "start": 6.36329099999999,
+              "end": 6.50329099999999,
+              "measured": true
+            },
+            {
+              "text": "redeploy.",
+              "sourceText": "redeploy.",
+              "start": 6.5832909999999885,
+              "end": 7.063290999999992,
+              "measured": true
+            }
+          ]
+        },
+        {
+          "id": "07.03",
+          "text": "Request a recheck to see what changed.",
+          "start": 7.8232909999999976,
+          "end": 9.923290999999992,
+          "words": [
+            {
+              "text": "Request",
+              "sourceText": "Request",
+              "start": 7.8232909999999976,
+              "end": 8.303290999999987,
+              "measured": true
+            },
+            {
+              "text": "a",
+              "sourceText": "a",
+              "start": 8.383291,
+              "end": 8.443290999999988,
+              "measured": true
+            },
+            {
+              "text": "recheck",
+              "sourceText": "recheck",
+              "start": 8.50329099999999,
+              "end": 8.903290999999996,
+              "measured": true
+            },
+            {
+              "text": "to",
+              "sourceText": "to",
+              "start": 8.943290999999988,
+              "end": 9.023291,
+              "measured": true
+            },
+            {
+              "text": "see",
+              "sourceText": "see",
+              "start": 9.103290999999999,
+              "end": 9.303290999999987,
+              "measured": true
+            },
+            {
+              "text": "what",
+              "sourceText": "what",
+              "start": 9.36329099999999,
+              "end": 9.523291,
+              "measured": true
+            },
+            {
+              "text": "changed.",
+              "sourceText": "changed.",
+              "start": 9.583290999999988,
+              "end": 9.923290999999992,
+              "measured": true
+            }
+          ]
+        },
+        {
+          "id": "07.04",
+          "text": "GitHub pull requests in this demo are clearly labelled simulated.",
+          "start": 10.743291,
+          "end": 14.543290999999996,
+          "words": [
+            {
+              "text": "GitHub",
+              "sourceText": "GitHub",
+              "start": 10.743291,
+              "end": 11.00329099999999,
+              "measured": true
+            },
+            {
+              "text": "pull",
+              "sourceText": "pull",
+              "start": 11.043290999999996,
+              "end": 11.183290999999997,
+              "measured": true
+            },
+            {
+              "text": "requests",
+              "sourceText": "requests",
+              "start": 11.223290999999989,
+              "end": 11.843290999999994,
+              "measured": true
+            },
+            {
+              "text": "in",
+              "sourceText": "in",
+              "start": 11.903290999999996,
+              "end": 11.983290999999994,
+              "measured": true
+            },
+            {
+              "text": "this",
+              "sourceText": "this",
+              "start": 12.023291,
+              "end": 12.183290999999997,
+              "measured": true
+            },
+            {
+              "text": "demo",
+              "sourceText": "demo",
+              "start": 12.223290999999989,
+              "end": 12.443290999999988,
+              "measured": true
+            },
+            {
+              "text": "are",
+              "sourceText": "are",
+              "start": 12.86329099999999,
+              "end": 13.00329099999999,
+              "measured": true
+            },
+            {
+              "text": "clearly",
+              "sourceText": "clearly",
+              "start": 13.063290999999992,
+              "end": 13.403290999999996,
+              "measured": true
+            },
+            {
+              "text": "labeled",
+              "sourceText": "labeled",
+              "start": 13.443290999999988,
+              "end": 13.743291,
+              "measured": true
+            },
+            {
+              "text": "simulated.",
+              "sourceText": "simulated.",
+              "start": 14.043290999999996,
+              "end": 14.543290999999996,
+              "measured": true
+            }
+          ]
+        }
+      ],
+      "start": 86.156709,
+      "end": 101.026167,
+      "sourceOffset": 86.156709,
+      "sourceDuration": 14.869458,
+      "measuredAsr": {
+        "path": "audio/voice_transcription_20261204_081424.json",
+        "text": "Choose your builder's fix prompt, copy it, review the configuration or downloadable patch, and redeploy. Request a recheck to see what changed. GitHub pull requests in this demo are clearly labeled simulated.",
+        "wer": 0,
+        "findings": []
+      },
+      "screenClip": "clips/07.mp4"
+    },
+    {
+      "id": "08",
+      "eyebrow": "STAY CHECKED",
+      "headline": "Monitors, alerts and an honest badge",
+      "bullets": [
+        "Review monitors and alerts",
+        "Use an honest, dated status badge",
+        "Share read-only reports with clients"
+      ],
+      "highlight": "An honest status. Not a safety promise.",
+      "subline": "Automated checks can’t prove an app is safe.",
+      "route": "/app/monitors",
+      "narration": "Review monitors, alerts and scan history. Keep a dated status instead of a promise of safety, and share read-only reports with clients. Automated checks describe what was checked, not everything that could go wrong.",
+      "beats": [
+        {
+          "id": "08.01",
+          "text": "Review monitors, alerts and scan history.",
+          "start": 0.39383300000000077,
+          "end": 3.453833000000003,
+          "words": [
+            {
+              "text": "Review",
+              "sourceText": "Review",
+              "start": 0.39383300000000077,
+              "end": 0.6738330000000019,
+              "measured": true
+            },
+            {
+              "text": "monitors,",
+              "sourceText": "monitors,",
+              "start": 0.7338330000000042,
+              "end": 1.2938329999999922,
+              "measured": true
+            },
+            {
+              "text": "alerts,",
+              "sourceText": "alerts,",
+              "start": 1.7538330000000002,
+              "end": 2.1338329999999956,
+              "measured": true
+            },
+            {
+              "text": "and",
+              "sourceText": "and",
+              "start": 2.5338330000000013,
+              "end": 2.693832999999998,
+              "measured": true
+            },
+            {
+              "text": "scan",
+              "sourceText": "scan",
+              "start": 2.773832999999996,
+              "end": 3.0538329999999974,
+              "measured": true
+            },
+            {
+              "text": "history.",
+              "sourceText": "history.",
+              "start": 3.0938330000000036,
+              "end": 3.453833000000003,
+              "measured": true
+            }
+          ]
+        },
+        {
+          "id": "08.02",
+          "text": "Keep a dated status instead of a promise of safety, and share read-only reports with clients.",
+          "start": 4.293832999999992,
+          "end": 9.593833000000004,
+          "words": [
+            {
+              "text": "Keep",
+              "sourceText": "Keep",
+              "start": 4.293832999999992,
+              "end": 4.473832999999999,
+              "measured": true
+            },
+            {
+              "text": "a",
+              "sourceText": "a",
+              "start": 4.533833000000001,
+              "end": 4.573832999999993,
+              "measured": true
+            },
+            {
+              "text": "dated",
+              "sourceText": "dated",
+              "start": 4.633832999999996,
+              "end": 4.893833000000001,
+              "measured": true
+            },
+            {
+              "text": "status",
+              "sourceText": "status",
+              "start": 4.973832999999999,
+              "end": 5.3538329999999945,
+              "measured": true
+            },
+            {
+              "text": "instead",
+              "sourceText": "instead",
+              "start": 5.713832999999994,
+              "end": 5.993832999999995,
+              "measured": true
+            },
+            {
+              "text": "of",
+              "sourceText": "of",
+              "start": 6.033833000000001,
+              "end": 6.113833,
+              "measured": true
+            },
+            {
+              "text": "a",
+              "sourceText": "a",
+              "start": 6.153833000000006,
+              "end": 6.213832999999994,
+              "measured": true
+            },
+            {
+              "text": "promise",
+              "sourceText": "promise",
+              "start": 6.253833,
+              "end": 6.573832999999993,
+              "measured": true
+            },
+            {
+              "text": "of",
+              "sourceText": "of",
+              "start": 6.613833,
+              "end": 6.713832999999994,
+              "measured": true
+            },
+            {
+              "text": "safety,",
+              "sourceText": "safety,",
+              "start": 6.753833,
+              "end": 7.113833,
+              "measured": true
+            },
+            {
+              "text": "and",
+              "sourceText": "and",
+              "start": 7.713832999999994,
+              "end": 7.873833000000005,
+              "measured": true
+            },
+            {
+              "text": "share",
+              "sourceText": "share",
+              "start": 7.933832999999993,
+              "end": 8.173833000000002,
+              "measured": true
+            },
+            {
+              "text": "read-only",
+              "sourceText": "read-only",
+              "start": 8.213832999999994,
+              "end": 8.633832999999996,
+              "measured": true
+            },
+            {
+              "text": "reports",
+              "sourceText": "reports",
+              "start": 8.673833000000002,
+              "end": 9.013833000000005,
+              "measured": true
+            },
+            {
+              "text": "with",
+              "sourceText": "with",
+              "start": 9.053832999999997,
+              "end": 9.173833000000002,
+              "measured": true
+            },
+            {
+              "text": "clients.",
+              "sourceText": "clients.",
+              "start": 9.233833000000004,
+              "end": 9.593833000000004,
+              "measured": true
+            }
+          ]
+        },
+        {
+          "id": "08.03",
+          "text": "Automated checks describe what was checked, not everything that could go wrong.",
+          "start": 10.353832999999995,
+          "end": 14.613833,
+          "words": [
+            {
+              "text": "Automated",
+              "sourceText": "Automated",
+              "start": 10.353832999999995,
+              "end": 10.793832999999992,
+              "measured": true
+            },
+            {
+              "text": "checks",
+              "sourceText": "checks",
+              "start": 10.833832999999998,
+              "end": 11.093833000000004,
+              "measured": true
+            },
+            {
+              "text": "describe",
+              "sourceText": "describe",
+              "start": 11.153833000000006,
+              "end": 11.613833,
+              "measured": true
+            },
+            {
+              "text": "what",
+              "sourceText": "what",
+              "start": 11.973832999999999,
+              "end": 12.113833,
+              "measured": true
+            },
+            {
+              "text": "was",
+              "sourceText": "was",
+              "start": 12.173833000000002,
+              "end": 12.353832999999995,
+              "measured": true
+            },
+            {
+              "text": "checked,",
+              "sourceText": "checked,",
+              "start": 12.433832999999993,
+              "end": 12.673833000000002,
+              "measured": true
+            },
+            {
+              "text": "not",
+              "sourceText": "not",
+              "start": 13.153833000000006,
+              "end": 13.393833,
+              "measured": true
+            },
+            {
+              "text": "everything",
+              "sourceText": "everything",
+              "start": 13.473832999999999,
+              "end": 13.833832999999998,
+              "measured": true
+            },
+            {
+              "text": "that",
+              "sourceText": "that",
+              "start": 13.893833,
+              "end": 13.993832999999995,
+              "measured": true
+            },
+            {
+              "text": "could",
+              "sourceText": "could",
+              "start": 14.033833000000001,
+              "end": 14.153833000000006,
+              "measured": true
+            },
+            {
+              "text": "go",
+              "sourceText": "go",
+              "start": 14.193832999999998,
+              "end": 14.313833000000002,
+              "measured": true
+            },
+            {
+              "text": "wrong.",
+              "sourceText": "wrong.",
+              "start": 14.353832999999995,
+              "end": 14.613833,
+              "measured": true
+            }
+          ]
+        }
+      ],
+      "start": 101.526167,
+      "end": 116.522792,
+      "sourceOffset": 101.526167,
+      "sourceDuration": 14.996625,
+      "measuredAsr": {
+        "path": "audio/voice_transcription_20261204_081424.json",
+        "text": "Review monitors, alerts, and scan history. Keep a dated status instead of a promise of safety, and share read-only reports with clients. Automated checks describe what was checked, not everything that could go wrong.",
+        "wer": 0,
+        "findings": []
+      },
+      "screenClip": "clips/08.mp4"
+    },
+    {
+      "id": "outro",
+      "eyebrow": "FIND IT. FIX IT. KEEP BUILDING.",
+      "headline": "Prove it’s yours.\nFind it. Fix it.",
+      "bullets": [
+        "Lovable · Bolt · Replit · v0 · Base44",
+        "Read-only checks. Plain-language fixes."
+      ],
+      "highlight": "WhatsApp Contact: +91 8861 241984",
+      "subline": "Design & developed by mydesignnexus — https://www.mydesignnexus.in/",
+      "route": "/",
+      "narration": "Designed and developed by MyDesignNexus. Contact us on WhatsApp at plus nine one, eight eight six one, two four one nine eight four, to get started free today.",
+      "beats": [
+        {
+          "id": "outro.01",
+          "text": "Designed and developed by MyDesignNexus.",
+          "start": 0.31720800000000793,
+          "end": 2.7172079999999994,
+          "words": [
+            {
+              "text": "Designed",
+              "sourceText": "Designed",
+              "start": 0.31720800000000793,
+              "end": 0.7572080000000057,
+              "measured": true
+            },
+            {
+              "text": "and",
+              "sourceText": "and",
+              "start": 0.7772080000000017,
+              "end": 0.8772080000000102,
+              "measured": true
+            },
+            {
+              "text": "developed",
+              "sourceText": "developed",
+              "start": 0.9172080000000022,
+              "end": 1.337208000000004,
+              "measured": true
+            },
+            {
+              "text": "by",
+              "sourceText": "by",
+              "start": 1.3972080000000062,
+              "end": 1.5572080000000028,
+              "measured": true
+            },
+            {
+              "text": "My",
+              "sourceText": "My",
+              "start": 1.637208000000001,
+              "end": 1.837208000000004,
+              "measured": true
+            },
+            {
+              "text": "Design",
+              "sourceText": "Design",
+              "start": 1.8772080000000102,
+              "end": 2.1972080000000034,
+              "measured": true
+            },
+            {
+              "text": "Nexus.",
+              "sourceText": "Nexus.",
+              "start": 2.2572080000000057,
+              "end": 2.7172079999999994,
+              "measured": true
+            }
+          ]
+        },
+        {
+          "id": "outro.02",
+          "text": "Contact us on WhatsApp at plus nine one, eight eight six one, two four one nine eight four, to get started free today.",
+          "start": 3.597208000000009,
+          "end": 11.697208000000003,
+          "words": [
+            {
+              "text": "Contact",
+              "sourceText": "Contact",
+              "start": 3.597208000000009,
+              "end": 3.9772080000000045,
+              "measured": true
+            },
+            {
+              "text": "us",
+              "sourceText": "us",
+              "start": 4.037208000000007,
+              "end": 4.137208000000001,
+              "measured": true
+            },
+            {
+              "text": "on",
+              "sourceText": "on",
+              "start": 4.177208000000007,
+              "end": 4.257208000000006,
+              "measured": true
+            },
+            {
+              "text": "WhatsApp",
+              "sourceText": "WhatsApp",
+              "start": 4.317208000000008,
+              "end": 4.757208000000006,
+              "measured": true
+            },
+            {
+              "text": "at",
+              "sourceText": "at",
+              "start": 4.817208000000008,
+              "end": 4.9772080000000045,
+              "measured": true
+            },
+            {
+              "text": "+91",
+              "sourceText": "+91",
+              "start": 5.337208000000004,
+              "end": 6.077207999999999,
+              "measured": true
+            },
+            {
+              "text": "8861",
+              "sourceText": "8861",
+              "start": 6.597208000000009,
+              "end": 7.537208000000007,
+              "measured": true
+            },
+            {
+              "text": "241",
+              "sourceText": "241",
+              "start": 8.197208000000003,
+              "end": 8.777208000000002,
+              "measured": true
+            },
+            {
+              "text": "984",
+              "sourceText": "984",
+              "start": 9.097208000000009,
+              "end": 9.837208000000004,
+              "measured": true
+            },
+            {
+              "text": "to",
+              "sourceText": "to",
+              "start": 10.357208,
+              "end": 10.437207999999998,
+              "measured": true
+            },
+            {
+              "text": "get",
+              "sourceText": "get",
+              "start": 10.477208000000005,
+              "end": 10.617208000000005,
+              "measured": true
+            },
+            {
+              "text": "started",
+              "sourceText": "started",
+              "start": 10.697208000000003,
+              "end": 11.077207999999999,
+              "measured": true
+            },
+            {
+              "text": "free",
+              "sourceText": "free",
+              "start": 11.217208000000014,
+              "end": 11.37720800000001,
+              "measured": true
+            },
+            {
+              "text": "today.",
+              "sourceText": "today.",
+              "start": 11.437208000000012,
+              "end": 11.697208000000003,
+              "measured": true
+            }
+          ]
+        }
+      ],
+      "start": 117.022792,
+      "end": 128.9395,
+      "sourceOffset": 117.022792,
+      "sourceDuration": 11.916708,
+      "measuredAsr": {
+        "path": "audio/voice_transcription_20261204_081424.json",
+        "text": "Designed and developed by My Design Nexus. Contact us on WhatsApp at +91 8861 241 984 to get started free today.",
+        "wer": 0,
+        "findings": []
+      },
+      "screenClip": null
+    }
+  ],
+  "wordsAreApproximate": false,
+  "wordTimingSource": "audio/voice_transcription_20261204_081424.json",
+  "wordTimingGranularity": "word",
+  "warnings": [
+    "03: ASR/script mismatch (forms vs form)"
+  ]
+}

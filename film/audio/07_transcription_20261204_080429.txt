@@ -1,0 +1,4 @@
+[00:00.3 - 00:02.1] Choose your builder's fix prompt.
+[00:02.1 - 00:07.1] Copy it, review the configuration or downloadable patch, and redeploy.
+[00:07.1 - 00:09.9] Request a recheck to see what changed.
+[00:09.9 - 00:14.6] GitHub pull requests in this demo are clearly labeled simulated

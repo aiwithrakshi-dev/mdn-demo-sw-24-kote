@@ -1,0 +1,192 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "title": "Kote"
+    },
+    {
+      "path": "/login",
+      "title": "Sign in"
+    },
+    {
+      "path": "/signup",
+      "title": "Create account"
+    },
+    {
+      "path": "/forgot-password",
+      "title": "Reset password"
+    },
+    {
+      "path": "/reset-password/:token",
+      "title": "New password"
+    },
+    {
+      "path": "/invite/:token",
+      "title": "Invitation"
+    },
+    {
+      "path": "/rules",
+      "title": "Rule catalogue"
+    },
+    {
+      "path": "/scanner",
+      "title": "Scanner code of conduct"
+    },
+    {
+      "path": "/guides",
+      "title": "Product guides"
+    },
+    {
+      "path": "/privacy",
+      "title": "Privacy"
+    },
+    {
+      "path": "/terms",
+      "title": "Terms"
+    },
+    {
+      "path": "/app",
+      "title": "Your apps"
+    },
+    {
+      "path": "/app/apps/new",
+      "title": "Add an app"
+    },
+    {
+      "path": "/app/apps/:id",
+      "title": "App overview"
+    },
+    {
+      "path": "/app/apps/:id/verify",
+      "title": "Verify ownership"
+    },
+    {
+      "path": "/app/apps/:id/scan",
+      "title": "New scan"
+    },
+    {
+      "path": "/app/scans/:id",
+      "title": "Scan report"
+    },
+    {
+      "path": "/app/scans/:id/requests",
+      "title": "What we sent"
+    },
+    {
+      "path": "/app/findings/:id",
+      "title": "Finding and fix"
+    },
+    {
+      "path": "/app/findings",
+      "title": "Findings"
+    },
+    {
+      "path": "/app/apps/:id/compare",
+      "title": "Compare scans"
+    },
+    {
+      "path": "/app/fixes",
+      "title": "Fixes"
+    },
+    {
+      "path": "/app/monitors",
+      "title": "Monitors"
+    },
+    {
+      "path": "/app/alerts",
+      "title": "Alerts"
+    },
+    {
+      "path": "/app/clients",
+      "title": "Clients"
+    },
+    {
+      "path": "/app/activity",
+      "title": "Activity"
+    },
+    {
+      "path": "/app/design-system",
+      "title": "Design system"
+    },
+    {
+      "path": "/app/about",
+      "title": "About Kote"
+    },
+    {
+      "path": "/admin",
+      "title": "Administration"
+    },
+    {
+      "path": "/checked/:slug",
+      "title": "Checked status"
+    },
+    {
+      "path": "/r/:token",
+      "title": "Shared report"
+    },
+    {
+      "path": "/app/settings",
+      "title": "Workspace settings"
+    },
+    {
+      "path": "/app/settings/team",
+      "title": "Team settings"
+    },
+    {
+      "path": "/app/settings/notifications",
+      "title": "Notifications"
+    },
+    {
+      "path": "/app/settings/integrations",
+      "title": "Integrations"
+    },
+    {
+      "path": "/app/settings/data",
+      "title": "Data and retention"
+    },
+    {
+      "path": "/app/settings/account",
+      "title": "Account settings"
+    },
+    {
+      "path": "/admin/rules",
+      "title": "Manage rules"
+    },
+    {
+      "path": "/admin/platforms",
+      "title": "Platform fingerprints"
+    },
+    {
+      "path": "/admin/vuln-data",
+      "title": "Advisory data"
+    },
+    {
+      "path": "/admin/abuse",
+      "title": "Abuse reports"
+    },
+    {
+      "path": "/admin/demo-apps",
+      "title": "Demo app issue switches"
+    },
+    {
+      "path": "/admin/workspaces",
+      "title": "Manage workspaces"
+    },
+    {
+      "path": "/admin/watermark",
+      "title": "Watermark settings"
+    },
+    {
+      "path": "/admin/system",
+      "title": "Queue and system"
+    },
+    {
+      "path": "/demo-apps/chai-corner/",
+      "title": "Chai Corner demo"
+    },
+    {
+      "path": "/demo-apps/tutorly/",
+      "title": "Tutorly demo"
+    }
+  ]
+}

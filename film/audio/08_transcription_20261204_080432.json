@@ -1,0 +1,22 @@
+{
+  "duration": 15,
+  "language": "eng",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 3.46,
+      "text": "Review monitors, alerts, and scan history."
+    },
+    {
+      "start": 3.46,
+      "end": 9.62,
+      "text": "Keep a dated status instead of a promise of safety, and share read-only reports with clients."
+    },
+    {
+      "start": 9.62,
+      "end": 14.62,
+      "text": "Automated checks describe what was checked, not everything that could go wrong"
+    }
+  ],
+  "full_text": "Review monitors, alerts, and scan history. Keep a dated status instead of a promise of safety, and share read-only reports with clients. Automated checks describe what was checked, not everything that could go wrong"
+}

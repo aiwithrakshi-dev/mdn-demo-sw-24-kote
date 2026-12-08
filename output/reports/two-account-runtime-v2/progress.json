@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-04T10:51:34.180Z",
+  "runStatus": "failed",
+  "phase": "finalize",
+  "checks": 17,
+  "apiCalls": 126,
+  "events": [
+    {
+      "phase": "preflight",
+      "status": "started",
+      "at": "2026-12-04T10:43:41.187Z",
+      "details": {
+        "baseUrl": "[URL_REDACTED]",
+        "scanTimeoutMs": 240000,
+        "totalTimeoutMs": 1200000,
+        "apiCallCap": 600,
+        "worker": "parent-provided; runner does not start worker"
+      }
+    },
+    {
+      "phase": "fixture",
+      "status": "started",
+      "at": "2026-12-04T10:43:44.564Z",
+      "details": {}
+    },
+    {
+      "phase": "fixture",
+      "status": "completed",
+      "at": "2026-12-04T10:44:14.404Z",
+      "details": {
+        "workspaceCount": 2,
+        "roleCount": 6,
+        "syntheticRows": true,
+        "verification": "actual-http-hash-installed; worker-proof-only-not-production-origin-proof"
+      }
+    },
+    {
+      "phase": "positive-scan",
+      "status": "started",
+      "at": "2026-12-04T10:44:16.240Z",
+      "details": {
+        "issue": "idor=true",
+        "profile": "full",
+        "consents": "all boolean true",
+        "keepTestAccounts": true
+      }
+    },
+    {
+      "phase": "scan-positive-terminal",
+      "status": "observed",
+      "at": "2026-12-04T10:45:59.532Z",
+      "details": {
+        "scanId": 60083,
+        "status": "completed",
+        "persistedRequests": 18,
+        "persistedBytes": 6560,
+        "loggedRequests": 18,
+        "loggedBytes": 6560,
+        "executed": true
+      }
+    },
+    {
+      "phase": "positive-scan",
+      "status": "completed",
+      "at": "2026-12-04T10:46:01.124Z",
+      "details": {
+        "scanId": 60083,
+        "findingId": 60498,
+        "checkedRulesIncludes": "KT-AC-002"
+      }
+    },
+    {
+      "phase": "negative-recheck",
+      "status": "started",
+      "at": "2026-12-04T10:46:09.317Z",
+      "details": {
+        "issue": "idor=false",
+        "action": "Mark fixed via phone UI"
+      }
+    },
+    {
+      "phase": "scan-negative-terminal",
+      "status": "observed",
+      "at": "2026-12-04T10:47:44.813Z",
+      "details": {
+        "scanId": 60084,
+        "status": "completed",
+        "persistedRequests": 13,
+        "persistedBytes": 4067,
+        "loggedRequests": 13,
+        "loggedBytes": 4067,
+        "executed": true
+      }
+    },
+    {
+      "phase": "negative-recheck",
+      "status": "completed",
+      "at": "2026-12-04T10:47:47.894Z",
+      "details": {
+        "scanId": 60084,
+        "fixedConfirmed": true,
+        "inputsRetained": true
+      }
+    },
+    {
+      "phase": "reopened-recheck",
+      "status": "started",
+      "at": "2026-12-04T10:47:48.808Z",
+      "details": {
+        "issue": "idor=true",
+        "action": "exact targeted recheck"
+      }
+    },
+    {
+      "phase": "scan-reopened-terminal",
+      "status": "observed",
+      "at": "2026-12-04T10:49:11.422Z",
+      "details": {
+        "scanId": 60085,
+        "status": "completed",
+        "persistedRequests": 13,
+        "persistedBytes": 4129,
+        "loggedRequests": 13,
+        "loggedBytes": 4129,
+        "executed": true
+      }
+    },
+    {
+      "phase": "reopened-recheck",
+      "status": "completed",
+      "at": "2026-12-04T10:49:13.188Z",
+      "details": {
+        "scanId": 60085,
+        "findingId": 60500,
+        "sameFingerprint": true
+      }
+    },
+    {
+      "phase": "manual-monitor",
+      "status": "started",
+      "at": "2026-12-04T10:49:13.191Z",
+      "details": {
+        "profile": "full",
+        "keepTestAccounts": true
+      }
+    },
+    {
+      "phase": "scan-monitor-terminal",
+      "status": "observed",
+      "at": "2026-12-04T10:51:00.076Z",
+      "details": {
+        "scanId": 60086,
+        "status": "completed",
+        "persistedRequests": 18,
+        "persistedBytes": 6560,
+        "loggedRequests": 18,
+        "loggedBytes": 6560,
+        "executed": true
+      }
+    },
+    {
+      "phase": "manual-monitor",
+      "status": "completed",
+      "at": "2026-12-04T10:51:01.879Z",
+      "details": {
+        "scanId": 60086,
+        "nativeCadenceProof": false
+      }
+    },
+    {
+      "phase": "finalize",
+      "status": "failed",
+      "at": "2026-12-04T10:51:34.180Z",
+      "details": {
+        "fixtureCleaned": true,
+        "globalIssueRestored": true,
+        "protectedSnapshotRestored": true
+      }
+    }
+  ]
+}

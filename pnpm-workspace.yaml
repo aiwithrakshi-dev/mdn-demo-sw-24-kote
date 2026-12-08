@@ -1,0 +1,17 @@
+# Kote · Design & developed by mydesignnexus — https://www.mydesignnexus.in/
+packages:
+  - .
+  - client
+  - server
+  - film
+  - shared
+  - scanner
+  - examples
+patchedDependencies:
+  wouter@3.7.1: patches/wouter@3.7.1.patch
+overrides:
+  tailwindcss>nanoid: 3.3.7
+onlyBuiltDependencies:
+  - '@tailwindcss/oxide'
+  - esbuild
+  - ffmpeg-static

@@ -1,0 +1,70 @@
+{
+  "scope": "Actual emitted production static-import graph for /app and incremental lazy FortScene after the already-loaded root; emitted classic bootstrap scripts counted separately. Build bytes only, not browser/Lighthouse/runtime evidence.",
+  "initial": [
+    {
+      "asset": "assets/Workspace-IdVJHOSW.js",
+      "bytes": 61266,
+      "gzipBytes": 13079,
+      "gzipKB": 13.079,
+      "staticImports": [
+        "./index-J1IoKciq.js",
+        "./WorkspaceData-4CU2Z357.js",
+        "./useMutation-CMpg5xxe.js"
+      ]
+    },
+    {
+      "asset": "assets/useMutation-CMpg5xxe.js",
+      "bytes": 2237,
+      "gzipBytes": 953,
+      "gzipKB": 0.953,
+      "staticImports": [
+        "./index-J1IoKciq.js"
+      ]
+    },
+    {
+      "asset": "assets/index-J1IoKciq.js",
+      "bytes": 591995,
+      "gzipBytes": 193412,
+      "gzipKB": 193.412,
+      "staticImports": []
+    },
+    {
+      "asset": "assets/WorkspaceData-4CU2Z357.js",
+      "bytes": 2507,
+      "gzipBytes": 1285,
+      "gzipKB": 1.285,
+      "staticImports": [
+        "./index-J1IoKciq.js"
+      ]
+    }
+  ],
+  "bootstrap": [
+    {
+      "asset": "api/platform/config.js",
+      "bytes": 259,
+      "gzipBytes": 232
+    }
+  ],
+  "fort": [
+    {
+      "asset": "assets/FortScene-BqGopY7u.js",
+      "bytes": 737838,
+      "gzipBytes": 198261,
+      "gzipKB": 198.261,
+      "staticImports": [
+        "./index-J1IoKciq.js"
+      ]
+    }
+  ],
+  "appGraphGzipBytes": 208729,
+  "appIncludingBootstrapGzipBytes": 208961,
+  "fortIncrementalGzipBytes": 198261,
+  "budgetBytes": {
+    "app": 240000,
+    "fort": 200000
+  },
+  "pass": {
+    "app": true,
+    "fort": true
+  }
+}

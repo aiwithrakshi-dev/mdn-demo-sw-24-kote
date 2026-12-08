@@ -1,0 +1,22 @@
+{
+  "duration": 14.8,
+  "language": "eng",
+  "segments": [
+    {
+      "start": 0.52,
+      "end": 3.84,
+      "text": "A key in browser code is visible to visitors."
+    },
+    {
+      "start": 3.84,
+      "end": 9.2,
+      "text": "Read the finding, inspect its location, and review masked evidence."
+    },
+    {
+      "start": 9.2,
+      "end": 14.56,
+      "text": "Rotate the key with its provider first, then move the capability server-side"
+    }
+  ],
+  "full_text": "A key in browser code is visible to visitors. Read the finding, inspect its location, and review masked evidence. Rotate the key with its provider first, then move the capability server-side"
+}

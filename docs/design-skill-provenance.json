@@ -1,0 +1,1114 @@
+{
+  "revision": "3445f2e641c93c79924e07f7352b37cc56c2a014",
+  "repo": "/home/ubuntu/design-skills",
+  "requiredCount": 69,
+  "availableCount": 69,
+  "accountInstallationConfirmed": false,
+  "thirdPartyScriptsExecuted": false,
+  "rows": [
+    {
+      "name": "ux-design-from-scratch",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ux-product/skills/ux-design-from-scratch/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ux-product/skills/ux-design-from-scratch"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ux-product/skills/ux-design-from-scratch"
+      ]
+    },
+    {
+      "name": "ux-color",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ux-product/skills/ux-color/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ux-product/skills/ux-color"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ux-product/skills/ux-color"
+      ]
+    },
+    {
+      "name": "ux-typography",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ux-product/skills/ux-typography/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ux-product/skills/ux-typography"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ux-product/skills/ux-typography"
+      ]
+    },
+    {
+      "name": "ux-layout-spacing-grids",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ux-product/skills/ux-layout-spacing-grids/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ux-product/skills/ux-layout-spacing-grids"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ux-product/skills/ux-layout-spacing-grids"
+      ]
+    },
+    {
+      "name": "ux-iconography",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ux-product/skills/ux-iconography/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ux-product/skills/ux-iconography"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ux-product/skills/ux-iconography"
+      ]
+    },
+    {
+      "name": "design-taste-frontend",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-design-taste/skills/design-taste-frontend/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-design-taste/skills/design-taste-frontend"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-design-taste/skills/design-taste-frontend"
+      ]
+    },
+    {
+      "name": "no-ai-design-slop",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-mengto-collection/skills/no-ai-design-slop/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-mengto-collection/skills/no-ai-design-slop"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-mengto-collection/skills/no-ai-design-slop"
+      ]
+    },
+    {
+      "name": "beautiful-shadows",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-mengto-collection/skills/beautiful-shadows/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-mengto-collection/skills/beautiful-shadows"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-mengto-collection/skills/beautiful-shadows"
+      ]
+    },
+    {
+      "name": "gsap-core",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-gsap/skills/gsap-core/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-gsap/skills/gsap-core"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-gsap/skills/gsap-core"
+      ]
+    },
+    {
+      "name": "gsap-react",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-gsap/skills/gsap-react/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-gsap/skills/gsap-react"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-gsap/skills/gsap-react"
+      ]
+    },
+    {
+      "name": "gsap-timeline",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-gsap/skills/gsap-timeline/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-gsap/skills/gsap-timeline"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-gsap/skills/gsap-timeline"
+      ]
+    },
+    {
+      "name": "gsap-scrolltrigger",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-gsap/skills/gsap-scrolltrigger/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-gsap/skills/gsap-scrolltrigger"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-gsap/skills/gsap-scrolltrigger"
+      ]
+    },
+    {
+      "name": "gsap-plugins",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-gsap/skills/gsap-plugins/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-gsap/skills/gsap-plugins"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-gsap/skills/gsap-plugins"
+      ]
+    },
+    {
+      "name": "gsap-utils",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-gsap/skills/gsap-utils/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-gsap/skills/gsap-utils"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-gsap/skills/gsap-utils"
+      ]
+    },
+    {
+      "name": "gsap-performance",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-gsap/skills/gsap-performance/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-gsap/skills/gsap-performance"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-gsap/skills/gsap-performance"
+      ]
+    },
+    {
+      "name": "animation-systems",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-mengto-collection/skills/animation-systems/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-mengto-collection/skills/animation-systems"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-mengto-collection/skills/animation-systems"
+      ]
+    },
+    {
+      "name": "cinematic-gsap-lenis-motion-system",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-mengto-collection/skills/cinematic-gsap-lenis-motion-system/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-mengto-collection/skills/cinematic-gsap-lenis-motion-system"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-mengto-collection/skills/cinematic-gsap-lenis-motion-system"
+      ]
+    },
+    {
+      "name": "gsap-scrolltrigger-storytelling",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-mengto-collection/skills/gsap-scrolltrigger-storytelling/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-mengto-collection/skills/gsap-scrolltrigger-storytelling"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-mengto-collection/skills/gsap-scrolltrigger-storytelling"
+      ]
+    },
+    {
+      "name": "masked-reveal",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-mengto-collection/skills/masked-reveal/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-mengto-collection/skills/masked-reveal"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-mengto-collection/skills/masked-reveal"
+      ]
+    },
+    {
+      "name": "3d-feature-objects",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-mengto-collection/skills/3d-feature-objects/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-mengto-collection/skills/3d-feature-objects"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-mengto-collection/skills/3d-feature-objects"
+      ]
+    },
+    {
+      "name": "build-threejs-scroll-worlds",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-mengto-collection/skills/build-threejs-scroll-worlds/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-mengto-collection/skills/build-threejs-scroll-worlds"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-mengto-collection/skills/build-threejs-scroll-worlds"
+      ]
+    },
+    {
+      "name": "optimize-web-animations",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-mengto-collection/skills/optimize-web-animations/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-mengto-collection/skills/optimize-web-animations"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-mengto-collection/skills/optimize-web-animations"
+      ]
+    },
+    {
+      "name": "emil-design-eng",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-emil-motion/skills/emil-design-eng/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-emil-motion/skills/emil-design-eng"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-emil-motion/skills/emil-design-eng"
+      ]
+    },
+    {
+      "name": "animation-performance",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-emil-motion/skills/animation-performance/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-emil-motion/skills/animation-performance"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-emil-motion/skills/animation-performance"
+      ]
+    },
+    {
+      "name": "choreograph",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-emil-motion/skills/choreograph/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-emil-motion/skills/choreograph"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-emil-motion/skills/choreograph"
+      ]
+    },
+    {
+      "name": "remove-animations",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-emil-motion/skills/remove-animations/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-emil-motion/skills/remove-animations"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-emil-motion/skills/remove-animations"
+      ]
+    },
+    {
+      "name": "ux-login-signup",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ux-product/skills/ux-login-signup/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ux-product/skills/ux-login-signup"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ux-product/skills/ux-login-signup"
+      ]
+    },
+    {
+      "name": "ux-onboarding",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ux-product/skills/ux-onboarding/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ux-product/skills/ux-onboarding"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ux-product/skills/ux-onboarding"
+      ]
+    },
+    {
+      "name": "ux-dashboard",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ux-product/skills/ux-dashboard/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ux-product/skills/ux-dashboard"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ux-product/skills/ux-dashboard"
+      ]
+    },
+    {
+      "name": "ux-tables",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ux-product/skills/ux-tables/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ux-product/skills/ux-tables"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ux-product/skills/ux-tables"
+      ]
+    },
+    {
+      "name": "ux-cards",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ux-product/skills/ux-cards/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ux-product/skills/ux-cards"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ux-product/skills/ux-cards"
+      ]
+    },
+    {
+      "name": "ux-inputs-and-forms",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ux-product/skills/ux-inputs-and-forms/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ux-product/skills/ux-inputs-and-forms"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ux-product/skills/ux-inputs-and-forms"
+      ]
+    },
+    {
+      "name": "ux-selection-controls",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ux-product/skills/ux-selection-controls/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ux-product/skills/ux-selection-controls"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ux-product/skills/ux-selection-controls"
+      ]
+    },
+    {
+      "name": "ux-buttons",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ux-product/skills/ux-buttons/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ux-product/skills/ux-buttons"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ux-product/skills/ux-buttons"
+      ]
+    },
+    {
+      "name": "ux-navigation",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ux-product/skills/ux-navigation/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ux-product/skills/ux-navigation"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ux-product/skills/ux-navigation"
+      ]
+    },
+    {
+      "name": "ux-menus",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ux-product/skills/ux-menus/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ux-product/skills/ux-menus"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ux-product/skills/ux-menus"
+      ]
+    },
+    {
+      "name": "ux-search",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ux-product/skills/ux-search/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ux-product/skills/ux-search"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ux-product/skills/ux-search"
+      ]
+    },
+    {
+      "name": "ux-modals-and-dialogs",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ux-product/skills/ux-modals-and-dialogs/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ux-product/skills/ux-modals-and-dialogs"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Read in full: contextual PasswordStepUp purpose, cancel/exit, no optimistic Fixed, and keyboard/focus evidence boundary.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ux-product/skills/ux-modals-and-dialogs"
+      ]
+    },
+    {
+      "name": "ux-tooltips",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ux-product/skills/ux-tooltips/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ux-product/skills/ux-tooltips"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ux-product/skills/ux-tooltips"
+      ]
+    },
+    {
+      "name": "ux-empty-states",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ux-product/skills/ux-empty-states/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ux-product/skills/ux-empty-states"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ux-product/skills/ux-empty-states"
+      ]
+    },
+    {
+      "name": "ux-loaders-and-progress",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ux-product/skills/ux-loaders-and-progress/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ux-product/skills/ux-loaders-and-progress"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ux-product/skills/ux-loaders-and-progress"
+      ]
+    },
+    {
+      "name": "ux-error-recovery",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ux-product/skills/ux-error-recovery/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ux-product/skills/ux-error-recovery"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ux-product/skills/ux-error-recovery"
+      ]
+    },
+    {
+      "name": "ux-notifications-and-toasts",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ux-product/skills/ux-notifications-and-toasts/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ux-product/skills/ux-notifications-and-toasts"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ux-product/skills/ux-notifications-and-toasts"
+      ]
+    },
+    {
+      "name": "ux-activity-feed",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ux-product/skills/ux-activity-feed/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ux-product/skills/ux-activity-feed"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ux-product/skills/ux-activity-feed"
+      ]
+    },
+    {
+      "name": "ux-settings",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ux-product/skills/ux-settings/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ux-product/skills/ux-settings"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ux-product/skills/ux-settings"
+      ]
+    },
+    {
+      "name": "ux-microcopy",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ux-product/skills/ux-microcopy/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ux-product/skills/ux-microcopy"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ux-product/skills/ux-microcopy"
+      ]
+    },
+    {
+      "name": "ux-contact-support",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ux-product/skills/ux-contact-support/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ux-product/skills/ux-contact-support"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ux-product/skills/ux-contact-support"
+      ]
+    },
+    {
+      "name": "ux-landing-page",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ux-product/skills/ux-landing-page/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ux-product/skills/ux-landing-page"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ux-product/skills/ux-landing-page"
+      ]
+    },
+    {
+      "name": "product-proof-saas",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-mengto-collection/skills/product-proof-saas/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-mengto-collection/skills/product-proof-saas"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-mengto-collection/skills/product-proof-saas"
+      ]
+    },
+    {
+      "name": "ux-heuristics-audit",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ux-product/skills/ux-heuristics-audit/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ux-product/skills/ux-heuristics-audit"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ux-product/skills/ux-heuristics-audit"
+      ]
+    },
+    {
+      "name": "ux-accessibility-audit",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ux-product/skills/ux-accessibility-audit/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ux-product/skills/ux-accessibility-audit"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Read in full: keep keyboard/screen-reader/manual gaps explicit; axe is only partial evidence. User requires WCAG 2.2 AA, stronger than this skill's default 2.1 AA.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ux-product/skills/ux-accessibility-audit"
+      ]
+    },
+    {
+      "name": "ux-aesthetics-audit",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ux-product/skills/ux-aesthetics-audit/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ux-product/skills/ux-aesthetics-audit"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ux-product/skills/ux-aesthetics-audit"
+      ]
+    },
+    {
+      "name": "ux-mobile-responsiveness-audit",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ux-product/skills/ux-mobile-responsiveness-audit/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ux-product/skills/ux-mobile-responsiveness-audit"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Read in full: phone recheck capture, touch/reflow measurements, and all-seven-viewport acceptance retained; exact 15px user type token overrides the skill's 16px preference.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ux-product/skills/ux-mobile-responsiveness-audit"
+      ]
+    },
+    {
+      "name": "ux-microcopy-audit",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ux-product/skills/ux-microcopy-audit/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ux-product/skills/ux-microcopy-audit"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ux-product/skills/ux-microcopy-audit"
+      ]
+    },
+    {
+      "name": "ux-information-architecture-audit",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ux-product/skills/ux-information-architecture-audit/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ux-product/skills/ux-information-architecture-audit"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ux-product/skills/ux-information-architecture-audit"
+      ]
+    },
+    {
+      "name": "ux-dark-patterns-audit",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ux-product/skills/ux-dark-patterns-audit/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ux-product/skills/ux-dark-patterns-audit"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ux-product/skills/ux-dark-patterns-audit"
+      ]
+    },
+    {
+      "name": "ux-design-review",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ux-product/skills/ux-design-review/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ux-product/skills/ux-design-review"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ux-product/skills/ux-design-review"
+      ]
+    },
+    {
+      "name": "web-interface-guidelines",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-interface-guidelines/skills/web-interface-guidelines/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-interface-guidelines/skills/web-interface-guidelines"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-interface-guidelines/skills/web-interface-guidelines"
+      ]
+    },
+    {
+      "name": "improve-ui",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ui-polish/skills/improve-ui/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ui-polish/skills/improve-ui"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ui-polish/skills/improve-ui"
+      ]
+    },
+    {
+      "name": "baseline-ui",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ui-polish/skills/baseline-ui/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ui-polish/skills/baseline-ui"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ui-polish/skills/baseline-ui"
+      ]
+    },
+    {
+      "name": "fixing-accessibility",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ui-polish/skills/fixing-accessibility/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ui-polish/skills/fixing-accessibility"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ui-polish/skills/fixing-accessibility"
+      ]
+    },
+    {
+      "name": "fixing-metadata",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ui-polish/skills/fixing-metadata/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ui-polish/skills/fixing-metadata"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ui-polish/skills/fixing-metadata"
+      ]
+    },
+    {
+      "name": "fixing-motion-performance",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-ui-polish/skills/fixing-motion-performance/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-ui-polish/skills/fixing-motion-performance"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-ui-polish/skills/fixing-motion-performance"
+      ]
+    },
+    {
+      "name": "break-ui",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-emil-motion/skills/break-ui/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-emil-motion/skills/break-ui"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-emil-motion/skills/break-ui"
+      ]
+    },
+    {
+      "name": "audit-ai-design-slop",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-mengto-collection/skills/audit-ai-design-slop/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-mengto-collection/skills/audit-ai-design-slop"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-mengto-collection/skills/audit-ai-design-slop"
+      ]
+    },
+    {
+      "name": "stitched-full-page-capture",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-mengto-collection/skills/stitched-full-page-capture/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-mengto-collection/skills/stitched-full-page-capture"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-mengto-collection/skills/stitched-full-page-capture"
+      ]
+    },
+    {
+      "name": "workflow-score-to-target",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-mengto-collection/skills/workflow-score-to-target/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-mengto-collection/skills/workflow-score-to-target"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Local availability verified. Individual application/read receipt is not reconstructed from earlier sessions; phase-specific use/review remains to be recorded.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-mengto-collection/skills/workflow-score-to-target"
+      ]
+    },
+    {
+      "name": "audit-verify-explain-grade-5",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-mengto-collection/skills/audit-verify-explain-grade-5/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-mengto-collection/skills/audit-verify-explain-grade-5"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Read in full: distinguish fixtures, real managed-worker runs, withdrawn proofs, graph measurements, and deployed acceptance in progress reports.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-mengto-collection/skills/audit-verify-explain-grade-5"
+      ]
+    },
+    {
+      "name": "iterate-until-verified",
+      "localPaths": [
+        "/home/ubuntu/design-skills/plugins/website-dev-mengto-collection/skills/iterate-until-verified/SKILL.md"
+      ],
+      "repositoryFolders": [
+        "plugins/website-dev-mengto-collection/skills/iterate-until-verified"
+      ],
+      "localAvailability": "present",
+      "accountInstalled": false,
+      "accountInstallationStatus": "NOT CONFIRMED — local clone is not a Manus Skills-page import",
+      "verifiedUse": "Read in full: original sections/gates retained; coupled ownership/recheck repairs and independent callback/3D work rechecked; film remains gated.",
+      "importUrls": [
+        "https://github.com/aiwithrakshi-dev/claude-design-skills/tree/main/plugins/website-dev-mengto-collection/skills/iterate-until-verified"
+      ]
+    }
+  ]
+}

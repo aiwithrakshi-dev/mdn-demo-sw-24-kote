@@ -1,0 +1,22 @@
+{
+  "duration": 14.6,
+  "language": "eng",
+  "segments": [
+    {
+      "start": 0.36,
+      "end": 4.66,
+      "text": "An admin button can be hidden while its endpoint remains open."
+    },
+    {
+      "start": 4.66,
+      "end": 9.5,
+      "text": "Inspect the unauthenticated response and the evidence behind the finding."
+    },
+    {
+      "start": 9.5,
+      "end": 14.34,
+      "text": "Optional account checks need an owner's permission, not a guess"
+    }
+  ],
+  "full_text": "An admin button can be hidden while its endpoint remains open. Inspect the unauthenticated response and the evidence behind the finding. Optional account checks need an owner's permission, not a guess"
+}

@@ -1,0 +1,11 @@
+{
+  "preparedAt": "2026-12-04T08:17:32.986Z",
+  "timeline": "timeline.json",
+  "captions": "captions.en.vtt",
+  "chapters": "chapters.vtt",
+  "transcript": "transcript.md",
+  "warnings": [
+    "03: ASR/script mismatch (forms vs form)"
+  ],
+  "render": "PAUSED_UNTIL_AUDIT_READY"
+}

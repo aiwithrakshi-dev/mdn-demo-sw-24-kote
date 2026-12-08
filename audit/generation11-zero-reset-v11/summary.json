@@ -1,0 +1,26 @@
+{
+  "scope": "Shared zero-reset affected A-01/A-07 quick/state capture; before the later close-icon visual follow-up",
+  "captures": 30,
+  "failedCaptures": 26,
+  "notExamined": 0,
+  "counts": {
+    "touch": 0,
+    "clipping": 0,
+    "overlap": 64,
+    "floatingOverlap": 12,
+    "offscreenFixed": 0,
+    "obscuredFocus": 0,
+    "outside": 0,
+    "axe": 0,
+    "apiErrors": 0
+  },
+  "overflowCaptures": 0,
+  "flaggedCapturesByErrorCode": {
+    "INTERACTIVE_OVERLAP": 12,
+    "STICKY_OR_FLOATING_COVERAGE": 12,
+    "NON_TOKEN_COLOR": 26,
+    "LONG_TASK_OVER_50MS": 14,
+    "CLS_OVER_BUDGET": 4
+  },
+  "executedScannerProof": false
+}

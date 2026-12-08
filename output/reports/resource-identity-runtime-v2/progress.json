@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "source": "Kote · Design & developed by mydesignnexus — https://www.mydesignnexus.in/",
+  "generatedAt": "2026-12-04T11:15:14.471Z",
+  "runStatus": "passed",
+  "phase": "complete",
+  "checks": 21,
+  "apiCalls": 21,
+  "events": [
+    {
+      "phase": "preflight",
+      "status": "started",
+      "at": "2026-12-04T11:13:59.360Z",
+      "details": {
+        "baseUrl": "[URL_REDACTED]",
+        "reportDirectory": "/home/ubuntu/koteapp/output/reports/resource-identity-runtime-v2"
+      }
+    },
+    {
+      "phase": "preflight",
+      "status": "metadata-snapshot-captured",
+      "at": "2026-12-04T11:14:04.349Z",
+      "details": {
+        "tableCount": 13,
+        "selectedRows": 872
+      }
+    },
+    {
+      "phase": "fixture",
+      "status": "created",
+      "at": "2026-12-04T11:14:26.989Z",
+      "details": {
+        "fixtureId": "20261204111414-026b2ef8d3",
+        "workspaceCount": 2,
+        "appCount": 2,
+        "syntheticScanCount": 2,
+        "syntheticFindingCount": 2
+      }
+    },
+    {
+      "phase": "workspace-identity",
+      "status": "passed",
+      "at": "2026-12-04T11:14:31.145Z",
+      "details": {}
+    },
+    {
+      "phase": "test-account-delete",
+      "status": "passed",
+      "at": "2026-12-04T11:14:50.516Z",
+      "details": {}
+    },
+    {
+      "phase": "monitor-creation",
+      "status": "passed",
+      "at": "2026-12-04T11:14:53.680Z",
+      "details": {}
+    },
+    {
+      "phase": "cleanup",
+      "status": "started",
+      "at": "2026-12-04T11:14:53.681Z",
+      "details": {}
+    },
+    {
+      "phase": "cleanup",
+      "status": "passed",
+      "at": "2026-12-04T11:15:07.696Z",
+      "details": {
+        "fixtureRowsAbsent": true,
+        "cleanupErrorCount": 0
+      }
+    },
+    {
+      "phase": "complete",
+      "status": "passed",
+      "at": "2026-12-04T11:15:14.471Z",
+      "details": {
+        "elapsedMs": 75114
+      }
+    }
+  ]
+}

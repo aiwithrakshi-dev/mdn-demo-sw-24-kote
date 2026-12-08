@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-04T10:40:34.534Z",
+  "runStatus": "failed",
+  "phase": "finalize",
+  "checks": 4,
+  "apiCalls": 39,
+  "events": [
+    {
+      "phase": "preflight",
+      "status": "started",
+      "at": "2026-12-04T10:37:59.172Z",
+      "details": {
+        "baseUrl": "[URL_REDACTED]",
+        "scanTimeoutMs": 240000,
+        "totalTimeoutMs": 1200000,
+        "apiCallCap": 600,
+        "worker": "parent-provided; runner does not start worker"
+      }
+    },
+    {
+      "phase": "fixture",
+      "status": "started",
+      "at": "2026-12-04T10:38:02.743Z",
+      "details": {}
+    },
+    {
+      "phase": "fixture",
+      "status": "completed",
+      "at": "2026-12-04T10:38:32.537Z",
+      "details": {
+        "workspaceCount": 2,
+        "roleCount": 6,
+        "syntheticRows": true,
+        "verification": "actual-http-hash-installed; worker-proof-only-not-production-origin-proof"
+      }
+    },
+    {
+      "phase": "positive-scan",
+      "status": "started",
+      "at": "2026-12-04T10:38:34.361Z",
+      "details": {
+        "issue": "idor=true",
+        "profile": "full",
+        "consents": "all boolean true",
+        "keepTestAccounts": true
+      }
+    },
+    {
+      "phase": "finalize",
+      "status": "failed",
+      "at": "2026-12-04T10:40:34.534Z",
+      "details": {
+        "fixtureCleaned": true,
+        "globalIssueRestored": true,
+        "protectedSnapshotRestored": true
+      }
+    }
+  ]
+}

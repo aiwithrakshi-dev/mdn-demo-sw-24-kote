@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "source": "Kote · Design & developed by mydesignnexus — https://www.mydesignnexus.in/",
+  "generatedAt": "2026-12-04T11:08:08.335Z",
+  "runStatus": "passed",
+  "phase": "cleanup",
+  "checks": 2,
+  "apiCalls": 3,
+  "events": [
+    {
+      "phase": "preflight",
+      "status": "started",
+      "at": "2026-12-04T11:07:24.151Z",
+      "details": {
+        "baseUrl": "[URL_REDACTED]",
+        "reportDirectory": "/home/ubuntu/koteapp/output/reports/resource-identity-runtime-v1"
+      }
+    },
+    {
+      "phase": "preflight",
+      "status": "metadata-snapshot-captured",
+      "at": "2026-12-04T11:07:28.673Z",
+      "details": {
+        "tableCount": 13,
+        "selectedRows": 872
+      }
+    },
+    {
+      "phase": "fixture",
+      "status": "created",
+      "at": "2026-12-04T11:07:53.061Z",
+      "details": {
+        "fixtureId": "20261204110739-d7cf678560",
+        "workspaceCount": 2,
+        "appCount": 2,
+        "syntheticScanCount": 2,
+        "syntheticFindingCount": 2
+      }
+    },
+    {
+      "phase": "cleanup",
+      "status": "started",
+      "at": "2026-12-04T11:07:55.363Z",
+      "details": {}
+    },
+    {
+      "phase": "cleanup",
+      "status": "passed",
+      "at": "2026-12-04T11:08:08.335Z",
+      "details": {
+        "fixtureRowsAbsent": true,
+        "cleanupErrorCount": 0
+      }
+    }
+  ]
+}

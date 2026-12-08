@@ -1,0 +1,22 @@
+{
+  "duration": 12.44,
+  "language": "eng",
+  "segments": [
+    {
+      "start": 0.32,
+      "end": 4.56,
+      "text": "Watch read-only checks move through bundles, headers, and access."
+    },
+    {
+      "start": 4.56,
+      "end": 8.92,
+      "text": "Open the request log to see every URL and its purpose."
+    },
+    {
+      "start": 8.92,
+      "end": 12.12,
+      "text": "No attack payloads, no form submitted"
+    }
+  ],
+  "full_text": "Watch read-only checks move through bundles, headers, and access. Open the request log to see every URL and its purpose. No attack payloads, no form submitted"
+}

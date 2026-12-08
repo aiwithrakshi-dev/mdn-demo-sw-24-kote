@@ -1,0 +1,217 @@
+{
+  "sourceHeader": "Kote · Design & developed by mydesignnexus — https://www.mydesignnexus.in/",
+  "runId": "e158630e-9296-4a2f-8336-fa4f60fa817b",
+  "generatedAt": "2026-12-04T09:44:13.510Z",
+  "baseUrl": "http://127.0.0.1:3000",
+  "databaseBacked": true,
+  "serverRestarted": false,
+  "scannerStarted": false,
+  "queueWorkerStarted": false,
+  "newScanStarted": false,
+  "fixture": {
+    "userId": 150034,
+    "workspaceId": 150008,
+    "appId": 150008,
+    "scanId": 60071,
+    "shareIds": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "syntheticReport": true,
+    "executedEvidence": false
+  },
+  "baselineProtected": {
+    "users": {
+      "count": 6,
+      "fingerprint": "1248d94dfa56d52a12b6d9e95ca8ae45ead7e1956aa08e06f962d104e045246d"
+    },
+    "workspaces": {
+      "count": 2,
+      "fingerprint": "2577c6ccbe75d9664ab60504f8ffe169de0e134a6928f08faf38d17b217cbc6d"
+    },
+    "rules": {
+      "count": 7,
+      "fingerprint": "69457cb1ed3618f4ce095defb3a1d1ba160ee2199189cf1d8105a638f9efdf17"
+    },
+    "demoWorkspaceLinks": {
+      "count": 4,
+      "fingerprint": "a593f192a71c1e7c9dc989a1ef492c83a002e69f16299cbd0c6be731f5f62fd1"
+    },
+    "outboxMetadata": {
+      "count": 0,
+      "fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "abuseReports": {
+      "count": 0,
+      "fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  },
+  "outboxFormatCounts": [],
+  "outboxFormatCountsAfter": [],
+  "outboxUnchanged": true,
+  "cleanupErrors": 0,
+  "fatalError": null,
+  "strictExit": true,
+  "checks": [
+    {
+      "name": "server_ready_before_tests",
+      "status": "pass",
+      "durationMs": 121,
+      "details": {
+        "status": 200,
+        "ready": true
+      }
+    },
+    {
+      "name": "fresh_synthetic_fixture_created",
+      "status": "pass",
+      "durationMs": 4913,
+      "details": {
+        "workspaceId": 150008,
+        "userId": 150034,
+        "appId": 150008,
+        "scanId": 60071,
+        "shareCount": 4
+      }
+    },
+    {
+      "name": "malformed_json_returns_400",
+      "status": "pass",
+      "durationMs": 13,
+      "details": {
+        "status": 400,
+        "code": "VALIDATION_ERROR"
+      }
+    },
+    {
+      "name": "server_ready_after_malformed_json",
+      "status": "pass",
+      "durationMs": 9,
+      "details": {
+        "status": 200,
+        "ready": true
+      }
+    },
+    {
+      "name": "invalid_zod_body_returns_400",
+      "status": "pass",
+      "durationMs": 5,
+      "details": {
+        "status": 400,
+        "code": "VALIDATION_ERROR"
+      }
+    },
+    {
+      "name": "server_ready_after_invalid_zod_body",
+      "status": "pass",
+      "durationMs": 4,
+      "details": {
+        "status": 200,
+        "ready": true
+      }
+    },
+    {
+      "name": "excessive_body_returns_413",
+      "status": "pass",
+      "durationMs": 11,
+      "details": {
+        "status": 413,
+        "code": "PAYLOAD_TOO_LARGE",
+        "bodyBytes": 1100000
+      }
+    },
+    {
+      "name": "server_ready_after_excessive_body",
+      "status": "pass",
+      "durationMs": 2,
+      "details": {
+        "status": 200,
+        "ready": true
+      }
+    },
+    {
+      "name": "active_synthetic_report_is_retrievable_and_marked_unexecuted",
+      "status": "pass",
+      "durationMs": 884,
+      "details": {
+        "status": 200,
+        "syntheticFixture": true,
+        "executed": false,
+        "cacheControl": "no-store",
+        "referrerPolicy": "no-referrer"
+      }
+    },
+    {
+      "name": "missing_password_returns_404_without_consuming_attempt",
+      "status": "pass",
+      "durationMs": 439,
+      "details": {
+        "status": 404,
+        "code": "NOT_FOUND",
+        "failedAttempts": 0,
+        "locked": false
+      }
+    },
+    {
+      "name": "five_concurrent_wrong_attempts_create_durable_lock",
+      "status": "pass",
+      "durationMs": 3526,
+      "details": {
+        "responses": 5,
+        "allGeneric404": true,
+        "failedAttempts": 5,
+        "locked": true
+      }
+    },
+    {
+      "name": "correct_password_is_denied_while_link_locked",
+      "status": "pass",
+      "durationMs": 451,
+      "details": {
+        "status": 404,
+        "code": "NOT_FOUND",
+        "failedAttempts": 5,
+        "locked": true
+      }
+    },
+    {
+      "name": "expired_share_denies_access",
+      "status": "pass",
+      "durationMs": 219,
+      "details": {
+        "status": 404,
+        "code": "NOT_FOUND"
+      }
+    },
+    {
+      "name": "revoked_share_denies_access",
+      "status": "pass",
+      "durationMs": 219,
+      "details": {
+        "status": 404,
+        "code": "NOT_FOUND"
+      }
+    },
+    {
+      "name": "server_ready_after_privacy_checks",
+      "status": "pass",
+      "durationMs": 2,
+      "details": {
+        "status": 200,
+        "ready": true
+      }
+    },
+    {
+      "name": "fresh_fixture_cleanup_completed",
+      "status": "pass",
+      "durationMs": 0
+    },
+    {
+      "name": "unrelated_data_unchanged_and_fixture_absent",
+      "status": "pass",
+      "durationMs": 1748
+    }
+  ]
+}

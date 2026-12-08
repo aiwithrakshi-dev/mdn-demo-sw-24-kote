@@ -1,0 +1,42 @@
+/*!
+ * Kote · Design & developed by mydesignnexus — https://www.mydesignnexus.in/
+ * mydesignnexus
+ */
+
+:root {
+  --film-bg: var(--bg);
+  --film-surface: var(--surface);
+  --film-surface-2: var(--surface-2);
+  --film-line: var(--line);
+  --film-ink: var(--ink);
+  --film-ink-2: var(--ink-2);
+  --film-primary: var(--primary);
+  --film-on-primary: var(--on-primary);
+  --film-dark-bg: #101214;
+  --film-dark-surface: #181B1E;
+  --film-dark-primary: #4FC3CF;
+  --film-badge: #06454C;
+  --film-circle-teal: #D8ECEA;
+  --film-circle-limestone: #E7E1D5;
+  --film-font-logo: 44px;
+  --film-font-logo-large: 60px;
+  --film-font-counter: 20px;
+  --film-font-eyebrow: 15px;
+  --film-font-display: 68px;
+  --film-font-subline: 30px;
+  --film-font-chip: 16px;
+  --film-font-url: 13px;
+  --film-font-callout: 24px;
+  --film-font-callout-sub: 17px;
+  --film-font-feature: 50px;
+  --film-font-bullet: 26px;
+  --film-font-check: 18px;
+  --film-font-highlight: 20px;
+  --film-font-outro: 52px;
+  --film-font-contact: 30px;
+  --film-font-credit: 24px;
+  --film-font-badge: 20px;
+  --film-font-badge-small: 14px;
+  --sans: var(--font-sans);
+  --mono: var(--font-mono);
+}

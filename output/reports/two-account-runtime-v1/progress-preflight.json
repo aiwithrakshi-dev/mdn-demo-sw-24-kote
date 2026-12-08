@@ -1,0 +1,12 @@
+{
+  "phase": "preflight",
+  "status": "started",
+  "at": "2026-12-04T10:37:59.172Z",
+  "details": {
+    "baseUrl": "[URL_REDACTED]",
+    "scanTimeoutMs": 240000,
+    "totalTimeoutMs": 1200000,
+    "apiCallCap": 600,
+    "worker": "parent-provided; runner does not start worker"
+  }
+}

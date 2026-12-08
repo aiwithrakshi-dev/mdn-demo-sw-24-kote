@@ -1,0 +1,38 @@
+{
+  "checks": [
+    {
+      "name": "poster-first-no-lazy-WebGL",
+      "status": "pass",
+      "details": {
+        "posterFirst": true,
+        "canvasBeforeOptIn": false
+      }
+    },
+    {
+      "name": "real-R3F-instanced-fort-light",
+      "status": "fail",
+      "error": "locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.fort-preview canvas') to be visible\u001b[22m\n"
+    },
+    {
+      "name": "native-pointer-drag-rotates-live-scene",
+      "status": "fail",
+      "error": "locator.boundingBox: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.fort-preview canvas')\u001b[22m\n"
+    },
+    {
+      "name": "theme-remount-updates-token-materials",
+      "status": "fail",
+      "error": "DARK_REMOUNT_BLANK"
+    },
+    {
+      "name": "resize-and-poster-toggle-remount",
+      "status": "fail",
+      "error": "CANVAS_RESIZE_FAILED"
+    },
+    {
+      "name": "offscreen-unmount-and-visible-remount",
+      "status": "fail",
+      "error": "locator.waitFor: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.fort-preview canvas') to be visible\u001b[22m\n"
+    }
+  ],
+  "errors": []
+}

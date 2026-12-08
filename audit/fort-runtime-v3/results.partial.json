@@ -1,0 +1,198 @@
+{
+  "checks": [
+    {
+      "name": "poster-first-no-lazy-WebGL",
+      "status": "pass",
+      "details": {
+        "posterFirst": true,
+        "canvasBeforeOptIn": false
+      }
+    },
+    {
+      "name": "real-R3F-instanced-fort-light",
+      "status": "pass",
+      "details": {
+        "canvas": true,
+        "width": 552,
+        "height": 552,
+        "clientWidth": 552,
+        "clientHeight": 552,
+        "frameloop": "demand",
+        "dpr": 1,
+        "webglRenderer": true,
+        "drawCalls": 5,
+        "triangles": 13988,
+        "meshes": [
+          {
+            "type": "Mesh",
+            "instanced": true,
+            "count": 81,
+            "color": "dddad2",
+            "geometry": "ExtrudeGeometry"
+          },
+          {
+            "type": "Mesh",
+            "instanced": true,
+            "count": 16,
+            "color": "eeece6",
+            "geometry": "ExtrudeGeometry"
+          },
+          {
+            "type": "Mesh",
+            "instanced": true,
+            "count": 1,
+            "color": "0b6e79",
+            "geometry": "ExtrudeGeometry"
+          },
+          {
+            "type": "Mesh",
+            "instanced": true,
+            "count": 1,
+            "color": "a16207",
+            "geometry": "ExtrudeGeometry"
+          },
+          {
+            "type": "Mesh",
+            "instanced": false,
+            "count": 1,
+            "color": "15171a",
+            "geometry": "CircleGeometry"
+          }
+        ],
+        "turntableRotationY": 0
+      }
+    },
+    {
+      "name": "native-pointer-drag-rotates-live-scene",
+      "status": "pass",
+      "details": {
+        "rotationBefore": 0,
+        "rotationAfter": 0.38000000000000006
+      }
+    },
+    {
+      "name": "theme-remount-updates-token-materials",
+      "status": "pass",
+      "details": {
+        "lightColors": [
+          "dddad2",
+          "eeece6",
+          "0b6e79",
+          "a16207",
+          "15171a"
+        ],
+        "darkColors": [
+          "2d3237",
+          "202428",
+          "4fc3cf",
+          "facc15",
+          "ecece8"
+        ],
+        "drawCalls": 5
+      }
+    },
+    {
+      "name": "resize-and-poster-toggle-remount",
+      "status": "pass",
+      "details": {
+        "viewport": "1024x768",
+        "resized": {
+          "canvas": true,
+          "width": 445,
+          "height": 445,
+          "clientWidth": 446,
+          "clientHeight": 446,
+          "frameloop": "demand",
+          "dpr": 1,
+          "webglRenderer": true,
+          "drawCalls": 5,
+          "triangles": 13988,
+          "meshes": [
+            {
+              "type": "Mesh",
+              "instanced": true,
+              "count": 81,
+              "color": "2d3237",
+              "geometry": "ExtrudeGeometry"
+            },
+            {
+              "type": "Mesh",
+              "instanced": true,
+              "count": 16,
+              "color": "202428",
+              "geometry": "ExtrudeGeometry"
+            },
+            {
+              "type": "Mesh",
+              "instanced": true,
+              "count": 1,
+              "color": "4fc3cf",
+              "geometry": "ExtrudeGeometry"
+            },
+            {
+              "type": "Mesh",
+              "instanced": true,
+              "count": 1,
+              "color": "facc15",
+              "geometry": "ExtrudeGeometry"
+            },
+            {
+              "type": "Mesh",
+              "instanced": false,
+              "count": 1,
+              "color": "ecece8",
+              "geometry": "CircleGeometry"
+            }
+          ],
+          "turntableRotationY": 0
+        },
+        "cycles": 3
+      }
+    },
+    {
+      "name": "offscreen-unmount-and-visible-remount",
+      "status": "pass",
+      "details": {
+        "detachedOffscreen": true,
+        "visibleDrawCalls": 5
+      }
+    },
+    {
+      "name": "reduced-motion-poster-fallback",
+      "status": "pass",
+      "details": {
+        "poster": true,
+        "canvas": false,
+        "reason": "Reduced motion"
+      }
+    },
+    {
+      "name": "Save-Data-poster-fallback",
+      "status": "pass",
+      "details": {
+        "poster": true,
+        "canvas": false,
+        "reason": "Save-Data"
+      }
+    },
+    {
+      "name": "low-memory-poster-fallback",
+      "status": "pass",
+      "details": {
+        "poster": true,
+        "canvas": false,
+        "reason": "Low-memory"
+      }
+    },
+    {
+      "name": "no-WebGL-poster-fallback",
+      "status": "pass",
+      "details": {
+        "poster": true,
+        "canvas": false,
+        "reason": "WebGL is unavailable"
+      }
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,9 @@
+{
+  "phase": "manual-monitor",
+  "status": "completed",
+  "at": "2026-12-04T10:51:01.879Z",
+  "details": {
+    "scanId": 60086,
+    "nativeCadenceProof": false
+  }
+}

@@ -1,0 +1,11 @@
+/*! Kote · Design & developed by mydesignnexus — https://www.mydesignnexus.in/ */
+:root {
+ --bg:#F6F5F1; --surface:#FFFFFF; --surface-2:#EEECE6; --line:#DDDAD2; --ink:#15171A; --ink-2:#5E6166; --primary:#0B6E79; --on-primary:#FFFFFF; --critical:#9F1239; --high:#C2410C; --medium:#A16207; --low:#2F5E9E; --info:#5E6166; --ok:#1E7A4C;
+ --primary-soft:#E5EFED; --shadow-color:rgba(25,28,33,.08); --shadow-1:0 2px 3px -1px rgba(0,0,0,.1),0 1px 0 rgba(25,28,33,.02),0 0 0 1px rgba(25,28,33,.08); --shadow-2:0 1px 1px rgba(0,0,0,.06),0 3px 3px -1.5px rgba(0,0,0,.06),0 6px 6px -3px rgba(0,0,0,.06),0 12px 12px -6px rgba(0,0,0,.06),0 24px 24px -12px rgba(0,0,0,.06);
+ --display:clamp(40px,4.45vw,64px); --h1:28px; --h2:20px; --h3:16px; --body:15px; --body-sm:13px; --code:13px; --label:12px; --figure-xl:40px;
+ --font-sans:'Geist Variable','Geist','Noto Sans Kannada','Noto Sans Devanagari',sans-serif; --font-mono:'Geist Mono Variable','Geist Mono',monospace;
+ --s4:4px; --s8:8px; --s12:12px; --s16:16px; --s20:20px; --s24:24px; --s32:32px; --s40:40px; --s56:56px; --s80:80px;
+ --r6:6px; --r10:10px; --r16:16px; --motion-xs:.1s; --motion-sm:.18s; --motion-md:.3s;
+ --background:var(--bg); --foreground:var(--ink); --card:var(--surface); --card-foreground:var(--ink); --popover:var(--surface); --popover-foreground:var(--ink); --primary-foreground:var(--on-primary); --secondary:var(--surface-2); --secondary-foreground:var(--ink); --muted:var(--surface-2); --muted-foreground:var(--ink-2); --accent:var(--surface-2); --accent-foreground:var(--ink); --destructive:var(--critical); --border:var(--line); --input:var(--line); --ring:var(--primary); --radius:10px;
+}
+.dark {--bg:#101214; --surface:#181B1E; --surface-2:#202428; --line:#2D3237; --ink:#ECECE8; --ink-2:#A4A6A2; --primary:#4FC3CF; --on-primary:#032226; --critical:#FB7185; --high:#FB923C; --medium:#FACC15; --low:#86AEEA; --info:#A4A6A2; --ok:#4FD18F; --primary-soft:#173034;}

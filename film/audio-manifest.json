@@ -1,0 +1,24 @@
+{
+  "sampleRate": 48000,
+  "chapterGap": 0.5,
+  "sourceDurations": {
+    "01": 12.943708,
+    "02": 13.230667,
+    "03": 12.437458,
+    "04": 14.795667,
+    "05": 15.153542,
+    "06": 14.595667,
+    "07": 14.869458,
+    "08": 14.996625,
+    "outro": 11.916708
+  },
+  "voice": "/home/ubuntu/koteapp/film/audio/voice.wav",
+  "pad": "/home/ubuntu/koteapp/film/audio/pad.wav",
+  "mix": "/home/ubuntu/koteapp/film/audio/mix.wav",
+  "target": {
+    "integratedLufs": "-16.5",
+    "truePeakDbtp": "<=-1.5",
+    "bedUnderVoiceDb": "10-12",
+    "atempoMax": 1
+  }
+}

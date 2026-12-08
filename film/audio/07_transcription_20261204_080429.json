@@ -1,0 +1,27 @@
+{
+  "duration": 14.88,
+  "language": "eng",
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 2.08,
+      "text": "Choose your builder's fix prompt."
+    },
+    {
+      "start": 2.08,
+      "end": 7.12,
+      "text": "Copy it, review the configuration or downloadable patch, and redeploy."
+    },
+    {
+      "start": 7.12,
+      "end": 9.94,
+      "text": "Request a recheck to see what changed."
+    },
+    {
+      "start": 9.94,
+      "end": 14.56,
+      "text": "GitHub pull requests in this demo are clearly labeled simulated"
+    }
+  ],
+  "full_text": "Choose your builder's fix prompt. Copy it, review the configuration or downloadable patch, and redeploy. Request a recheck to see what changed. GitHub pull requests in this demo are clearly labeled simulated"
+}

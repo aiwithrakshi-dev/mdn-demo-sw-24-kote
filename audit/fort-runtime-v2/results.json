@@ -1,0 +1,173 @@
+{
+  "generatedAt": "2026-12-04T10:44:28.556Z",
+  "scope": "Functional desktop Chromium WebGL audit on managed development source; SwiftShader software rendering is not a real-device performance result. No database mutation or scanner execution.",
+  "checks": [
+    {
+      "name": "poster-first-no-lazy-WebGL",
+      "status": "pass",
+      "details": {
+        "posterFirst": true,
+        "canvasBeforeOptIn": false
+      }
+    },
+    {
+      "name": "real-R3F-instanced-fort-light",
+      "status": "fail",
+      "error": "INSTANCING_NOT_PRESENT",
+      "diagnostic": {
+        "scrollY": 0,
+        "preview": {
+          "x": 767.609375,
+          "y": 298.859375,
+          "width": 300,
+          "height": 300,
+          "top": 298.859375,
+          "right": 1067.609375,
+          "bottom": 598.859375,
+          "left": 767.609375
+        },
+        "canvas": {
+          "x": 767.609375,
+          "y": 298.859375,
+          "width": 300,
+          "height": 300,
+          "top": 298.859375,
+          "right": 1067.609375,
+          "bottom": 598.859375,
+          "left": 767.609375
+        },
+        "previewMarkup": "<div data-loc=\"client/src/components/kote/FortScene.tsx:236\" role=\"img\" aria-label=\"Interactive 3D low-poly limestone fort with a repair gap; drag to rotate, or use the illustration toggle to return to the poster.\" style=\"width: 100%; height: 100%; aspect-ratio: 1 / 1;\"><div data-loc=\"client/src/components/kote/FortCanvas.tsx:131\" style=\"position: relative; width: 100%; height: 100%; overflow: hidden;\"><canvas data-loc=\"client/src/components/kote/FortCanvas.tsx:141\" data-engine=\"three.js r187\" width=\"300\" height=\"300\" style=\"display: block; width: 300px; height: 300px;\"></canvas></div></div>",
+        "toggle": "Show illustration "
+      }
+    },
+    {
+      "name": "native-pointer-drag-rotates-live-scene",
+      "status": "pass",
+      "details": {
+        "rotationBefore": 0,
+        "rotationAfter": 0.38
+      }
+    },
+    {
+      "name": "theme-remount-updates-token-materials",
+      "status": "pass",
+      "details": {
+        "lightColors": [
+          "dddad2",
+          "eeece6",
+          "0b6e79",
+          "a16207",
+          "15171a"
+        ],
+        "darkColors": [
+          "2d3237",
+          "202428",
+          "4fc3cf",
+          "facc15",
+          "ecece8"
+        ],
+        "drawCalls": 5
+      }
+    },
+    {
+      "name": "resize-and-poster-toggle-remount",
+      "status": "pass",
+      "details": {
+        "viewport": "1024x768",
+        "resized": {
+          "canvas": true,
+          "width": 300,
+          "height": 300,
+          "clientWidth": 300,
+          "clientHeight": 300,
+          "frameloop": "demand",
+          "dpr": 1,
+          "webglRenderer": true,
+          "drawCalls": 5,
+          "triangles": 13988,
+          "meshes": [
+            {
+              "type": "Mesh",
+              "count": 81,
+              "color": "2d3237",
+              "geometry": "ExtrudeGeometry"
+            },
+            {
+              "type": "Mesh",
+              "count": 16,
+              "color": "202428",
+              "geometry": "ExtrudeGeometry"
+            },
+            {
+              "type": "Mesh",
+              "count": 1,
+              "color": "4fc3cf",
+              "geometry": "ExtrudeGeometry"
+            },
+            {
+              "type": "Mesh",
+              "count": 1,
+              "color": "facc15",
+              "geometry": "ExtrudeGeometry"
+            },
+            {
+              "type": "Mesh",
+              "count": 1,
+              "color": "ecece8",
+              "geometry": "CircleGeometry"
+            }
+          ],
+          "turntableRotationY": 0
+        },
+        "cycles": 3
+      }
+    },
+    {
+      "name": "offscreen-unmount-and-visible-remount",
+      "status": "pass",
+      "details": {
+        "detachedOffscreen": true,
+        "visibleDrawCalls": 5
+      }
+    },
+    {
+      "name": "reduced-motion-poster-fallback",
+      "status": "pass",
+      "details": {
+        "poster": true,
+        "canvas": false,
+        "reason": "Reduced motion"
+      }
+    },
+    {
+      "name": "Save-Data-poster-fallback",
+      "status": "pass",
+      "details": {
+        "poster": true,
+        "canvas": false,
+        "reason": "Save-Data"
+      }
+    },
+    {
+      "name": "low-memory-poster-fallback",
+      "status": "pass",
+      "details": {
+        "poster": true,
+        "canvas": false,
+        "reason": "Low-memory"
+      }
+    },
+    {
+      "name": "no-WebGL-poster-fallback",
+      "status": "pass",
+      "details": {
+        "poster": true,
+        "canvas": false,
+        "reason": "WebGL is unavailable"
+      }
+    }
+  ],
+  "errors": [],
+  "passed": 9,
+  "failed": 1
+}

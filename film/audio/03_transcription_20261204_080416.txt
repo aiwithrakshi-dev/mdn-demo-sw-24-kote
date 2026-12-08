@@ -1,0 +1,3 @@
+[00:00.3 - 00:04.6] Watch read-only checks move through bundles, headers, and access.
+[00:04.6 - 00:08.9] Open the request log to see every URL and its purpose.
+[00:08.9 - 00:12.1] No attack payloads, no form submitted

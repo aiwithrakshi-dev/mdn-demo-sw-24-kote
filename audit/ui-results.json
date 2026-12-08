@@ -1,0 +1,5376 @@
+[
+  {
+    "id": "landing-390-dark",
+    "route": "/",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Built it with AI?Check it beforesomeone else does.",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".loading-block"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/landing-390-dark.png"
+  },
+  {
+    "id": "landing-390-light",
+    "route": "/",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Built it with AI?Check it beforesomeone else does.",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".loading-block"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".sample-app-icon"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.16 (foreground color: #a16207, background color: #eeece6, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/landing-390-light.png"
+  },
+  {
+    "id": "rules-390-dark",
+    "route": "/rules",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Know exactly what we check.",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/rules-390-dark.png"
+  },
+  {
+    "id": "rules-390-light",
+    "route": "/rules",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Know exactly what we check.",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              "article:nth-child(1) > div > .severity-high.severity"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.38 (foreground color: #c2410c, background color: #eeece6, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "article:nth-child(2) > div > .severity-medium.severity"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.16 (foreground color: #a16207, background color: #eeece6, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "article:nth-child(3) > div > .severity-medium.severity"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.16 (foreground color: #a16207, background color: #eeece6, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "article:nth-child(4) > div > .severity-medium.severity"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.16 (foreground color: #a16207, background color: #eeece6, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "article:nth-child(6) > div > .severity-high.severity"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.38 (foreground color: #c2410c, background color: #eeece6, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/rules-390-light.png"
+  },
+  {
+    "id": "scanner-390-dark",
+    "route": "/scanner",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "A check. Not an attack.",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/scanner-390-dark.png"
+  },
+  {
+    "id": "scanner-390-light",
+    "route": "/scanner",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "A check. Not an attack.",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/scanner-390-light.png"
+  },
+  {
+    "id": "guides-390-dark",
+    "route": "/guides",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "A clearer picture, chapter by chapter.",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/guides-390-dark.png"
+  },
+  {
+    "id": "guides-390-light",
+    "route": "/guides",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "A clearer picture, chapter by chapter.",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/guides-390-light.png"
+  },
+  {
+    "id": "privacy-390-dark",
+    "route": "/privacy",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Keep less. Explain more.",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/privacy-390-dark.png"
+  },
+  {
+    "id": "privacy-390-light",
+    "route": "/privacy",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Keep less. Explain more.",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/privacy-390-light.png"
+  },
+  {
+    "id": "terms-390-dark",
+    "route": "/terms",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Your app. Your permission.",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/terms-390-dark.png"
+  },
+  {
+    "id": "terms-390-light",
+    "route": "/terms",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Your app. Your permission.",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/terms-390-light.png"
+  },
+  {
+    "id": "login-390-dark",
+    "route": "/login",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Welcome back",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/login-390-dark.png"
+  },
+  {
+    "id": "login-390-light",
+    "route": "/login",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Welcome back",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/login-390-light.png"
+  },
+  {
+    "id": "signup-390-dark",
+    "route": "/signup",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Start with a verified origin",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/signup-390-dark.png"
+  },
+  {
+    "id": "signup-390-light",
+    "route": "/signup",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Start with a verified origin",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/signup-390-light.png"
+  },
+  {
+    "id": "forgot-password-390-dark",
+    "route": "/forgot-password",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Find your way back in",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/forgot-password-390-dark.png"
+  },
+  {
+    "id": "forgot-password-390-light",
+    "route": "/forgot-password",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Find your way back in",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/forgot-password-390-light.png"
+  },
+  {
+    "id": "missing-page-390-dark",
+    "route": "/missing-page",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "There’s nothing at this address.",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/missing-page-390-dark.png"
+  },
+  {
+    "id": "missing-page-390-light",
+    "route": "/missing-page",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "There’s nothing at this address.",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/missing-page-390-light.png"
+  },
+  {
+    "id": "app-390-dark",
+    "route": "/app",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading your workspace",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-kpi.workspace-skeleton-kpi:nth-child(1) > .workspace-skeleton[aria-label=\"Loading\"]"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          },
+          {
+            "target": [
+              ".workspace-kpi.workspace-skeleton-kpi:nth-child(2) > .workspace-skeleton[aria-label=\"Loading\"]"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          },
+          {
+            "target": [
+              ".workspace-kpi.workspace-skeleton-kpi:nth-child(3) > .workspace-skeleton[aria-label=\"Loading\"]"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          },
+          {
+            "target": [
+              ".workspace-kpi.workspace-skeleton-kpi:nth-child(4) > .workspace-skeleton[aria-label=\"Loading\"]"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          },
+          {
+            "target": [
+              ".workspace-overview-grid > .workspace-section-block > .workspace-skeleton[aria-label=\"Loading\"]"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          },
+          {
+            "target": [
+              ".workspace-side-column > .workspace-section-block:nth-child(1) > .workspace-skeleton[aria-label=\"Loading\"]"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-390-dark.png"
+  },
+  {
+    "id": "app-390-light",
+    "route": "/app",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading your workspace",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-kpi.workspace-skeleton-kpi:nth-child(1) > .workspace-skeleton[aria-label=\"Loading\"]"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          },
+          {
+            "target": [
+              ".workspace-kpi.workspace-skeleton-kpi:nth-child(2) > .workspace-skeleton[aria-label=\"Loading\"]"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          },
+          {
+            "target": [
+              ".workspace-kpi.workspace-skeleton-kpi:nth-child(3) > .workspace-skeleton[aria-label=\"Loading\"]"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          },
+          {
+            "target": [
+              ".workspace-kpi.workspace-skeleton-kpi:nth-child(4) > .workspace-skeleton[aria-label=\"Loading\"]"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          },
+          {
+            "target": [
+              ".workspace-overview-grid > .workspace-section-block > .workspace-skeleton[aria-label=\"Loading\"]"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          },
+          {
+            "target": [
+              ".workspace-side-column > .workspace-section-block:nth-child(1) > .workspace-skeleton[aria-label=\"Loading\"]"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-390-light.png"
+  },
+  {
+    "id": "app-apps-new-390-dark",
+    "route": "/app/apps/new",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Start with an origin you control",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-apps-new-390-dark.png"
+  },
+  {
+    "id": "app-apps-new-390-light",
+    "route": "/app/apps/new",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Start with an origin you control",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-apps-new-390-light.png"
+  },
+  {
+    "id": "app-apps-1-390-dark",
+    "route": "/app/apps/1",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading app",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-apps-1-390-dark.png"
+  },
+  {
+    "id": "app-apps-1-390-light",
+    "route": "/app/apps/1",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading app",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-apps-1-390-light.png"
+  },
+  {
+    "id": "app-apps-1-verify-390-dark",
+    "route": "/app/apps/1/verify",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading verification steps",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".card > .workspace-skeleton[aria-label=\"Loading\"]"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          },
+          {
+            "target": [
+              ".workspace-form-aside > .workspace-skeleton[aria-label=\"Loading\"]"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-apps-1-verify-390-dark.png"
+  },
+  {
+    "id": "app-apps-1-verify-390-light",
+    "route": "/app/apps/1/verify",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading verification steps",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".card > .workspace-skeleton[aria-label=\"Loading\"]"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          },
+          {
+            "target": [
+              ".workspace-form-aside > .workspace-skeleton[aria-label=\"Loading\"]"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-apps-1-verify-390-light.png"
+  },
+  {
+    "id": "app-apps-1-scan-390-dark",
+    "route": "/app/apps/1/scan",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading scan setup",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".card > .workspace-skeleton[aria-label=\"Loading\"]"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          },
+          {
+            "target": [
+              ".workspace-form-aside > .workspace-skeleton[aria-label=\"Loading\"]"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-apps-1-scan-390-dark.png"
+  },
+  {
+    "id": "app-apps-1-scan-390-light",
+    "route": "/app/apps/1/scan",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading scan setup",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".card > .workspace-skeleton[aria-label=\"Loading\"]"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          },
+          {
+            "target": [
+              ".workspace-form-aside > .workspace-skeleton[aria-label=\"Loading\"]"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-apps-1-scan-390-light.png"
+  },
+  {
+    "id": "app-scans-1-390-dark",
+    "route": "/app/scans/1",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading scan report",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-scans-1-390-dark.png"
+  },
+  {
+    "id": "app-scans-1-390-light",
+    "route": "/app/scans/1",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading scan report",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-scans-1-390-light.png"
+  },
+  {
+    "id": "app-scans-1-requests-390-dark",
+    "route": "/app/scans/1/requests",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading request log",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-scans-1-requests-390-dark.png"
+  },
+  {
+    "id": "app-scans-1-requests-390-light",
+    "route": "/app/scans/1/requests",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading request log",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-scans-1-requests-390-light.png"
+  },
+  {
+    "id": "app-findings-1-390-dark",
+    "route": "/app/findings/1",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": true,
+    "scrollWidth": 394,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading finding",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-findings-1-390-dark.png"
+  },
+  {
+    "id": "app-findings-1-390-light",
+    "route": "/app/findings/1",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": true,
+    "scrollWidth": 394,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading finding",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-findings-1-390-light.png"
+  },
+  {
+    "id": "app-findings-390-dark",
+    "route": "/app/findings",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Findings",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-findings-390-dark.png"
+  },
+  {
+    "id": "app-findings-390-light",
+    "route": "/app/findings",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Findings",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-findings-390-light.png"
+  },
+  {
+    "id": "app-fixes-390-dark",
+    "route": "/app/fixes",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Fixes",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-fixes-390-dark.png"
+  },
+  {
+    "id": "app-fixes-390-light",
+    "route": "/app/fixes",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Fixes",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-fixes-390-light.png"
+  },
+  {
+    "id": "app-monitors-390-dark",
+    "route": "/app/monitors",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Monitors",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-monitors-390-dark.png"
+  },
+  {
+    "id": "app-monitors-390-light",
+    "route": "/app/monitors",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Monitors",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-monitors-390-light.png"
+  },
+  {
+    "id": "app-alerts-390-dark",
+    "route": "/app/alerts",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Alerts",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-alerts-390-dark.png"
+  },
+  {
+    "id": "app-alerts-390-light",
+    "route": "/app/alerts",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Alerts",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-alerts-390-light.png"
+  },
+  {
+    "id": "app-clients-390-dark",
+    "route": "/app/clients",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Clients",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-clients-390-dark.png"
+  },
+  {
+    "id": "app-clients-390-light",
+    "route": "/app/clients",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Clients",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-clients-390-light.png"
+  },
+  {
+    "id": "app-activity-390-dark",
+    "route": "/app/activity",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Activity",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-activity-390-dark.png"
+  },
+  {
+    "id": "app-activity-390-light",
+    "route": "/app/activity",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Activity",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-activity-390-light.png"
+  },
+  {
+    "id": "app-design-system-390-dark",
+    "route": "/app/design-system",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "That workspace route is not available",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-design-system-390-dark.png"
+  },
+  {
+    "id": "app-design-system-390-light",
+    "route": "/app/design-system",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "That workspace route is not available",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-design-system-390-light.png"
+  },
+  {
+    "id": "app-about-390-dark",
+    "route": "/app/about",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "That workspace route is not available",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-about-390-dark.png"
+  },
+  {
+    "id": "app-about-390-light",
+    "route": "/app/about",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "That workspace route is not available",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-about-390-light.png"
+  },
+  {
+    "id": "app-settings-390-dark",
+    "route": "/app/settings",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading settings",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-settings-390-dark.png"
+  },
+  {
+    "id": "app-settings-390-light",
+    "route": "/app/settings",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading settings",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-settings-390-light.png"
+  },
+  {
+    "id": "app-settings-team-390-dark",
+    "route": "/app/settings/team",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading settings",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-settings-team-390-dark.png"
+  },
+  {
+    "id": "app-settings-team-390-light",
+    "route": "/app/settings/team",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading settings",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-settings-team-390-light.png"
+  },
+  {
+    "id": "app-settings-notifications-390-dark",
+    "route": "/app/settings/notifications",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading settings",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-settings-notifications-390-dark.png"
+  },
+  {
+    "id": "app-settings-notifications-390-light",
+    "route": "/app/settings/notifications",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading settings",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-settings-notifications-390-light.png"
+  },
+  {
+    "id": "app-settings-integrations-390-dark",
+    "route": "/app/settings/integrations",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading settings",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-settings-integrations-390-dark.png"
+  },
+  {
+    "id": "app-settings-integrations-390-light",
+    "route": "/app/settings/integrations",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading settings",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-settings-integrations-390-light.png"
+  },
+  {
+    "id": "app-settings-data-390-dark",
+    "route": "/app/settings/data",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading settings",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-settings-data-390-dark.png"
+  },
+  {
+    "id": "app-settings-data-390-light",
+    "route": "/app/settings/data",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading settings",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-settings-data-390-light.png"
+  },
+  {
+    "id": "app-settings-account-390-dark",
+    "route": "/app/settings/account",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading settings",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-settings-account-390-dark.png"
+  },
+  {
+    "id": "app-settings-account-390-light",
+    "route": "/app/settings/account",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading settings",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-settings-account-390-light.png"
+  },
+  {
+    "id": "app-apps-1-compare-390-dark",
+    "route": "/app/apps/1/compare",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "That workspace route is not available",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-apps-1-compare-390-dark.png"
+  },
+  {
+    "id": "app-apps-1-compare-390-light",
+    "route": "/app/apps/1/compare",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "That workspace route is not available",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-apps-1-compare-390-light.png"
+  },
+  {
+    "id": "admin-390-dark",
+    "route": "/admin",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": "admin@kote.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading admin console",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/admin-390-dark.png"
+  },
+  {
+    "id": "admin-390-light",
+    "route": "/admin",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": "admin@kote.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading admin console",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/admin-390-light.png"
+  },
+  {
+    "id": "admin-rules-390-dark",
+    "route": "/admin/rules",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": "admin@kote.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Admin endpoint unavailable",
+    "deadPlaceholder": true,
+    "axe": [
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/admin-rules-390-dark.png"
+  },
+  {
+    "id": "admin-rules-390-light",
+    "route": "/admin/rules",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": "admin@kote.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Admin endpoint unavailable",
+    "deadPlaceholder": true,
+    "axe": [
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/admin-rules-390-light.png"
+  },
+  {
+    "id": "admin-platforms-390-dark",
+    "route": "/admin/platforms",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": "admin@kote.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Admin endpoint unavailable",
+    "deadPlaceholder": true,
+    "axe": [
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/admin-platforms-390-dark.png"
+  },
+  {
+    "id": "admin-platforms-390-light",
+    "route": "/admin/platforms",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": "admin@kote.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Admin endpoint unavailable",
+    "deadPlaceholder": true,
+    "axe": [
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/admin-platforms-390-light.png"
+  },
+  {
+    "id": "admin-vuln-data-390-dark",
+    "route": "/admin/vuln-data",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": "admin@kote.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Admin endpoint unavailable",
+    "deadPlaceholder": true,
+    "axe": [
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/admin-vuln-data-390-dark.png"
+  },
+  {
+    "id": "admin-vuln-data-390-light",
+    "route": "/admin/vuln-data",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": "admin@kote.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Admin endpoint unavailable",
+    "deadPlaceholder": true,
+    "axe": [
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/admin-vuln-data-390-light.png"
+  },
+  {
+    "id": "admin-abuse-390-dark",
+    "route": "/admin/abuse",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": "admin@kote.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Admin endpoint unavailable",
+    "deadPlaceholder": true,
+    "axe": [
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/admin-abuse-390-dark.png"
+  },
+  {
+    "id": "admin-abuse-390-light",
+    "route": "/admin/abuse",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": "admin@kote.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Admin endpoint unavailable",
+    "deadPlaceholder": true,
+    "axe": [
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/admin-abuse-390-light.png"
+  },
+  {
+    "id": "admin-demo-apps-390-dark",
+    "route": "/admin/demo-apps",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": "admin@kote.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading admin console",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/admin-demo-apps-390-dark.png"
+  },
+  {
+    "id": "admin-demo-apps-390-light",
+    "route": "/admin/demo-apps",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": "admin@kote.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading admin console",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/admin-demo-apps-390-light.png"
+  },
+  {
+    "id": "admin-workspaces-390-dark",
+    "route": "/admin/workspaces",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": "admin@kote.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Admin endpoint unavailable",
+    "deadPlaceholder": true,
+    "axe": [
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/admin-workspaces-390-dark.png"
+  },
+  {
+    "id": "admin-workspaces-390-light",
+    "route": "/admin/workspaces",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": "admin@kote.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Admin endpoint unavailable",
+    "deadPlaceholder": true,
+    "axe": [
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/admin-workspaces-390-light.png"
+  },
+  {
+    "id": "admin-watermark-390-dark",
+    "route": "/admin/watermark",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": "admin@kote.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Admin endpoint unavailable",
+    "deadPlaceholder": true,
+    "axe": [
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/admin-watermark-390-dark.png"
+  },
+  {
+    "id": "admin-watermark-390-light",
+    "route": "/admin/watermark",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": "admin@kote.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Admin endpoint unavailable",
+    "deadPlaceholder": true,
+    "axe": [
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/admin-watermark-390-light.png"
+  },
+  {
+    "id": "admin-system-390-dark",
+    "route": "/admin/system",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "email": "admin@kote.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading admin console",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/admin-system-390-dark.png"
+  },
+  {
+    "id": "admin-system-390-light",
+    "route": "/admin/system",
+    "width": 390,
+    "height": 844,
+    "theme": "light",
+    "email": "admin@kote.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 390,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading admin console",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-user-button"
+            ],
+            "summary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/admin-system-390-light.png"
+  },
+  {
+    "id": "landing-1440-dark",
+    "route": "/",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Built it with AI?Check it beforesomeone else does.",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/landing-1440-dark.png"
+  },
+  {
+    "id": "landing-1440-light",
+    "route": "/",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Built it with AI?Check it beforesomeone else does.",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".sample-app-icon"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.16 (foreground color: #a16207, background color: #eeece6, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".severity-high"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.38 (foreground color: #c2410c, background color: #eeece6, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".sample-finding[href$=\"login\"][data-discover=\"true\"]:nth-child(2) > .severity-medium.severity"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.16 (foreground color: #a16207, background color: #eeece6, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".sample-finding[href$=\"login\"][data-discover=\"true\"]:nth-child(4) > .severity-medium.severity"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.16 (foreground color: #a16207, background color: #eeece6, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/landing-1440-light.png"
+  },
+  {
+    "id": "rules-1440-light",
+    "route": "/rules",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Know exactly what we check.",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              "article:nth-child(1) > div > .severity-high.severity"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.38 (foreground color: #c2410c, background color: #eeece6, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "article:nth-child(2) > div > .severity-medium.severity"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.16 (foreground color: #a16207, background color: #eeece6, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "article:nth-child(3) > div > .severity-medium.severity"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.16 (foreground color: #a16207, background color: #eeece6, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "article:nth-child(4) > div > .severity-medium.severity"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.16 (foreground color: #a16207, background color: #eeece6, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "article:nth-child(6) > div > .severity-high.severity"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.38 (foreground color: #c2410c, background color: #eeece6, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/rules-1440-light.png"
+  },
+  {
+    "id": "rules-1440-dark",
+    "route": "/rules",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Know exactly what we check.",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/rules-1440-dark.png"
+  },
+  {
+    "id": "scanner-1440-light",
+    "route": "/scanner",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "A check. Not an attack.",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/scanner-1440-light.png"
+  },
+  {
+    "id": "scanner-1440-dark",
+    "route": "/scanner",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "A check. Not an attack.",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/scanner-1440-dark.png"
+  },
+  {
+    "id": "guides-1440-light",
+    "route": "/guides",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "A clearer picture, chapter by chapter.",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/guides-1440-light.png"
+  },
+  {
+    "id": "guides-1440-dark",
+    "route": "/guides",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "A clearer picture, chapter by chapter.",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/guides-1440-dark.png"
+  },
+  {
+    "id": "privacy-1440-light",
+    "route": "/privacy",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Keep less. Explain more.",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/privacy-1440-light.png"
+  },
+  {
+    "id": "privacy-1440-dark",
+    "route": "/privacy",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Keep less. Explain more.",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/privacy-1440-dark.png"
+  },
+  {
+    "id": "terms-1440-light",
+    "route": "/terms",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Your app. Your permission.",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/terms-1440-light.png"
+  },
+  {
+    "id": "terms-1440-dark",
+    "route": "/terms",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Your app. Your permission.",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/terms-1440-dark.png"
+  },
+  {
+    "id": "login-1440-dark",
+    "route": "/login",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Welcome back",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/login-1440-dark.png"
+  },
+  {
+    "id": "login-1440-light",
+    "route": "/login",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Welcome back",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/login-1440-light.png"
+  },
+  {
+    "id": "signup-1440-dark",
+    "route": "/signup",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Start with a verified origin",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/signup-1440-dark.png"
+  },
+  {
+    "id": "signup-1440-light",
+    "route": "/signup",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Start with a verified origin",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/signup-1440-light.png"
+  },
+  {
+    "id": "forgot-password-1440-dark",
+    "route": "/forgot-password",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Find your way back in",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/forgot-password-1440-dark.png"
+  },
+  {
+    "id": "forgot-password-1440-light",
+    "route": "/forgot-password",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Find your way back in",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/forgot-password-1440-light.png"
+  },
+  {
+    "id": "missing-page-1440-dark",
+    "route": "/missing-page",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "There’s nothing at this address.",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/missing-page-1440-dark.png"
+  },
+  {
+    "id": "missing-page-1440-light",
+    "route": "/missing-page",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": null,
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "There’s nothing at this address.",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/missing-page-1440-light.png"
+  },
+  {
+    "id": "app-1440-dark",
+    "route": "/app",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": false,
+    "contact": false,
+    "heading": "",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              [
+                "vite-error-overlay",
+                ".backdrop"
+              ]
+            ],
+            "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+          },
+          {
+            "target": [
+              [
+                "vite-error-overlay",
+                ".frame"
+              ]
+            ],
+            "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+          },
+          {
+            "target": [
+              [
+                "vite-error-overlay",
+                ".stack"
+              ]
+            ],
+            "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-1440-dark.png"
+  },
+  {
+    "id": "app-1440-light",
+    "route": "/app",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": false,
+    "contact": false,
+    "heading": "",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              [
+                "vite-error-overlay",
+                ".backdrop"
+              ]
+            ],
+            "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+          },
+          {
+            "target": [
+              [
+                "vite-error-overlay",
+                ".frame"
+              ]
+            ],
+            "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+          },
+          {
+            "target": [
+              [
+                "vite-error-overlay",
+                ".stack"
+              ]
+            ],
+            "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-1440-light.png"
+  },
+  {
+    "id": "app-apps-new-1440-dark",
+    "route": "/app/apps/new",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": false,
+    "contact": false,
+    "heading": "",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              [
+                "vite-error-overlay",
+                ".backdrop"
+              ]
+            ],
+            "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+          },
+          {
+            "target": [
+              [
+                "vite-error-overlay",
+                ".frame"
+              ]
+            ],
+            "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+          },
+          {
+            "target": [
+              [
+                "vite-error-overlay",
+                ".stack"
+              ]
+            ],
+            "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-apps-new-1440-dark.png"
+  },
+  {
+    "id": "app-apps-new-1440-light",
+    "route": "/app/apps/new",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": false,
+    "contact": false,
+    "heading": "",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              [
+                "vite-error-overlay",
+                ".backdrop"
+              ]
+            ],
+            "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+          },
+          {
+            "target": [
+              [
+                "vite-error-overlay",
+                ".frame"
+              ]
+            ],
+            "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+          },
+          {
+            "target": [
+              [
+                "vite-error-overlay",
+                ".stack"
+              ]
+            ],
+            "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-apps-new-1440-light.png"
+  },
+  {
+    "id": "app-apps-1-1440-dark",
+    "route": "/app/apps/1",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": false,
+    "contact": false,
+    "heading": "",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              [
+                "vite-error-overlay",
+                ".backdrop"
+              ]
+            ],
+            "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+          },
+          {
+            "target": [
+              [
+                "vite-error-overlay",
+                ".frame"
+              ]
+            ],
+            "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+          },
+          {
+            "target": [
+              [
+                "vite-error-overlay",
+                ".stack"
+              ]
+            ],
+            "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-apps-1-1440-dark.png"
+  },
+  {
+    "id": "app-apps-1-1440-light",
+    "route": "/app/apps/1",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": false,
+    "contact": false,
+    "heading": "",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              [
+                "vite-error-overlay",
+                ".backdrop"
+              ]
+            ],
+            "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+          },
+          {
+            "target": [
+              [
+                "vite-error-overlay",
+                ".frame"
+              ]
+            ],
+            "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+          },
+          {
+            "target": [
+              [
+                "vite-error-overlay",
+                ".stack"
+              ]
+            ],
+            "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-apps-1-1440-light.png"
+  },
+  {
+    "id": "app-apps-1-verify-1440-dark",
+    "route": "/app/apps/1/verify",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": false,
+    "contact": false,
+    "heading": "",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              [
+                "vite-error-overlay",
+                ".backdrop"
+              ]
+            ],
+            "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+          },
+          {
+            "target": [
+              [
+                "vite-error-overlay",
+                ".frame"
+              ]
+            ],
+            "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+          },
+          {
+            "target": [
+              [
+                "vite-error-overlay",
+                ".stack"
+              ]
+            ],
+            "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-apps-1-verify-1440-dark.png"
+  },
+  {
+    "id": "app-apps-1-verify-1440-light",
+    "route": "/app/apps/1/verify",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": false,
+    "contact": false,
+    "heading": "",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              [
+                "vite-error-overlay",
+                ".backdrop"
+              ]
+            ],
+            "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+          },
+          {
+            "target": [
+              [
+                "vite-error-overlay",
+                ".frame"
+              ]
+            ],
+            "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+          },
+          {
+            "target": [
+              [
+                "vite-error-overlay",
+                ".stack"
+              ]
+            ],
+            "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-apps-1-verify-1440-light.png"
+  },
+  {
+    "id": "app-apps-1-scan-1440-dark",
+    "route": "/app/apps/1/scan",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": false,
+    "contact": false,
+    "heading": "",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "scrollable-region-focusable",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              [
+                "vite-error-overlay",
+                ".backdrop"
+              ]
+            ],
+            "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+          },
+          {
+            "target": [
+              [
+                "vite-error-overlay",
+                ".frame"
+              ]
+            ],
+            "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+          },
+          {
+            "target": [
+              [
+                "vite-error-overlay",
+                ".stack"
+              ]
+            ],
+            "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-apps-1-scan-1440-dark.png"
+  },
+  {
+    "id": "app-apps-1-scan-1440-light",
+    "route": "/app/apps/1/scan",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "error": "page.evaluate: Execution context was destroyed, most likely because of a navigation\n Please check out https://github.com/dequelabs/axe-core-npm/blob/develop/packages/playwright/error-handling.md"
+  },
+  {
+    "id": "app-scans-1-1440-light",
+    "route": "/app/scans/1",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "error": "page.goto: Navigation to \"http://127.0.0.1:3000/app/scans/1\" is interrupted by another navigation to \"http://127.0.0.1:3000/app/apps/1/scan\"\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3000/app/scans/1\", waiting until \"domcontentloaded\"\u001b[22m\n"
+  },
+  {
+    "id": "app-scans-1-1440-dark",
+    "route": "/app/scans/1",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3000/app/scans/1\", waiting until \"domcontentloaded\"\u001b[22m\n"
+  },
+  {
+    "id": "app-scans-1-requests-1440-light",
+    "route": "/app/scans/1/requests",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "error": "page.goto: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3000/app/scans/1/requests\", waiting until \"domcontentloaded\"\u001b[22m\n"
+  },
+  {
+    "id": "app-scans-1-requests-1440-dark",
+    "route": "/app/scans/1/requests",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading request log",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-scans-1-requests-1440-dark.png"
+  },
+  {
+    "id": "app-findings-1-1440-light",
+    "route": "/app/findings/1",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading finding",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-findings-1-1440-light.png"
+  },
+  {
+    "id": "app-findings-1-1440-dark",
+    "route": "/app/findings/1",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading finding",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-findings-1-1440-dark.png"
+  },
+  {
+    "id": "app-findings-1440-light",
+    "route": "/app/findings",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Findings",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-findings-1440-light.png"
+  },
+  {
+    "id": "app-fixes-1440-light",
+    "route": "/app/fixes",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Fixes",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-fixes-1440-light.png"
+  },
+  {
+    "id": "app-findings-1440-dark",
+    "route": "/app/findings",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Findings",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-findings-1440-dark.png"
+  },
+  {
+    "id": "app-monitors-1440-light",
+    "route": "/app/monitors",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Monitors",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-monitors-1440-light.png"
+  },
+  {
+    "id": "app-fixes-1440-dark",
+    "route": "/app/fixes",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Fixes",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-fixes-1440-dark.png"
+  },
+  {
+    "id": "app-alerts-1440-light",
+    "route": "/app/alerts",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Alerts",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-alerts-1440-light.png"
+  },
+  {
+    "id": "app-monitors-1440-dark",
+    "route": "/app/monitors",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Monitors",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-monitors-1440-dark.png"
+  },
+  {
+    "id": "app-clients-1440-light",
+    "route": "/app/clients",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Clients",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-clients-1440-light.png"
+  },
+  {
+    "id": "app-alerts-1440-dark",
+    "route": "/app/alerts",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Alerts",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-alerts-1440-dark.png"
+  },
+  {
+    "id": "app-activity-1440-light",
+    "route": "/app/activity",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Activity",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-activity-1440-light.png"
+  },
+  {
+    "id": "app-clients-1440-dark",
+    "route": "/app/clients",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Clients",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-clients-1440-dark.png"
+  },
+  {
+    "id": "app-design-system-1440-light",
+    "route": "/app/design-system",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "That workspace route is not available",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-design-system-1440-light.png"
+  },
+  {
+    "id": "app-activity-1440-dark",
+    "route": "/app/activity",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Activity",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-activity-1440-dark.png"
+  },
+  {
+    "id": "app-about-1440-light",
+    "route": "/app/about",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "That workspace route is not available",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-about-1440-light.png"
+  },
+  {
+    "id": "app-design-system-1440-dark",
+    "route": "/app/design-system",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "That workspace route is not available",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-design-system-1440-dark.png"
+  },
+  {
+    "id": "app-settings-1440-light",
+    "route": "/app/settings",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading settings",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-settings-1440-light.png"
+  },
+  {
+    "id": "app-about-1440-dark",
+    "route": "/app/about",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "That workspace route is not available",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-about-1440-dark.png"
+  },
+  {
+    "id": "app-settings-team-1440-light",
+    "route": "/app/settings/team",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading settings",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-settings-team-1440-light.png"
+  },
+  {
+    "id": "app-settings-1440-dark",
+    "route": "/app/settings",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading settings",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-settings-1440-dark.png"
+  },
+  {
+    "id": "app-settings-notifications-1440-light",
+    "route": "/app/settings/notifications",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading settings",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-settings-notifications-1440-light.png"
+  },
+  {
+    "id": "app-settings-team-1440-dark",
+    "route": "/app/settings/team",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading settings",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-settings-team-1440-dark.png"
+  },
+  {
+    "id": "app-settings-integrations-1440-light",
+    "route": "/app/settings/integrations",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading settings",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-settings-integrations-1440-light.png"
+  },
+  {
+    "id": "app-settings-notifications-1440-dark",
+    "route": "/app/settings/notifications",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading settings",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-settings-notifications-1440-dark.png"
+  },
+  {
+    "id": "app-settings-data-1440-light",
+    "route": "/app/settings/data",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading settings",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-settings-data-1440-light.png"
+  },
+  {
+    "id": "app-settings-integrations-1440-dark",
+    "route": "/app/settings/integrations",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading settings",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-settings-integrations-1440-dark.png"
+  },
+  {
+    "id": "app-settings-account-1440-light",
+    "route": "/app/settings/account",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading settings",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-settings-account-1440-light.png"
+  },
+  {
+    "id": "app-settings-data-1440-dark",
+    "route": "/app/settings/data",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading settings",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-settings-data-1440-dark.png"
+  },
+  {
+    "id": "app-apps-1-compare-1440-light",
+    "route": "/app/apps/1/compare",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "That workspace route is not available",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-apps-1-compare-1440-light.png"
+  },
+  {
+    "id": "app-settings-account-1440-dark",
+    "route": "/app/settings/account",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading settings",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-settings-account-1440-dark.png"
+  },
+  {
+    "id": "app-apps-1-compare-1440-dark",
+    "route": "/app/apps/1/compare",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": "owner@pixelkatte.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "That workspace route is not available",
+    "deadPlaceholder": false,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/app-apps-1-compare-1440-dark.png"
+  },
+  {
+    "id": "admin-1440-light",
+    "route": "/admin",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": "admin@kote.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading admin console",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/admin-1440-light.png"
+  },
+  {
+    "id": "admin-rules-1440-light",
+    "route": "/admin/rules",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": "admin@kote.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Admin endpoint unavailable",
+    "deadPlaceholder": true,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/admin-rules-1440-light.png"
+  },
+  {
+    "id": "admin-1440-dark",
+    "route": "/admin",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": "admin@kote.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading admin console",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/admin-1440-dark.png"
+  },
+  {
+    "id": "admin-platforms-1440-light",
+    "route": "/admin/platforms",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": "admin@kote.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Admin endpoint unavailable",
+    "deadPlaceholder": true,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/admin-platforms-1440-light.png"
+  },
+  {
+    "id": "admin-rules-1440-dark",
+    "route": "/admin/rules",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": "admin@kote.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Admin endpoint unavailable",
+    "deadPlaceholder": true,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/admin-rules-1440-dark.png"
+  },
+  {
+    "id": "admin-vuln-data-1440-light",
+    "route": "/admin/vuln-data",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": "admin@kote.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Admin endpoint unavailable",
+    "deadPlaceholder": true,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/admin-vuln-data-1440-light.png"
+  },
+  {
+    "id": "admin-platforms-1440-dark",
+    "route": "/admin/platforms",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": "admin@kote.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Admin endpoint unavailable",
+    "deadPlaceholder": true,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/admin-platforms-1440-dark.png"
+  },
+  {
+    "id": "admin-abuse-1440-light",
+    "route": "/admin/abuse",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": "admin@kote.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Admin endpoint unavailable",
+    "deadPlaceholder": true,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/admin-abuse-1440-light.png"
+  },
+  {
+    "id": "admin-vuln-data-1440-dark",
+    "route": "/admin/vuln-data",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": "admin@kote.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Admin endpoint unavailable",
+    "deadPlaceholder": true,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/admin-vuln-data-1440-dark.png"
+  },
+  {
+    "id": "admin-demo-apps-1440-light",
+    "route": "/admin/demo-apps",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": "admin@kote.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading admin console",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/admin-demo-apps-1440-light.png"
+  },
+  {
+    "id": "admin-abuse-1440-dark",
+    "route": "/admin/abuse",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": "admin@kote.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Admin endpoint unavailable",
+    "deadPlaceholder": true,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/admin-abuse-1440-dark.png"
+  },
+  {
+    "id": "admin-workspaces-1440-light",
+    "route": "/admin/workspaces",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": "admin@kote.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Admin endpoint unavailable",
+    "deadPlaceholder": true,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/admin-workspaces-1440-light.png"
+  },
+  {
+    "id": "admin-demo-apps-1440-dark",
+    "route": "/admin/demo-apps",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": "admin@kote.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading admin console",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/admin-demo-apps-1440-dark.png"
+  },
+  {
+    "id": "admin-watermark-1440-light",
+    "route": "/admin/watermark",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": "admin@kote.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Admin endpoint unavailable",
+    "deadPlaceholder": true,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/admin-watermark-1440-light.png"
+  },
+  {
+    "id": "admin-workspaces-1440-dark",
+    "route": "/admin/workspaces",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": "admin@kote.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Admin endpoint unavailable",
+    "deadPlaceholder": true,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/admin-workspaces-1440-dark.png"
+  },
+  {
+    "id": "admin-system-1440-light",
+    "route": "/admin/system",
+    "width": 1440,
+    "height": 900,
+    "theme": "light",
+    "email": "admin@kote.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading admin console",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/admin-system-1440-light.png"
+  },
+  {
+    "id": "admin-watermark-1440-dark",
+    "route": "/admin/watermark",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": "admin@kote.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Admin endpoint unavailable",
+    "deadPlaceholder": true,
+    "axe": [],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/admin-watermark-1440-dark.png"
+  },
+  {
+    "id": "admin-system-1440-dark",
+    "route": "/admin/system",
+    "width": 1440,
+    "height": 900,
+    "theme": "dark",
+    "email": "admin@kote.demo",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 1440,
+    "outside": [],
+    "credit": true,
+    "contact": true,
+    "heading": "Loading admin console",
+    "deadPlaceholder": false,
+    "axe": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".workspace-skeleton"
+            ],
+            "summary": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "screenshot": "/home/ubuntu/koteapp/audit/admin-system-1440-dark.png"
+  }
+]

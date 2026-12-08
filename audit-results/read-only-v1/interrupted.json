@@ -1,0 +1,8 @@
+{
+  "status": "interrupted",
+  "jobId": "job_qTr4E2sC",
+  "reason": "Stopped after inspection confirmed fixed 350ms settling and delayed report writes could not support reliable async control evidence. No persisted route/control result was produced.",
+  "exitCode": 137,
+  "coverageClaim": "none",
+  "allRolesPassed": false
+}

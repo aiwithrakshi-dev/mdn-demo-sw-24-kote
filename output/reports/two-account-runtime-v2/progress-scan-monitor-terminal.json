@@ -1,0 +1,14 @@
+{
+  "phase": "scan-monitor-terminal",
+  "status": "observed",
+  "at": "2026-12-04T10:51:00.076Z",
+  "details": {
+    "scanId": 60086,
+    "status": "completed",
+    "persistedRequests": 18,
+    "persistedBytes": 6560,
+    "loggedRequests": 18,
+    "loggedBytes": 6560,
+    "executed": true
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "status": "failed-historical-not-retroactively-passed",
+  "failure": "SCAN_REQUEST_SCOPE_OR_PRIVACY_FAILED:positive",
+  "cause": "Audit predicate rejected every query and the exact untrailed scope base; the implemented read-only Supabase check uses the known public select=* projection. The original failed run did not retain the failing URL; predicate incompatibility is confirmed by source inspection, not recovered per-row runtime evidence.",
+  "repair": "Allow exact scope base or descendants, and only the exact public select=* query on the sanctioned demo orders endpoint. Continue rejecting credentials, fragments, other queries/origins and sibling paths. Eight focused safety fixtures pass.",
+  "cleanup": "results.json confirms fixtureCleaned, globalIssueRestored and selected protectedSnapshotRestored; no cleanup errors. Audit process was ended after finalized results because its standalone MySQL pool stayed idle/open. Runner now closes its own pool.",
+  "next": "New runtime-v2 run required; no positive/fix/reopen claim for v1."
+}

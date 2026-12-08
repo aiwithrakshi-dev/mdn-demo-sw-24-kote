@@ -1,0 +1,15 @@
+{
+  "phase": "missing-input-only",
+  "status": "completed",
+  "at": "2026-12-04T11:02:03.428Z",
+  "details": {
+    "firstStatus": 403,
+    "firstCode": "STEP_UP_REQUIRED",
+    "retryStatus": 409,
+    "retryCode": "NEEDS_INPUT",
+    "queueCreated": false,
+    "findingCountUnchanged": true,
+    "actualHttpWorkerProof": false,
+    "globalDemoIssueTouched": false
+  }
+}

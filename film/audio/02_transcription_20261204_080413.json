@@ -1,0 +1,22 @@
+{
+  "duration": 13.24,
+  "language": "eng",
+  "segments": [
+    {
+      "start": 0.48,
+      "end": 2.74,
+      "text": "First, prove the app is yours."
+    },
+    {
+      "start": 2.74,
+      "end": 7.44,
+      "text": "Choose a DNS record, a meta tag, or a verification file."
+    },
+    {
+      "start": 7.44,
+      "end": 12.92,
+      "text": "Copy the instructions, publish your proof, and check ownership before the scanner starts"
+    }
+  ],
+  "full_text": "First, prove the app is yours. Choose a DNS record, a meta tag, or a verification file. Copy the instructions, publish your proof, and check ownership before the scanner starts"
+}

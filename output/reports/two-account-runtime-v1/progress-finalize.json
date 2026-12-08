@@ -1,0 +1,10 @@
+{
+  "phase": "finalize",
+  "status": "failed",
+  "at": "2026-12-04T10:40:34.534Z",
+  "details": {
+    "fixtureCleaned": true,
+    "globalIssueRestored": true,
+    "protectedSnapshotRestored": true
+  }
+}
